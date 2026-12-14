@@ -12,6 +12,7 @@
     <li>
       <p><a href="/kroniek/{{ w.jaar }}/week-{{ w.week }}/">Week {{ w.week }}</a></p>
       <p class="mono">{{ w.som.geplaatst }} onder de streep{% if w.net_niet %}, {{ w.net_niet|length }} net niet{% endif %}.</p>
+      {% if w.pauze_regel %}<p class="intro pauze">{{ w.pauze_regel }}</p>{% endif %}
     </li>
   {% endfor %}
   </ul>

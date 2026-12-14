@@ -10,6 +10,12 @@ Statische site van Onderstreep, een Nederlands nieuwsbulletin dat elke ochtend o
 - GitHub Actions bouwt en publiceert bij elke push naar `main` én elke ochtend om 07:00 Nederlandse tijd; de site staat op https://onderstreep.nl.
 - Een bulletin wordt 's avonds (sweep om 22:00) gepusht met de datum van morgen; `build.py` toont het pas vanaf 07:00 op die datum. Een bulletin van morgen in de map is dus normaal, niet een fout.
 
+## Pauze
+
+- `pauze.json` bevat alleen `begindatum` en `tekst`; het is een melding, geen filter: bulletins worden nooit weggelaten.
+- Voorpagina: `tekst` staat boven het bulletin zolang het bovenste zichtbare bulletin ouder is dan de begindatum; het eerste nieuwe bulletin laat hem vanzelf verdwijnen.
+- Kroniek: zonder nieuwer bulletin staat bij de weken vanaf de begindatum "Onder/streep verschijnt sinds … niet."; daarna blijvend bij de weken in het gat "Onder/streep verscheen niet van … tot en met [dag vóór het eerste nieuwe bulletin]." Een volgende pauze krijgt een nieuwe begindatum in `pauze.json`.
+
 ## Werkwijze
 
 - Begin elk gesprek met `git pull`, zodat de map gelijkloopt met GitHub (er wordt ook via de browser geüpload).

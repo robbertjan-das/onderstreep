@@ -54,6 +54,27 @@ def al_gepubliceerd(b: dict) -> bool:
     return nu >= datetime(d.year, d.month, d.day, PUBLICATIE_UUR, 0, tzinfo=nu.tzinfo)
 
 
+def laad_pauze() -> dict | None:
+    """pauze.json (begindatum, tekst): een melding, geen filter. Zie CLAUDE.md, kopje Pauze."""
+    f = ROOT / "pauze.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+def pauze_regel(pauze: dict | None, bulletins: list[dict]) -> tuple[str | None, str | None]:
+    """Kroniekregel en laatste dag van het gat; zonder nieuwer bulletin loopt de pauze nog."""
+    if not pauze:
+        return None, None
+    begin = pauze["begindatum"]
+    na = [b["datum"] for b in bulletins if b["datum"] >= begin]
+    if not na:
+        return f"Onder/streep verschijnt sinds {nl_datum(begin, met_dag=False)} niet.", None
+    eind = (date.fromisoformat(min(na)) - timedelta(days=1)).isoformat()
+    if eind < begin:
+        return None, None  # geen gat: er verscheen gewoon een bulletin op de begindatum
+    return (f"Onder/streep verscheen niet van {nl_datum(begin, met_dag=False)} "
+            f"tot en met {nl_datum(eind, met_dag=False)}."), eind
+
+
 def verwerk_bulletin(b: dict, dossiers: dict) -> dict:
     for volgorde, m in enumerate(b["berichten"]):
         s = m["score"]
@@ -103,7 +124,7 @@ def periode_som(bulletins: list[dict], labels: list[str]) -> dict:
     }
 
 
-def weken_van(bulletins: list[dict], labels: list[str]) -> list[dict]:
+def weken_van(bulletins: list[dict], labels: list[str], pauze: dict | None = None) -> list[dict]:
     """ISO-weken met som, geplaatste berichten en (uit weken/*.json) net niet."""
     import datetime as d
     extra = {}
@@ -111,6 +132,7 @@ def weken_van(bulletins: list[dict], labels: list[str]) -> list[dict]:
     if wdir.exists():
         for f in sorted(wdir.glob("*.json")):
             w = json.loads(f.read_text(encoding="utf-8")); extra[(f.stem[:4], int(w["week"]))] = w
+    regel, eind = pauze_regel(pauze, bulletins)
     groepen: dict[tuple, dict] = {}
     for b in bulletins:
         iso = d.date.fromisoformat(b["datum"]).isocalendar()
@@ -124,6 +146,10 @@ def weken_van(bulletins: list[dict], labels: list[str]) -> list[dict]:
                                 key=lambda m: (-m["totaal"], m["bulletin_datum"]))
         w = extra.get(k, {}); g["net_niet"] = w.get("net_niet", []); g["noot"] = w.get("noot")
         g["van_nl"] = nl_datum(g["bulletins"][-1]["datum"]); g["tot_nl"] = nl_datum(g["bulletins"][0]["datum"])
+        maandag = d.date.fromisocalendar(int(k[0]), k[1], 1).isoformat()
+        zondag = d.date.fromisocalendar(int(k[0]), k[1], 7).isoformat()
+        in_gat = regel and zondag >= pauze["begindatum"] and (eind is None or maandag <= eind)
+        g["pauze_regel"] = regel if in_gat else None
         uit.append(g)
     return uit
 
@@ -179,6 +205,7 @@ def main() -> None:
     rubriek = json.loads((ROOT / "rubriek.json").read_text(encoding="utf-8"))
     kanalen = [k for k in json.loads((ROOT / "kanalen.json").read_text(encoding="utf-8")) if k.get("url")] if (ROOT / "kanalen.json").exists() else []
     env.globals["kanalen"] = kanalen
+    pauze = laad_pauze()
     dossiers = {d["slug"]: verwerk_dossier(d) for d in laad("dossiers")}
     bulletins = [verwerk_bulletin(b, dossiers) for b in laad("bulletins") if al_gepubliceerd(b)]
     bulletins.sort(key=lambda b: b["datum"], reverse=True)
@@ -203,15 +230,17 @@ def main() -> None:
                         encoding="utf-8")
 
     if bulletins:
-        schrijf("index.html", "bulletin.html", b=bulletins[0], pagina="vandaag")
+        melding = pauze["tekst"] if pauze and bulletins[0]["datum"] < pauze["begindatum"] else None
+        schrijf("index.html", "bulletin.html", b=bulletins[0], pagina="vandaag", pauze_melding=melding)
     for b in bulletins:
         schrijf(f"bulletin/{b['datum']}/index.html", "bulletin.html", b=b, pagina="vandaag")
     jaren = groepeer(bulletins, rubriek["labels"])
-    weken = weken_van(bulletins, rubriek["labels"])
+    weken = weken_van(bulletins, rubriek["labels"], pauze)
     for j in jaren:
         for m in j["maanden"]:
             datums = {b["datum"] for b in m["bulletins"]}
             m["weken"] = [w for w in weken if any(b["datum"] in datums for b in w["bulletins"])]
+            m["pauze_regel"] = next((w["pauze_regel"] for w in m["weken"] if w["pauze_regel"]), None)
     schrijf("kroniek/index.html", "kroniek.html", dossiers=dossier_lijst, jaren=jaren, pagina="kroniek")
     for w in weken:
         schrijf(f"kroniek/{w['jaar']}/week-{w['week']}/index.html", "week.html", w=w, pagina="kroniek")

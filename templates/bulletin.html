@@ -3,6 +3,7 @@
 {% block deeltitel %}{% if b.geplaatst == 0 %}Vandaag niets.{% else %}{{ b.berichten[0].kop }}{% endif %}{% endblock %}
 {% block omschrijving %}{{ b.beoordeeld }} beoordeeld / {{ b.doorgestreept }} doorgestreept / {{ b.geplaatst }} geplaatst{% endblock %}
 {% block inhoud %}
+  {% if pauze_melding %}<p class="uitleg pauze">{{ pauze_melding }}</p>{% endif %}
   <h1 class="datum">{{ b.datum_nl }}</h1>
   {% if b.noot %}<p class="meta noot">{{ b.noot }}</p>{% endif %}
   {% if b.geplaatst == 0 %}

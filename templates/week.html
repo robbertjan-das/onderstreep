@@ -5,6 +5,7 @@
   <p class="dossier-kop"><a href="/kroniek/">Kroniek</a>, <a href="/kroniek/{{ w.jaar }}/">{{ w.jaar }}</a></p>
   <h1 class="titel">Week {{ w.week }}</h1>
   <p class="intro">{{ w.van_nl }} tot en met {{ w.tot_nl }}.</p>
+  {% if w.pauze_regel %}<p class="uitleg pauze" style="margin-top:1rem">{{ w.pauze_regel }}</p>{% endif %}
 
   <h2 class="kop" style="margin-top:2.5rem">Onder de streep</h2>
   {% if w.berichten %}<ul class="lijst">
