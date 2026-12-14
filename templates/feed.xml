@@ -3,7 +3,7 @@
 <channel>
   <title>onder/streep{% if label %} — {{ label }}{% endif %}</title>
   <link>{{ site }}/</link>
-  <description>Het nieuws, onderstreept. Elke ochtend om zeven. 11/16 of niets.</description>
+  <description>Het nieuws, onderstreept. Elke ochtend om zeven: alleen wat echt is veranderd. 11/16 of niets.</description>
   <language>nl</language>
   <atom:link href="{{ site }}/{{ bestand }}" rel="self" type="application/rss+xml"/>
   {% for item in items %}
