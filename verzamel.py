@@ -301,6 +301,9 @@ _DATUM_CIJFERS = re.compile(r"\b(\d{1,2})-(\d{1,2})-(20\d{2})\b")
 _DATUM_WOORD = re.compile(r"\b(\d{1,2}) (" + "|".join(_MAANDEN) + r") (20\d{2})\b", re.I)
 
 
+_GEDATEERD_PAD = re.compile(r"""((?:/[a-z0-9][a-z0-9\-]*)+/(20\d{2})/(\d{1,2})/(\d{1,2})/([a-z0-9][a-z0-9\-]{9,}))""")
+
+
 def datum_uit_tekst(t: str) -> str | None:
     """Veel overzichtspagina's zetten de datum in de linktekst ('8 december 2026', '11-12-2026')."""
     try:
@@ -353,6 +356,21 @@ def lees_pagina(tekst: str, basis: str) -> tuple[list[dict], list[str]]:
     items = kies(True)
     if len(items) < 3:            # slordige HTML: navigatie nooit gesloten
         items = kies(False)
+    # Sites die hun lijst met JavaScript opbouwen (onder meer om.nl, nvwa.nl, nctv.nl) hebben geen
+    # gewone links, maar de adressen van de berichten staan wel in de pagina: /.../2026/12/14/titel
+    al = {i["url"] for i in items}
+    for pad, j, m, d, slug in _GEDATEERD_PAD.findall(tekst):
+        url = norm_url(pad, basis)
+        if not url or url in al or domein(urllib.parse.urlsplit(url).netloc) != eigen:
+            continue
+        al.add(url)
+        try:
+            wanneer = dt.datetime(int(j), int(m), int(d), tzinfo=NL).isoformat()
+        except ValueError:
+            continue
+        kop = slug.replace("-", " ").strip()
+        items.append({"kop": kop[:1].upper() + kop[1:], "url": url, "gepubliceerd": wanneer,
+                      "omschrijving": "", "kop_uit_adres": True})
     feeds = [u for u in (norm_url(f, basis) for f in p.feeds) if u]
     return items[:MAX_LINKS], list(dict.fromkeys(feeds))
 
@@ -510,6 +528,10 @@ def main() -> int:
                 print("html:", e)
             p._sluit()
             print(f"links: {len(p.links)}; aangekondigde feeds: {p.feeds}")
+            gevonden, _ = lees_pagina(t, a.url)
+            print(f"items volgens de verzamelaar: {len(gevonden)}")
+            for i in gevonden[:12]:
+                print("    *", (i["gepubliceerd"] or "")[:10], "|", i["kop"][:80], "|", i["url"][:90])
             for href, tekst, in_nav in [l for l in p.links if not l[2]][:45]:
                 print("   ", href[:90], "|", schoon(tekst, 90))
         return 0
@@ -557,7 +579,7 @@ def main() -> int:
                      "gepubliceerd": it.get("gepubliceerd"), "opgehaald": moment.isoformat()}
             if it.get("omschrijving") and b["laag"] in LAGEN_MET_OMSCHRIJVING and it["omschrijving"] != it["kop"]:
                 regel["omschrijving"] = it["omschrijving"]
-            for extra in ("nummer", "rubriek", "afzender"):
+            for extra in ("nummer", "rubriek", "afzender", "kop_uit_adres"):
                 if it.get(extra):
                     regel[extra] = it[extra]
             if soort == "pagina" and eerste_keer:
