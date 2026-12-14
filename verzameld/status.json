@@ -1,0 +1,695 @@
+{
+ "bronnen": {
+  "ACM": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.acm.nl/nl/publicaties"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "AFM": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.afm.nl/nl-nl/sector/actueel"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "ANP Persportaal": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://persportaal.anp.nl"
+    }
+   ],
+   "laag": "vangnet"
+  },
+  "Autoriteit Persoonsgegevens": {
+   "eindpunten": [
+    {
+     "fout": "robots.txt staat dit niet toe",
+     "http": 0,
+     "leeg": false,
+     "ok": false,
+     "soort": "pagina",
+     "url": "https://www.autoriteitpersoonsgegevens.nl/actueel"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "Binnenlands Bestuur (vakmedium)": {
+   "eindpunten": [
+    {
+     "feeds_gevonden": [
+      "https://www.binnenlandsbestuur.nl/feeds/articles.rss"
+     ],
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.binnenlandsbestuur.nl/"
+    }
+   ],
+   "laag": "merkbaar"
+  },
+  "CBG": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.cbg-meb.nl/actueel/nieuws"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "CBR, Schiphol, drinkwaterbedrijven": {
+   "eindpunten": [
+    {
+     "fout": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+     "http": 0,
+     "leeg": false,
+     "ok": false,
+     "soort": "pagina",
+     "url": "https://www.cbr.nl"
+    }
+   ],
+   "laag": "merkbaar"
+  },
+  "CBS": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.cbs.nl/nl-nl/publicatieplanning"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.cbs.nl/nl-nl"
+    }
+   ],
+   "laag": "agenda"
+  },
+  "CPB": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.cpb.nl/publicaties"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "Consumentenbond": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.consumentenbond.nl/nieuws"
+    }
+   ],
+   "laag": "merkbaar"
+  },
+  "De Nederlandsche Bank": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.dnb.nl/actueel/algemeen-nieuws/"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "Douane (nieuws en e-commerce)": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.douane.nl/nieuws/"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "Eerste Kamer": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.eerstekamer.nl/stemmingen_per_vergaderdag"
+    }
+   ],
+   "laag": "agenda"
+  },
+  "Euronext Amsterdam, gereguleerd bedrijfsnieuws": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://live.euronext.com/en/markets/amsterdam/company-news"
+    }
+   ],
+   "laag": "merkbaar"
+  },
+  "Europese Centrale Bank": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "feed",
+     "url": "https://www.ecb.europa.eu/rss/press.html"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "Hoge Raad": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.hogeraad.nl/actueel/"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "IGJ, NVWA, ILT": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.nvwa.nl/actueel/nieuws"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.igj.nl/actueel/nieuws"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.ilent.nl/actueel/nieuws"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "KNMI": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.knmi.nl/over-het-knmi/nieuws"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "NCSC": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "feed",
+     "url": "https://feeds.ncsc.nl/nieuws.rss"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "feed",
+     "url": "https://advisories.ncsc.nl/rss/advisories"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "NCTV": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.nctv.nl/actueel/nieuws"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "NL-Alert en veiligheidsregio's": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.nl-alert.nl"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "NOS": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "feed",
+     "url": "https://feeds.nos.nl/nosnieuwsalgemeen"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "feed",
+     "url": "https://feeds.nos.nl/nosnieuwsbinnenland"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "feed",
+     "url": "https://feeds.nos.nl/nosnieuwseconomie"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "feed",
+     "url": "https://feeds.nos.nl/nosnieuwspolitiek"
+    }
+   ],
+   "laag": "vangnet"
+  },
+  "NS, ProRail": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://nieuws.ns.nl"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.prorail.nl/nieuws"
+    }
+   ],
+   "laag": "merkbaar"
+  },
+  "NU.nl": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "feed",
+     "url": "https://www.nu.nl/rss/Algemeen"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "feed",
+     "url": "https://www.nu.nl/rss/Economie"
+    }
+   ],
+   "laag": "vangnet"
+  },
+  "NVWA, productwaarschuwingen en terugroepacties": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen/overzicht"
+    }
+   ],
+   "laag": "merkbaar"
+  },
+  "NZa en Zorginstituut": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.nza.nl"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "Netbeheerders en TenneT, Gasunie": {
+   "eindpunten": [
+    {
+     "fout": "HTTP 403",
+     "http": 403,
+     "leeg": false,
+     "ok": false,
+     "soort": "pagina",
+     "url": "https://www.tennet.eu"
+    }
+   ],
+   "laag": "merkbaar"
+  },
+  "Nieuwe Oogst (vakmedium)": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.nieuweoogst.nl/nieuws"
+    }
+   ],
+   "laag": "merkbaar"
+  },
+  "Ondernemersplein, overzicht wetswijzigingen": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://ondernemersplein.overheid.nl/wetswijzigingen/"
+    }
+   ],
+   "laag": "agenda"
+  },
+  "Openbaar Ministerie": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.om.nl/actueel/nieuws"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "PostNL newsroom": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://newsroom.postnl.nl/releases/"
+    }
+   ],
+   "laag": "merkbaar"
+  },
+  "RIVM en Gezondheidsraad": {
+   "eindpunten": [
+    {
+     "fout": "robots.txt staat dit niet toe",
+     "http": 0,
+     "leeg": false,
+     "ok": false,
+     "soort": "pagina",
+     "url": "https://www.rivm.nl/nieuws"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.gezondheidsraad.nl/actueel/nieuws"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "RTL Nieuws": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "feed",
+     "url": "https://www.rtl.nl/nieuws/rss.xml"
+    }
+   ],
+   "laag": "vangnet"
+  },
+  "Raad van State": {
+   "eindpunten": [
+    {
+     "feeds_gevonden": [
+      "https://www.raadvanstate.nl/actueel/nieuws/?rss=true"
+     ],
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.raadvanstate.nl/actueel/nieuws/"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "Radar (AVROTROS)": {
+   "eindpunten": [
+    {
+     "feeds_gevonden": [
+      "https://radar.avrotros.nl/feed.rss"
+     ],
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://radar.avrotros.nl/actueel"
+    }
+   ],
+   "laag": "merkbaar"
+  },
+  "Rechtspraak": {
+   "eindpunten": [
+    {
+     "fout": "HTTP 403",
+     "http": 403,
+     "leeg": false,
+     "ok": false,
+     "soort": "pagina",
+     "url": "https://www.rechtspraak.nl/nieuwsoverzicht"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "Rijksoverheid, nieuws": {
+   "eindpunten": [
+    {
+     "fout": "URLError: <urlopen error [Errno -2] Name or service not known>",
+     "http": 0,
+     "leeg": false,
+     "ok": false,
+     "soort": "feed",
+     "url": "https://feeds.rijksoverheid.nl/nieuws.rss"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.rijksoverheid.nl/actueel"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "Rijkswaterstaat, waterberichtgeving": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": true,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://waterberichtgeving.rws.nl"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "Skipr (vakmedium)": {
+   "eindpunten": [
+    {
+     "fout": "HTTP 403",
+     "http": 403,
+     "leeg": false,
+     "ok": false,
+     "soort": "pagina",
+     "url": "https://www.skipr.nl/nieuws/"
+    }
+   ],
+   "laag": "merkbaar"
+  },
+  "Staatscourant en Staatsblad": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "sru",
+     "url": "sru:Staatsblad"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "sru",
+     "url": "sru:Staatscourant"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "Tweede Kamer": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen"
+    }
+   ],
+   "laag": "agenda"
+  },
+  "Tweede Kamer, brieven van de regering": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.tweedekamer.nl/kamerstukken/brieven_regering"
+    }
+   ],
+   "laag": "agenda"
+  },
+  "UWV, SVB, DUO, IND, Dienst Toeslagen, RDW, CAK": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": true,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.uwv.nl"
+    }
+   ],
+   "laag": "officieel"
+  },
+  "Vakbonden FNV en CNV": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.fnv.nl"
+    }
+   ],
+   "laag": "merkbaar"
+  },
+  "Zorgverzekeraars": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.dsw.nl/consumenten"
+    }
+   ],
+   "laag": "merkbaar"
+  }
+ },
+ "gewijzigd": "2026-12-14T23:28:35+01:00"
+}
