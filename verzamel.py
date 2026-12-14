@@ -301,7 +301,7 @@ _DATUM_CIJFERS = re.compile(r"\b(\d{1,2})-(\d{1,2})-(20\d{2})\b")
 _DATUM_WOORD = re.compile(r"\b(\d{1,2}) (" + "|".join(_MAANDEN) + r") (20\d{2})\b", re.I)
 
 
-_GEDATEERD_PAD = re.compile(r"""((?:/[a-z0-9][a-z0-9\-]*)+/(20\d{2})/(\d{1,2})/(\d{1,2})/([a-z0-9][a-z0-9\-]{9,}))""")
+_GEDATEERD_PAD = re.compile(r"""((?:/[a-z0-9][a-z0-9\-]*)+/(20\d{2})/(\d{1,2})/(\d{1,2})/([a-z0-9][\w\-.%~]{8,}[a-z0-9]))""")
 
 
 def datum_uit_tekst(t: str) -> str | None:
@@ -366,7 +366,7 @@ def lees_pagina(tekst: str, basis: str) -> tuple[list[dict], list[str]]:
     # Sites die hun lijst met JavaScript opbouwen (onder meer om.nl, nvwa.nl, nctv.nl) hebben geen
     # gewone links, maar de adressen van de berichten staan wel in de pagina: /.../2026/12/14/titel
     al = {i["url"] for i in items}
-    for pad, j, m, d, slug in _GEDATEERD_PAD.findall(tekst):
+    for pad, j, m, d, slug in (_GEDATEERD_PAD.findall(tekst) if len(items) < 3 else []):
         url = norm_url(pad, basis)
         if not url or url in al or domein(urllib.parse.urlsplit(url).netloc) != eigen:
             continue
@@ -375,7 +375,7 @@ def lees_pagina(tekst: str, basis: str) -> tuple[list[dict], list[str]]:
             wanneer = dt.datetime(int(j), int(m), int(d), tzinfo=NL).isoformat()
         except ValueError:
             continue
-        kop = slug.replace("-", " ").strip()
+        kop = urllib.parse.unquote(slug).replace("-", " ").strip()
         items.append({"kop": kop[:1].upper() + kop[1:], "url": url, "gepubliceerd": wanneer,
                       "omschrijving": "", "kop_uit_adres": True})
     feeds = [u for u in (norm_url(f, basis) for f in p.feeds) if u]
