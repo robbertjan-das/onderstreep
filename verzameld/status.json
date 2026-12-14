@@ -39,6 +39,19 @@
    ],
    "laag": "vangnet"
   },
+  "Banken en betalingsverkeer (Betaalvereniging, ING, Rabobank, ABN AMRO)": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.betaalvereniging.nl/actueel/"
+    }
+   ],
+   "laag": "merkbaar"
+  },
   "Binnenlands Bestuur (vakmedium)": {
    "eindpunten": [
     {
@@ -150,6 +163,43 @@
     }
    ],
    "laag": "agenda"
+  },
+  "Energieleveranciers en telecomaanbieders": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "feed",
+     "url": "https://nieuws.eneco.nl/feed/nl"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.vattenfall.nl/nieuws/"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "feed",
+     "url": "https://www.kpn.com/overons/nieuws/feed/nl"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "feed",
+     "url": "https://newsroom.odido.nl/tagfeed/nl/tags/nieuws"
+    }
+   ],
+   "laag": "merkbaar"
   },
   "Euronext Amsterdam, gereguleerd bedrijfsnieuws": {
    "eindpunten": [
@@ -376,6 +426,19 @@
    ],
    "laag": "officieel"
   },
+  "Netbeheerders en TenneT, Gasunie": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "feed",
+     "url": "https://www.netbeheernederland.nl/rss.xml"
+    }
+   ],
+   "laag": "merkbaar"
+  },
   "Nieuwe Oogst (vakmedium)": {
    "eindpunten": [
     {
@@ -414,6 +477,27 @@
     }
    ],
    "laag": "officieel"
+  },
+  "Pensioenfondsen (ABP, PFZW, PMT, PME, bpfBOUW)": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.abp.nl/nieuws-en-pers/nieuws"
+    },
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "pagina",
+     "url": "https://www.pfzw.nl/over-pfzw/nieuws.html"
+    }
+   ],
+   "laag": "merkbaar"
   },
   "PostNL newsroom": {
    "eindpunten": [
@@ -496,10 +580,10 @@
   "Staatscourant en Staatsblad": {
    "eindpunten": [
     {
-     "fout": "TimeoutError: The read operation timed out",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "sru",
      "url": "sru:Staatsblad"
     },
@@ -567,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-15T00:00:53+01:00"
+ "gewijzigd": "2026-12-15T00:21:10+01:00"
 }
