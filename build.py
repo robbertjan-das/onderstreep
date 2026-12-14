@@ -175,9 +175,10 @@ def groepeer(bulletins: list[dict], labels: list[str]) -> list[dict]:
 
 
 def pubdate(iso: str) -> str:
+    from zoneinfo import ZoneInfo
     d = date.fromisoformat(iso)
-    tz = timezone(timedelta(hours=2))  # CEST; zomertijd volstaat voor de feed
-    return format_datetime(datetime(d.year, d.month, d.day, PUBLICATIE_UUR, 0, tzinfo=tz))
+    # Nederlandse tijd op die dag: zomertijd of wintertijd
+    return format_datetime(datetime(d.year, d.month, d.day, PUBLICATIE_UUR, 0, tzinfo=ZoneInfo("Europe/Amsterdam")))
 
 
 def feed_items(bulletins: list[dict], label: str | None = None) -> list[dict]:
