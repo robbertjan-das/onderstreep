@@ -1,0 +1,39 @@
+name: Verzamel
+
+on:
+  schedule:
+    # Elk uur. GitHub voert geplande runs op deze repository vaak uren te laat uit;
+    # een externe wekker (cron-job.org) kan deze workflow daarom ook elk uur starten.
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: verzamel
+  cancel-in-progress: false
+
+jobs:
+  verzamel:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - id: run
+        run: python3 verzamel.py
+      - name: Vastleggen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add verzameld
+          if git diff --cached --quiet; then
+            echo "Niets nieuws."
+            exit 0
+          fi
+          git commit -m "Verzameld $(TZ=Europe/Amsterdam date '+%Y-%m-%d %H:%M'): ${{ steps.run.outputs.nieuw }} nieuw"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1

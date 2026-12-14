@@ -3,6 +3,9 @@ name: Bouw en publiceer
 on:
   push:
     branches: [main]
+    # Het verzamelscript legt elk uur vast in verzameld/; daar hoeft de site niet voor herbouwd.
+    paths-ignore:
+      - "verzameld/**"
   schedule:
     # Elke ochtend om 07:00 Nederlandse tijd: 05:00 UTC in de zomertijd, 06:00 UTC in de wintertijd.
     # build.py toont een bulletin pas vanaf 07:00 op zijn eigen datum, dus de vroege run in de winter publiceert niets nieuws.

@@ -7,8 +7,23 @@ Statische site van Onderstreep, een Nederlands nieuwsbulletin dat elke ochtend o
 - `bulletins/JJJJ-MM-DD.json`: één bestand per publicatiedag. `build.py` maakt daar de hele site van (voorpagina, bulletinpagina's, Kroniek met jaar- en maandpagina's, dossiers, feeds). Zie `README.md` voor het formaat.
 - `dossiers/<slug>.json`: onderwerpen die vaker terugkomen, met een gedateerd verloop.
 - `templates/`: de sjablonen. `static/`: stijl, favicon, profielbeeld. `rubriek.json`: de criteria en labels.
-- GitHub Actions bouwt en publiceert bij elke push naar `main` én elke ochtend om 07:00 Nederlandse tijd; de site staat op https://onderstreep.nl.
+- GitHub Actions bouwt en publiceert bij elke push naar `main` én elke ochtend om 07:00 Nederlandse tijd (zie Publiceren); de site staat op https://onderstreep.nl.
 - Een bulletin wordt 's avonds (sweep om 22:00) gepusht met de datum van morgen; `build.py` toont het pas vanaf 07:00 op die datum. Een bulletin van morgen in de map is dus normaal, niet een fout.
+
+## Publiceren
+
+- De site wordt gebouwd bij elke push naar `main` (niet als alleen `verzameld/` verandert) en door de wekker.
+- De wekker: cron-job.org start elke ochtend om 07:00 en 07:15 (Europe/Amsterdam) de workflow `publiceer.yml` via workflow_dispatch, met een GitHub-sleutel die alleen Actions mag starten op deze repository. De sleutel verloopt op 2 februari 2027. De cron in `publiceer.yml` blijft als reserve, maar GitHub voert die op deze repository uren te laat uit.
+- Controleren: tabblad Actions, een run "Bouw en publiceer" met workflow_dispatch rond 07:00.
+
+## Verzamelen
+
+- `verzamel.py` leest de eindpunten uit het veld `verzamel` in `redactie/bronnen.json` (feed, pagina of sru) en bewaart elk nieuw item als één regel in `verzameld/JJJJ-MM-DD.jsonl` (datum van ophalen, Nederlandse tijd). `verzameld/gezien.json` onthoudt wat al gezien is; `verzameld/status.json` zegt per eindpunt of het lukte en welke feeds een pagina zelf aankondigt.
+- Het draait op GitHub (`.github/workflows/verzamel.yml`) en legt zelf vast in `verzameld/`. Doe daarom vóór elke push `git pull --rebase`.
+- Regels met `"basis": true` stonden al op een pagina bij de eerste meting van dat eindpunt en zijn geen nieuws.
+- Bij nieuwssites (laag vangnet) worden alleen kop en link bewaard; de repository is openbaar.
+- De sweep leest `verzameld/` in plaats van zelf te zoeken, en voert elk item van 9 of hoger terug naar de primaire bron.
+- Proefdraaien zonder iets weg te schrijven: `python3 verzamel.py --droog --alleen NOS`.
 
 ## Pauze
 

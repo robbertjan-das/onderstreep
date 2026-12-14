@@ -1,5 +1,5 @@
 {
-  "toelichting": "Bronnen voor de sweep, in volgorde van afloop: agenda, officieel, merkbaar, vangnet; haak alleen om een Nederlandse haak te bevestigen. Vier lagen sinds 1-11-2026 (besluit Robbert-Jan Das). laag: agenda (wat stond er vandaag, en is het gebeurd), officieel (primaire bronnen van overheid, toezicht, rechter en uitvoering), merkbaar (wat mensen thuis merken: aanbieders, vervoer, consumentenzaken, vakmedia), vangnet (controle op gemiste berichten, nooit als bron), haak (niet in de dagelijkse sweep). toegang: hoe het verzamelscript de bron uitleest; 'pagina' betekent nog te bepalen. opbrengst: per bron bijgewerkt bij elke kalibratie (items van 9 of hoger, keren onleesbaar).",
+  "toelichting": "Bronnen voor de sweep, in volgorde van afloop: agenda, officieel, merkbaar, vangnet; haak alleen om een Nederlandse haak te bevestigen. Vier lagen sinds 1-11-2026 (besluit Robbert-Jan Das). laag: agenda (wat stond er vandaag, en is het gebeurd), officieel (primaire bronnen van overheid, toezicht, rechter en uitvoering), merkbaar (wat mensen thuis merken: aanbieders, vervoer, consumentenzaken, vakmedia), vangnet (controle op gemiste berichten, nooit als bron), haak (niet in de dagelijkse sweep). toegang: hoe het verzamelscript de bron uitleest; 'pagina' betekent nog te bepalen. opbrengst: per bron bijgewerkt bij elke kalibratie (items van 9 of hoger, keren onleesbaar). verzamel: de eindpunten die verzamel.py elk uur uitleest (feed, pagina of sru); een lege lijst betekent dat de bron niet automatisch wordt verzameld en in de sweep zelf moet worden nagelopen. De uitkomst per eindpunt staat in verzameld/status.json.",
   "bronnen": [
     {
       "naam": "Tweede Kamer",
@@ -12,7 +12,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen"
+        }
+      ]
     },
     {
       "naam": "Eerste Kamer",
@@ -25,7 +31,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.eerstekamer.nl/stemmingen_per_vergaderdag"
+        }
+      ]
     },
     {
       "naam": "CBS",
@@ -38,7 +50,17 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.cbs.nl/nl-nl/publicatieplanning"
+        },
+        {
+          "soort": "pagina",
+          "url": "https://www.cbs.nl/nl-nl"
+        }
+      ]
     },
     {
       "naam": "Ondernemersplein, overzicht wetswijzigingen",
@@ -51,7 +73,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://ondernemersplein.overheid.nl/wetswijzigingen/"
+        }
+      ]
     },
     {
       "naam": "Ministerraad (besluitenlijst, vrijdag)",
@@ -64,7 +92,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "Inwerkingtredingsbesluiten (Staatsblad)",
@@ -77,7 +106,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "Tweede Kamer, brieven van de regering",
@@ -90,7 +120,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.tweedekamer.nl/kamerstukken/brieven_regering"
+        }
+      ]
     },
     {
       "naam": "Rijksoverheid, nieuws",
@@ -103,7 +139,17 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "feed",
+          "url": "https://feeds.rijksoverheid.nl/nieuws.rss"
+        },
+        {
+          "soort": "pagina",
+          "url": "https://www.rijksoverheid.nl/actueel"
+        }
+      ]
     },
     {
       "naam": "Staatscourant en Staatsblad",
@@ -116,7 +162,17 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "sru",
+          "blad": "Staatsblad"
+        },
+        {
+          "soort": "sru",
+          "blad": "Staatscourant"
+        }
+      ]
     },
     {
       "naam": "Rechtspraak",
@@ -129,7 +185,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.rechtspraak.nl/nieuwsoverzicht"
+        }
+      ]
     },
     {
       "naam": "Hoge Raad",
@@ -142,7 +204,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.hogeraad.nl/actueel/"
+        }
+      ]
     },
     {
       "naam": "Raad van State",
@@ -155,7 +223,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.raadvanstate.nl/actueel/nieuws/"
+        }
+      ]
     },
     {
       "naam": "Openbaar Ministerie",
@@ -168,7 +242,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.om.nl/actueel/nieuws"
+        }
+      ]
     },
     {
       "naam": "Ministerie van Financiën en Belastingdienst",
@@ -181,7 +261,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "De Nederlandsche Bank",
@@ -194,7 +275,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.dnb.nl/actueel/algemeen-nieuws/"
+        }
+      ]
     },
     {
       "naam": "AFM",
@@ -207,7 +294,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.afm.nl/nl-nl/sector/actueel"
+        }
+      ]
     },
     {
       "naam": "ACM",
@@ -220,7 +313,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.acm.nl/nl/publicaties"
+        }
+      ]
     },
     {
       "naam": "Europese Centrale Bank",
@@ -233,7 +332,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "feed",
+          "url": "https://www.ecb.europa.eu/rss/press.html"
+        }
+      ]
     },
     {
       "naam": "CPB",
@@ -246,7 +351,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.cpb.nl/publicaties"
+        }
+      ]
     },
     {
       "naam": "NCSC",
@@ -259,7 +370,17 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "feed",
+          "url": "https://feeds.ncsc.nl/nieuws.rss"
+        },
+        {
+          "soort": "feed",
+          "url": "https://advisories.ncsc.nl/rss/advisories"
+        }
+      ]
     },
     {
       "naam": "NCTV",
@@ -272,7 +393,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.nctv.nl/actueel/nieuws"
+        }
+      ]
     },
     {
       "naam": "RIVM en Gezondheidsraad",
@@ -285,7 +412,17 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.rivm.nl/nieuws"
+        },
+        {
+          "soort": "pagina",
+          "url": "https://www.gezondheidsraad.nl/actueel/nieuws"
+        }
+      ]
     },
     {
       "naam": "IGJ, NVWA, ILT",
@@ -298,7 +435,21 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.nvwa.nl/actueel/nieuws"
+        },
+        {
+          "soort": "pagina",
+          "url": "https://www.igj.nl/actueel/nieuws"
+        },
+        {
+          "soort": "pagina",
+          "url": "https://www.ilent.nl/actueel/nieuws"
+        }
+      ]
     },
     {
       "naam": "KNMI",
@@ -311,7 +462,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.knmi.nl/over-het-knmi/nieuws"
+        }
+      ]
     },
     {
       "naam": "NL-Alert en veiligheidsregio's",
@@ -324,7 +481,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.nl-alert.nl"
+        }
+      ]
     },
     {
       "naam": "Rijkswaterstaat, waterberichtgeving",
@@ -337,7 +500,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://waterberichtgeving.rws.nl"
+        }
+      ]
     },
     {
       "naam": "Autoriteit Persoonsgegevens",
@@ -350,7 +519,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.autoriteitpersoonsgegevens.nl/actueel"
+        }
+      ]
     },
     {
       "naam": "UWV, SVB, DUO, IND, Dienst Toeslagen, RDW, CAK",
@@ -363,7 +538,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.uwv.nl"
+        }
+      ]
     },
     {
       "naam": "CBG",
@@ -376,7 +557,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.cbg-meb.nl/actueel/nieuws"
+        }
+      ]
     },
     {
       "naam": "Algemeen verbindend verklaarde cao's (Staatscourant)",
@@ -389,7 +576,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "NZa en Zorginstituut",
@@ -402,7 +590,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.nza.nl"
+        }
+      ]
     },
     {
       "naam": "Provincies en G4",
@@ -415,7 +609,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "Douane (nieuws en e-commerce)",
@@ -428,7 +623,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.douane.nl/nieuws/"
+        }
+      ]
     },
     {
       "naam": "NS, ProRail",
@@ -441,7 +642,17 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://nieuws.ns.nl"
+        },
+        {
+          "soort": "pagina",
+          "url": "https://www.prorail.nl/nieuws"
+        }
+      ]
     },
     {
       "naam": "Netbeheerders en TenneT, Gasunie",
@@ -454,7 +665,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.tennet.eu"
+        }
+      ]
     },
     {
       "naam": "Zorgverzekeraars",
@@ -467,7 +684,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.dsw.nl/consumenten"
+        }
+      ]
     },
     {
       "naam": "Vakbonden FNV en CNV",
@@ -480,7 +703,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.fnv.nl"
+        }
+      ]
     },
     {
       "naam": "CBR, Schiphol, drinkwaterbedrijven",
@@ -493,7 +722,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.cbr.nl"
+        }
+      ]
     },
     {
       "naam": "Insolventieregister",
@@ -506,7 +741,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "Euronext Amsterdam, gereguleerd bedrijfsnieuws",
@@ -519,7 +755,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://live.euronext.com/en/markets/amsterdam/company-news"
+        }
+      ]
     },
     {
       "naam": "Grote platforms: WhatsApp, Meta, Google, Apple, betaaldiensten",
@@ -532,7 +774,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "Energieleveranciers en telecomaanbieders",
@@ -545,7 +788,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "Radar (AVROTROS)",
@@ -558,7 +802,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://radar.avrotros.nl/actueel"
+        }
+      ]
     },
     {
       "naam": "PostNL newsroom",
@@ -571,7 +821,13 @@
         "items_9_plus": 1,
         "onleesbaar": 0,
         "bijgewerkt": "2026-11-02"
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://newsroom.postnl.nl/releases/"
+        }
+      ]
     },
     {
       "naam": "Consumentenbond",
@@ -584,7 +840,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.consumentenbond.nl/nieuws"
+        }
+      ]
     },
     {
       "naam": "Nieuwe Oogst (vakmedium)",
@@ -597,7 +859,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.nieuweoogst.nl/nieuws"
+        }
+      ]
     },
     {
       "naam": "Binnenlands Bestuur (vakmedium)",
@@ -610,7 +878,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.binnenlandsbestuur.nl/"
+        }
+      ]
     },
     {
       "naam": "Skipr (vakmedium)",
@@ -623,7 +897,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.skipr.nl/nieuws/"
+        }
+      ]
     },
     {
       "naam": "NVWA, productwaarschuwingen en terugroepacties",
@@ -636,7 +916,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen/overzicht"
+        }
+      ]
     },
     {
       "naam": "ANP Persportaal",
@@ -649,7 +935,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://persportaal.anp.nl"
+        }
+      ]
     },
     {
       "naam": "NOS",
@@ -662,7 +954,25 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "feed",
+          "url": "https://feeds.nos.nl/nosnieuwsalgemeen"
+        },
+        {
+          "soort": "feed",
+          "url": "https://feeds.nos.nl/nosnieuwsbinnenland"
+        },
+        {
+          "soort": "feed",
+          "url": "https://feeds.nos.nl/nosnieuwseconomie"
+        },
+        {
+          "soort": "feed",
+          "url": "https://feeds.nos.nl/nosnieuwspolitiek"
+        }
+      ]
     },
     {
       "naam": "NU.nl",
@@ -675,7 +985,17 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "feed",
+          "url": "https://www.nu.nl/rss/Algemeen"
+        },
+        {
+          "soort": "feed",
+          "url": "https://www.nu.nl/rss/Economie"
+        }
+      ]
     },
     {
       "naam": "Reuters",
@@ -688,7 +1008,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "RTL Nieuws",
@@ -701,7 +1022,13 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": [
+        {
+          "soort": "feed",
+          "url": "https://www.rtl.nl/nieuws/rss.xml"
+        }
+      ]
     },
     {
       "naam": "Raad van de EU en Europese Raad",
@@ -714,7 +1041,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "Europese Commissie",
@@ -727,7 +1055,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "EUR-Lex",
@@ -740,7 +1069,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "Hof van Justitie van de EU",
@@ -753,7 +1083,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "NAVO",
@@ -766,7 +1097,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "VN-Veiligheidsraad",
@@ -779,7 +1111,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "Witte Huis en Federal Register",
@@ -792,7 +1125,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "EMA",
@@ -805,7 +1139,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "EHRM, ICC, ICJ",
@@ -818,7 +1153,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "IAEA, WHO, IMF",
@@ -831,7 +1167,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     },
     {
       "naam": "Bundesgesetzblatt en Belgisch Staatsblad",
@@ -844,7 +1181,8 @@
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
-      }
+      },
+      "verzamel": []
     }
   ]
 }
