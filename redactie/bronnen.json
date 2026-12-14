@@ -628,13 +628,18 @@
       "url": "https://www.tennet.eu",
       "laag": "merkbaar",
       "levert": "tarieven, grote stroomstoringen, netcongestie",
-      "toegang": "pagina Verzamelscript (getest 14-12-2026): tennet.eu weigert het script (HTTP 403); niet automatisch te verzamelen.",
+      "toegang": "pagina Verzamelscript (getest 14-12-2026): tennet.eu weigert het script (HTTP 403); niet automatisch te verzamelen. Verzamelscript (getest 15-12-2026): de feed van Netbeheer Nederland (https://www.netbeheernederland.nl/rss.xml) is leesbaar en wordt verzameld; TenneT en Gasunie zelf niet.",
       "opbrengst": {
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
       },
-      "verzamel": []
+      "verzamel": [
+        {
+          "soort": "feed",
+          "url": "https://www.netbeheernederland.nl/rss.xml"
+        }
+      ]
     },
     {
       "naam": "Zorgverzekeraars",
@@ -738,16 +743,33 @@
     {
       "naam": "Energieleveranciers en telecomaanbieders",
       "rubriek": "Geld",
-      "url": "",
+      "url": "https://nieuws.eneco.nl/",
       "laag": "merkbaar",
-      "levert": "tarieven",
-      "toegang": "pagina per aanbieder, nog te bepalen",
+      "levert": "tarieven en voorwaarden die klanten merken, grote storingen",
+      "toegang": "Verzamelscript (getest 15-12-2026): Eneco, KPN en Odido via hun feed, Vattenfall via de nieuwspagina. Niet te verzamelen: VodafoneZiggo (HTTP 403), Essent (geen leesbare nieuwspagina gevonden); die loopt de sweep zelf na.",
       "opbrengst": {
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
       },
-      "verzamel": []
+      "verzamel": [
+        {
+          "soort": "feed",
+          "url": "https://nieuws.eneco.nl/feed/nl"
+        },
+        {
+          "soort": "pagina",
+          "url": "https://www.vattenfall.nl/nieuws/"
+        },
+        {
+          "soort": "feed",
+          "url": "https://www.kpn.com/overons/nieuws/feed/nl"
+        },
+        {
+          "soort": "feed",
+          "url": "https://newsroom.odido.nl/tagfeed/nl/tags/nieuws"
+        }
+      ]
     },
     {
       "naam": "Radar (AVROTROS)",
@@ -876,6 +898,76 @@
           "url": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen"
         }
       ]
+    },
+    {
+      "naam": "Pensioenfondsen (ABP, PFZW, PMT, PME, bpfBOUW)",
+      "rubriek": "Geld",
+      "url": "https://www.abp.nl/nieuws-en-pers/nieuws",
+      "laag": "merkbaar",
+      "levert": "indexatie of verlaging van pensioenen, premies, de overgang naar het nieuwe stelsel",
+      "toegang": "Verzamelscript (getest 15-12-2026): ABP en PFZW via hun nieuwspagina. Niet te verzamelen: PMT (pagina geeft alleen menulinks), PME (HTTP 403), bpfBOUW (lijst wordt met JavaScript opgebouwd); die loopt de sweep zelf na, vooral in november en december (besluiten over verhoging per 1 januari). Toegevoegd 15-12-2026 (besluit: de laag merkbaar omvat ook organisaties die geen overheid zijn).",
+      "opbrengst": {
+        "items_9_plus": 0,
+        "onleesbaar": 0,
+        "bijgewerkt": null
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.abp.nl/nieuws-en-pers/nieuws"
+        },
+        {
+          "soort": "pagina",
+          "url": "https://www.pfzw.nl/over-pfzw/nieuws.html"
+        }
+      ]
+    },
+    {
+      "naam": "Banken en betalingsverkeer (Betaalvereniging, ING, Rabobank, ABN AMRO)",
+      "rubriek": "Geld",
+      "url": "https://www.betaalvereniging.nl/actueel/",
+      "laag": "merkbaar",
+      "levert": "storingen in pinnen, iDEAL en internetbankieren; wijzigingen in betaalmiddelen en voorwaarden die miljoenen klanten raken",
+      "toegang": "Verzamelscript (getest 15-12-2026): Betaalvereniging Nederland via de pagina Actueel. Niet te verzamelen: ING (geen verbinding), Rabobank (HTTP 403), ABN AMRO (HTTP 503); die loopt de sweep zelf na. Toegevoegd 15-12-2026.",
+      "opbrengst": {
+        "items_9_plus": 0,
+        "onleesbaar": 0,
+        "bijgewerkt": null
+      },
+      "verzamel": [
+        {
+          "soort": "pagina",
+          "url": "https://www.betaalvereniging.nl/actueel/"
+        }
+      ]
+    },
+    {
+      "naam": "Grote werkgevers (sluiting, reorganisatie)",
+      "rubriek": "Geld",
+      "url": "",
+      "laag": "merkbaar",
+      "levert": "sluiting of reorganisatie met gevolgen voor veel werknemers of voor een regio",
+      "toegang": "Geen eigen eindpunt. De sweep zoekt in de koppen van het vangnet en bij FNV, CNV en Euronext (gereguleerd bedrijfsnieuws) naar sluiting, reorganisatie en ontslag, en voert elk item terug naar de mededeling van het bedrijf zelf. Toegevoegd 15-12-2026.",
+      "opbrengst": {
+        "items_9_plus": 0,
+        "onleesbaar": 0,
+        "bijgewerkt": null
+      },
+      "verzamel": []
+    },
+    {
+      "naam": "Storingen van diensten waar veel mensen van afhangen",
+      "rubriek": "Veiligheid & gezondheid",
+      "url": "",
+      "laag": "merkbaar",
+      "levert": "landelijke of grote storingen in betalen, telecom, energie, inloggen bij de overheid en vervoer",
+      "toegang": "Verzamelscript (getest 15-12-2026): allestoringen.nl weigert het script (HTTP 403); geen automatisch eindpunt. De sweep loopt storingen zelf na via het vangnet en de aanbieder of beheerder zelf (Betaalvereniging, KPN, Odido, VodafoneZiggo, netbeheerders, Logius, NS en ProRail), en scoort een storing als één gebeurtenis. Toegevoegd 15-12-2026.",
+      "opbrengst": {
+        "items_9_plus": 0,
+        "onleesbaar": 0,
+        "bijgewerkt": null
+      },
+      "verzamel": []
     },
     {
       "naam": "ANP Persportaal",
