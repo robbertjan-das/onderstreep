@@ -48,7 +48,7 @@ Statische site van Onderstreep, een Nederlands nieuwsbulletin dat elke ochtend o
 
 ## Redactionele regels voor berichten
 
-- Kop: één zin, wat er is veranderd, geen vraag, geen citaat, geen bijvoeglijk naamwoord.
+- Kop: één zin, wat er is veranderd, geen vraag, geen citaat, geen bijvoeglijk naamwoord. De kop begint bij wat er voor de lezer verandert, niet bij wie het besloot; de afzender en de naam van de wet staan in Wat en in de bronregel (uitzondering: de afzender is zelf het nieuws). Verschenen koppen blijven zoals ze zijn.
 - Vier labels: Wat, Voor wie, optioneel Verloop (wat eraan voorafging en wat erna komt, alleen wat vaststaat), Onbekend. Ze staan in de regel en de alinea's worden als één doorlopend stuk geschreven, niet als vier losse antwoorden. Getallen en data in plaats van bijwoorden.
 - Lengte: zo lang als de feiten vragen, bovengrens 210 woorden per bericht; Wat boven de 120 woorden wordt geknipt in twee alinea's (lege regel in de JSON).
 - Geen citaten, geen reacties, geen speculatie, geen waardende woorden (omstreden, eindelijk, hard, drastisch, historisch).

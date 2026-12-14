@@ -45,6 +45,9 @@ Een storing, ramp, uitval of verstoring is een gebeurtenis, geen voornemen. Hard
 - Geen verhalen: geen citaten van getroffenen, geen slachtoffers in beeld.
 - Geen alarmdienst. Bij een gebeurtenis die nog gaande is, staat in Voor wie waar de actuele informatie is (NL-Alert, de veiligheidsregio).
 - Een gebeurtenis die doorloopt, wordt een dossier met updates zolang er iets verandert.
+- Eén gebeurtenis, één beoordeling. Een storm, storing of ramp wordt als geheel gescoord, met alle gevolgen samen. Losse gevolgen (uitgevallen vluchten, schade in één plaats) krijgen geen eigen score; ze staan in Wat of Voor wie. Besluit 15-12-2026.
+- Reikwijdte volgt het cijfer van de bevoegde instantie: het waarschuwingsgebied van het KNMI, het aantal getroffen aansluitingen, het aantal uitgevallen ritten. Is er zo'n cijfer, dan geldt dat en niet "bij twijfel de lagere stand". Zonder cijfer geldt de lagere stand en staat het ontbrekende cijfer in Onbekend. Besluit 15-12-2026.
+- Nieuwheid. Een gebeurtenis die niemand kon inplannen (storing, aanval, ramp, uitbraak) is 4. Ook een storm met code rood is 4, zoals in het voorbeeld van de whitepaper; alleen aangekondigde acties (staking, geplande afsluiting) zijn 3. Besluit 15-12-2026.
 
 ## Grensgevallen
 
@@ -104,6 +107,7 @@ IJkpunten (geen nieuws van deze week, wel vaste maat):
 | Watersnood 1953 | 4-4-4-4 | 16 | het maximum |
 | Overstroming Limburg, juli 2021 | 4-2-3-4 | 13 | tienduizenden in één regio, jaren herstel, onverwacht |
 | Landelijke stroomstoring van zes uur | 4-4-0-4 | 12 | iedereen, na een dag voorbij; reikwijdte draagt hem |
+| Storm met code rood in drie provincies | 4-3-0-4 | 11 | voorbeeld uit de whitepaper; code rood telt als nieuw en onverwacht (besluit 15-12-2026) |
 | Lokale overstroming in één dorp | 4-1-1-3 | 9 | net niet |
 | Beving Huizinge, augustus 2012 | 4-2-3-4 | 13 | keerpunt in een langzaam proces |
 | Gewone beving van 2,0 in Groningen | 4-1-0-2 | 7 | onderdeel van een bekend proces, geen keerpunt |
@@ -113,6 +117,7 @@ Herijking 21-10: vastgestelde tarieven en premies waren met hardheid 4 gescoord 
 ## Berichtvorm
 
 - Kop: één zin, wat er is veranderd. Geen vraag, geen citaat, geen bijvoeglijk naamwoord. Tot 14 woorden ideaal.
+- De kop begint bij wat er voor de lezer verandert, niet bij wie het besloot. De afzender en de naam van de wet staan in Wat en in de bronregel. Uitzondering: de afzender is zelf het nieuws (een aftreden, een faillissement). Voorbeeld: niet "Het KNMI geeft sinds 2 november weerwaarschuwingen per gebied", wel "Weerwaarschuwingen gelden sinds 2 november per gebied in plaats van per provincie". Verschenen koppen blijven zoals ze zijn. Besluit 15-12-2026.
 - Wat: de kern met datum, getallen en bron. Boven de 120 woorden in twee alinea's.
 - Voor wie: wie het raakt, concreet. De eerste zin moet ook los op een kaart kunnen staan.
 - Verloop: wat eraan voorafging en wat erna komt. Alleen feiten.
@@ -142,6 +147,7 @@ Sec. Geen waardende woorden, geen framing uit persberichten of campagnes, geen c
 - Om 22:00, over de periode van 22:00 de vorige dag tot 22:00 vandaag. Wat later komt, gaat mee in de sweep van de volgende avond, met datum in Verloop.
 - Volgorde van de avondsweep, in vier lagen plus terugblik (laag per bron in `redactie/bronnen.json`): 1. agenda (wat stond er vandaag op de agenda, en is het gebeurd: inwerkingtredingen, stemmingen van Tweede en Eerste Kamer, de ministerraad, de publicatieplanning van CBS; zie `redactie/agenda.md`); 2. officieel (Staatsblad en Staatscourant, rijksoverheid.nl/actueel, toezichthouders, rechters, uitvoeringsorganisaties); 3. merkbaar (aanbieders, vervoer, consumentenzaken, vakmedia); 4. vangnet (NOS, NU.nl, RTL Nieuws, ANP Persportaal, Reuters); 5. terugblik. Nieuwssites alleen als vangnet; elk gevonden bericht wordt teruggevoerd naar de primaire bron.
 - De laag haak (Raad van de EU, Europese Commissie, EUR-Lex, Hof van Justitie EU, NAVO, VN-Veiligheidsraad, Witte Huis, EHRM/ICC/ICJ, IAEA/WHO/IMF, Bundesgesetzblatt, Belgisch Staatsblad, EMA) zit niet in de dagelijkse sweep: die bronnen worden alleen geraadpleegd om een Nederlandse haak te bevestigen.
+- De laag merkbaar omvat ook besluiten en verstoringen van organisaties die geen overheid zijn: pensioenfondsen (indexatie of verlaging), banken en betalingsverkeer, energieleveranciers en telecomaanbieders, grote werkgevers (sluiting, reorganisatie) en storingen van diensten waar veel mensen van afhangen. Een bron in deze laag die het verzamelscript niet kan lezen, loopt de sweep zelf na. Lukt dat niet, dan staat hij als "niet gecontroleerd" in het log. Besluit 15-12-2026.
 - De Tweede Kamer zit niet meer in de dagelijkse sweep. Kamerbrieven, moties en plannen komen alleen via de agenda, op het moment dat er gestemd of besloten wordt.
 - Beoordeeld = elk item dat tegen de vier criteria is gelegd, ook als het meteen afviel.
 - Niet gevonden is niet hetzelfde als niet gebeurd. Wat niet te controleren was, heet "niet gecontroleerd", nooit "bestaat niet" of "nog niet gepubliceerd".
@@ -169,6 +175,10 @@ Het model leert niet bij; het systeem wel, via wat hier wordt opgeschreven.
 - `haak`: de Nederlandse haak in één zin, of null.
 - `domein`: een van de negen waarden: overheid, rechter, toezichthouder, bedrijf, techniek, wetenschap en zorg, natuur en weer, werk, samenleving. Bij twijfel het dichtstbijzijnde domein, met de twijfel in `reden`.
 
+Sinds 15-12-2026 heeft elke logregel van 9 of hoger ook twee velden, voor de telling in de weekcheck:
+- `afzender`: van wie de primaire bron komt: overheid, rechter of toezichthouder, bedrijf of instelling, of geen.
+- `soort`: wat voor verandering het is: kabinetsbesluit, regel of dienst die ingaat, prijs of tarief, uitspraak, gebeurtenis, of overig.
+
 **Licht loggen.** Buitenlandse items zonder haak en terugblik-items onder de 9 worden licht gelogd: datum, kop, bron, score, uitkomst en één zin reden. Geen motivering per criterium. Kop, datum en bron blijven altijd, zodat de terugblik ze terugvindt als er later een haak komt.
 
 **Terugblik.** Elke sweep sluit af met gisteren: wat stond er bij NOS, NU.nl, RTL Nieuws, ANP Persportaal en Reuters dat niet beoordeeld is? Elk gemist item gaat in het log als `gemist`, met de oorzaak: bron ontbrak, bron niet uitgelezen, of verkeerd gescoord. Een item uit de terugblik heet alleen 'gemist' als het 9 of hoger scoort. Lagere items krijgen de uitkomst 'doorgestreept (terugblik)'.
@@ -183,6 +193,7 @@ Het model leert niet bij; het systeem wel, via wat hier wordt opgeschreven.
 
 **Bewaking.**
 - De verdeling over domeinen wordt bijgehouden om blinde vlekken te zien, niet om op te sturen. Er is geen quotum.
+- De weekcheck (de kalibratie op zondag) telt elke week de geplaatste en net-niet-berichten naar afzender (overheid, rechter of toezichthouder, bedrijf of instelling, geen afzender) en naar soort (kabinetsbesluit, regel of dienst die ingaat, prijs of tarief, uitspraak, gebeurtenis). Er is geen quotum. Komt vier weken op rij meer dan twee derde van de geplaatste berichten van de overheid, dan zoekt de weekcheck de oorzaak in de bronnen, niet in de lat. Besluit 15-12-2026.
 - De lat beweegt niet vanzelf. De vier criteria en 11/16 veranderen alleen door een bewust besluit van Robbert-Jan. Leren gaat over hoe er gescoord en waar er gezocht wordt, niet over hoe hoog de lat ligt.
 - Klikken, bereik en volgers zijn nooit een leersignaal.
 - Maandelijks vier cijfers: missers, aanpassingen door Robbert-Jan, verschillen tussen de twee sweeps, en het aandeel dagen met "Vandaag niets.". De eerste drie moeten dalen, het laatste moet stabiel blijven. Stijgt het aantal berichten per dag zonder dat het nieuws veranderde, dan zakt de lat ongemerkt.
@@ -247,3 +258,4 @@ Niets verschijnt zonder akkoord van Robbert-Jan. Ook "Vandaag niets." niet.
 - 1-11: bronnen en werkwijze in vier lagen (agenda, officieel, merkbaar, vangnet; haak alleen om een Nederlandse haak te bevestigen). Sweepvolgorde: agenda, officieel, merkbaar, vangnet, terugblik. De Tweede Kamer gaat uit de dagelijkse sweep en komt alleen via de agenda. Vangnet: NOS, NU.nl, RTL Nieuws, ANP Persportaal, Reuters; AP en BBC News vervallen. Nieuw: zondagstap agenda vullen en de permanente tegenproef met aandacht voor elke misser van 9 of hoger. Twee oordelen als regel: de inwerkingtreding van een eerder gepubliceerd besluit scoort nieuwheid 2; bij een heffing of tarief dat een sector afdraagt is de reikwijdte die van de sector. Criteria, drempel (11) en schaal (0 tot 4) ongewijzigd.
 - 2-11: op dagen met veel gelijktijdige inwerkingtredingen (1 januari, 1 juli) wordt elk besluit apart gescoord en komt alles van 11 of hoger in het bulletin, zonder maximum, met de agenda gevuld in de maand ervoor. De socials beginnen op zondag 8 november met de weekkaart van week 45, dagelijks vanaf maandag 9 november. ‘Bij twijfel de lagere stand’ blijft ongewijzigd tot de evaluatie na week 45. Criteria, drempel (11) en schaal (0 tot 4) ongewijzigd.
 - 4-11: wat alleen via ingewijden of uitgelekt bekend was (hardheid 1), telt niet als bekend voor de nieuwheid; de officiële bevestiging wordt beoordeeld alsof het uitlekken niet gebeurde. Aanleiding: het belastingplan en box 3 (uitgelekt 2-11, formeel ingediend 3-11, geplaatst als 2-3-3-3 = 11 met hardheid 2 en nieuwheid 3). Criteria, drempel (11) en schaal (0 tot 4) ongewijzigd.
+- 15-12: vier regels om te voorkomen dat het bulletin een verzamelpunt voor overheidsnieuws wordt. Aanleiding: van de eerste 13 geplaatste berichten hadden er 9 een overheid of publieke dienst als afzender, en geen van de 35 gelogde branden, stormen en ongelukken kwam boven de 8. De lat beweegt niet: net niet blijft net niet. 1. De laag merkbaar omvat ook organisaties die geen overheid zijn (pensioenfondsen, banken en betalingsverkeer, energie en telecom, grote werkgevers, storingen). 2. Een gebeurtenis wordt als geheel gescoord; reikwijdte volgt het cijfer van de bevoegde instantie; een gebeurtenis die niemand kon inplannen is nieuwheid 4, ook een storm met code rood, en alleen aangekondigde acties zijn 3. 3. De kop begint bij wat er voor de lezer verandert, niet bij wie het besloot. 4. De weekcheck telt afzender en soort, zonder quotum; logregels van 9 of hoger krijgen daarvoor de velden `afzender` en `soort`. Criteria, drempel (11) en schaal (0 tot 4) ongewijzigd.
