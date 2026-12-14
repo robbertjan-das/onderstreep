@@ -39,31 +39,15 @@
    ],
    "laag": "vangnet"
   },
-  "Autoriteit Persoonsgegevens": {
-   "eindpunten": [
-    {
-     "fout": "robots.txt staat dit niet toe",
-     "http": 0,
-     "leeg": false,
-     "ok": false,
-     "soort": "pagina",
-     "url": "https://www.autoriteitpersoonsgegevens.nl/actueel"
-    }
-   ],
-   "laag": "officieel"
-  },
   "Binnenlands Bestuur (vakmedium)": {
    "eindpunten": [
     {
-     "feeds_gevonden": [
-      "https://www.binnenlandsbestuur.nl/feeds/articles.rss"
-     ],
      "fout": null,
      "http": 200,
      "leeg": false,
      "ok": true,
-     "soort": "pagina",
-     "url": "https://www.binnenlandsbestuur.nl/"
+     "soort": "feed",
+     "url": "https://www.binnenlandsbestuur.nl/feeds/articles.rss"
     }
    ],
    "laag": "merkbaar"
@@ -73,26 +57,13 @@
     {
      "fout": null,
      "http": 200,
-     "leeg": false,
+     "leeg": true,
      "ok": true,
      "soort": "pagina",
      "url": "https://www.cbg-meb.nl/actueel/nieuws"
     }
    ],
    "laag": "officieel"
-  },
-  "CBR, Schiphol, drinkwaterbedrijven": {
-   "eindpunten": [
-    {
-     "fout": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-     "http": 0,
-     "leeg": false,
-     "ok": false,
-     "soort": "pagina",
-     "url": "https://www.cbr.nl"
-    }
-   ],
-   "laag": "merkbaar"
   },
   "CBS": {
    "eindpunten": [
@@ -227,7 +198,7 @@
      "leeg": false,
      "ok": true,
      "soort": "pagina",
-     "url": "https://www.nvwa.nl/actueel/nieuws"
+     "url": "https://www.nvwa.nl/actueel"
     },
     {
      "fout": null,
@@ -235,15 +206,7 @@
      "leeg": false,
      "ok": true,
      "soort": "pagina",
-     "url": "https://www.igj.nl/actueel/nieuws"
-    },
-    {
-     "fout": null,
-     "http": 200,
-     "leeg": false,
-     "ok": true,
-     "soort": "pagina",
-     "url": "https://www.ilent.nl/actueel/nieuws"
+     "url": "https://www.ilent.nl/actueel"
     }
    ],
    "laag": "officieel"
@@ -290,7 +253,7 @@
      "leeg": false,
      "ok": true,
      "soort": "pagina",
-     "url": "https://www.nctv.nl/actueel/nieuws"
+     "url": "https://www.nctv.nl/actueel"
     }
    ],
    "laag": "officieel"
@@ -352,8 +315,8 @@
      "http": 200,
      "leeg": false,
      "ok": true,
-     "soort": "pagina",
-     "url": "https://nieuws.ns.nl"
+     "soort": "feed",
+     "url": "https://nieuws.ns.nl/feed/nl"
     },
     {
      "fout": null,
@@ -395,7 +358,7 @@
      "leeg": false,
      "ok": true,
      "soort": "pagina",
-     "url": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen/overzicht"
+     "url": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen"
     }
    ],
    "laag": "merkbaar"
@@ -412,19 +375,6 @@
     }
    ],
    "laag": "officieel"
-  },
-  "Netbeheerders en TenneT, Gasunie": {
-   "eindpunten": [
-    {
-     "fout": "HTTP 403",
-     "http": 403,
-     "leeg": false,
-     "ok": false,
-     "soort": "pagina",
-     "url": "https://www.tennet.eu"
-    }
-   ],
-   "laag": "merkbaar"
   },
   "Nieuwe Oogst (vakmedium)": {
    "eindpunten": [
@@ -460,7 +410,7 @@
      "leeg": false,
      "ok": true,
      "soort": "pagina",
-     "url": "https://www.om.nl/actueel/nieuws"
+     "url": "https://www.om.nl/actueel"
     }
    ],
    "laag": "officieel"
@@ -481,20 +431,12 @@
   "RIVM en Gezondheidsraad": {
    "eindpunten": [
     {
-     "fout": "robots.txt staat dit niet toe",
-     "http": 0,
-     "leeg": false,
-     "ok": false,
-     "soort": "pagina",
-     "url": "https://www.rivm.nl/nieuws"
-    },
-    {
      "fout": null,
      "http": 200,
      "leeg": false,
      "ok": true,
      "soort": "pagina",
-     "url": "https://www.gezondheidsraad.nl/actueel/nieuws"
+     "url": "https://www.gezondheidsraad.nl/actueel"
     }
    ],
    "laag": "officieel"
@@ -515,15 +457,12 @@
   "Raad van State": {
    "eindpunten": [
     {
-     "feeds_gevonden": [
-      "https://www.raadvanstate.nl/actueel/nieuws/?rss=true"
-     ],
      "fout": null,
      "http": 200,
      "leeg": false,
      "ok": true,
-     "soort": "pagina",
-     "url": "https://www.raadvanstate.nl/actueel/nieuws/"
+     "soort": "feed",
+     "url": "https://www.raadvanstate.nl/actueel/nieuws/?rss=true"
     }
    ],
    "laag": "officieel"
@@ -531,42 +470,18 @@
   "Radar (AVROTROS)": {
    "eindpunten": [
     {
-     "feeds_gevonden": [
-      "https://radar.avrotros.nl/feed.rss"
-     ],
      "fout": null,
      "http": 200,
      "leeg": false,
      "ok": true,
-     "soort": "pagina",
-     "url": "https://radar.avrotros.nl/actueel"
+     "soort": "feed",
+     "url": "https://radar.avrotros.nl/feed.rss"
     }
    ],
    "laag": "merkbaar"
   },
-  "Rechtspraak": {
-   "eindpunten": [
-    {
-     "fout": "HTTP 403",
-     "http": 403,
-     "leeg": false,
-     "ok": false,
-     "soort": "pagina",
-     "url": "https://www.rechtspraak.nl/nieuwsoverzicht"
-    }
-   ],
-   "laag": "officieel"
-  },
   "Rijksoverheid, nieuws": {
    "eindpunten": [
-    {
-     "fout": "URLError: <urlopen error [Errno -2] Name or service not known>",
-     "http": 0,
-     "leeg": false,
-     "ok": false,
-     "soort": "feed",
-     "url": "https://feeds.rijksoverheid.nl/nieuws.rss"
-    },
     {
      "fout": null,
      "http": 200,
@@ -577,32 +492,6 @@
     }
    ],
    "laag": "officieel"
-  },
-  "Rijkswaterstaat, waterberichtgeving": {
-   "eindpunten": [
-    {
-     "fout": null,
-     "http": 200,
-     "leeg": true,
-     "ok": true,
-     "soort": "pagina",
-     "url": "https://waterberichtgeving.rws.nl"
-    }
-   ],
-   "laag": "officieel"
-  },
-  "Skipr (vakmedium)": {
-   "eindpunten": [
-    {
-     "fout": "HTTP 403",
-     "http": 403,
-     "leeg": false,
-     "ok": false,
-     "soort": "pagina",
-     "url": "https://www.skipr.nl/nieuws/"
-    }
-   ],
-   "laag": "merkbaar"
   },
   "Staatscourant en Staatsblad": {
    "eindpunten": [
@@ -651,19 +540,6 @@
    ],
    "laag": "agenda"
   },
-  "UWV, SVB, DUO, IND, Dienst Toeslagen, RDW, CAK": {
-   "eindpunten": [
-    {
-     "fout": null,
-     "http": 200,
-     "leeg": true,
-     "ok": true,
-     "soort": "pagina",
-     "url": "https://www.uwv.nl"
-    }
-   ],
-   "laag": "officieel"
-  },
   "Vakbonden FNV en CNV": {
    "eindpunten": [
     {
@@ -691,5 +567,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-14T23:28:35+01:00"
+ "gewijzigd": "2026-12-14T23:35:46+01:00"
 }
