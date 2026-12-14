@@ -6,6 +6,11 @@ on:
     # een externe wekker (cron-job.org) kan deze workflow daarom ook elk uur starten.
     - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      args:
+        description: "Opties voor verzamel.py, alleen om te testen (bijvoorbeeld --ruw URL). Met opties wordt er niets vastgelegd."
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -21,8 +26,11 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - id: run
-        run: python3 verzamel.py
+        env:
+          ARGS: ${{ inputs.args }}
+        run: python3 verzamel.py $ARGS
       - name: Vastleggen
+        if: ${{ inputs.args == '' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

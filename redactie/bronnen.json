@@ -142,10 +142,6 @@
       },
       "verzamel": [
         {
-          "soort": "feed",
-          "url": "https://feeds.rijksoverheid.nl/nieuws.rss"
-        },
-        {
           "soort": "pagina",
           "url": "https://www.rijksoverheid.nl/actueel"
         }
@@ -226,8 +222,8 @@
       },
       "verzamel": [
         {
-          "soort": "pagina",
-          "url": "https://www.raadvanstate.nl/actueel/nieuws/"
+          "soort": "feed",
+          "url": "https://www.raadvanstate.nl/actueel/nieuws/?rss=true"
         }
       ]
     },
@@ -645,8 +641,8 @@
       },
       "verzamel": [
         {
-          "soort": "pagina",
-          "url": "https://nieuws.ns.nl"
+          "soort": "feed",
+          "url": "https://nieuws.ns.nl/feed/nl"
         },
         {
           "soort": "pagina",
@@ -805,8 +801,8 @@
       },
       "verzamel": [
         {
-          "soort": "pagina",
-          "url": "https://radar.avrotros.nl/actueel"
+          "soort": "feed",
+          "url": "https://radar.avrotros.nl/feed.rss"
         }
       ]
     },
@@ -881,8 +877,8 @@
       },
       "verzamel": [
         {
-          "soort": "pagina",
-          "url": "https://www.binnenlandsbestuur.nl/"
+          "soort": "feed",
+          "url": "https://www.binnenlandsbestuur.nl/feeds/articles.rss"
         }
       ]
     },

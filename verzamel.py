@@ -52,6 +52,15 @@ GEZIEN_DAGEN = 45         # zo lang onthouden we een link die niet meer op de pa
 MAX_LINKS = 200           # per pagina
 SRU = "https://repository.overheid.nl/sru"
 LAGEN_MET_OMSCHRIJVING = {"agenda", "officieel"}  # nieuwssites: alleen kop en link
+# Rubrieken van de Staatscourant die nooit nieuws zijn (ruim 150 stuks per dag); worden niet bewaard.
+SRU_ROUTINE = {
+    "omgevingsvergunning", "omgevingsmelding", "deurwaardersexploot of betekening belastingdienst",
+    "gerechtelijke oproeping belanghebbenden", "faillissement, surseance van betaling of schuldsanering",
+    "ondercuratelestelling of handlichting", "echtscheiding of ontbinding", "handelsregister",
+    "ongewenstverklaring vreemdeling", "register beroepsbeoefenaren individuele gezondheidszorg",
+    "register streekproducten", "andere vergunning",
+}
+SRU_ROUTINE_KOPPEN = ("openbaar exploot",)
 
 
 # ---------------------------------------------------------------- ophalen
@@ -246,6 +255,7 @@ class Links(HTMLParser):
         self._buiten = 0
         self._href: str | None = None
         self._tekst: list[str] = []
+        self._alt = ""
         self._skip = 0
 
     def handle_starttag(self, tag, attrs):
@@ -259,11 +269,9 @@ class Links(HTMLParser):
                 self.feeds.append(a["href"])
         elif tag == "a" and a.get("href"):
             self._sluit()
-            self._href, self._tekst = a["href"], []
-            if a.get("title") and len(a["title"]) > 25:
-                self._tekst.append(a["title"] + " ")
-        elif tag == "img" and self._href is not None and a.get("alt") and not self._tekst:
-            self._tekst.append(a["alt"] + " ")
+            self._href, self._tekst, self._alt = a["href"], [], a.get("title") or ""
+        elif tag == "img" and self._href is not None and a.get("alt") and not self._alt:
+            self._alt = a["alt"]
 
     def handle_endtag(self, tag):
         if tag in self.BUITEN:
@@ -279,11 +287,32 @@ class Links(HTMLParser):
 
     def _sluit(self):
         if self._href is not None:
-            self.links.append((self._href, " ".join(self._tekst), self._buiten > 0))
-            self._href, self._tekst = None, []
+            tekst = " ".join(self._tekst)
+            if len(re.sub(r"\s+", " ", tekst).strip()) < 25:   # geen eigen tekst: title of alt
+                tekst = self._alt or tekst
+            self.links.append((self._href, tekst, self._buiten > 0))
+            self._href, self._tekst, self._alt = None, [], ""
 
 
 _GEEN_ARTIKEL = re.compile(r"\.(jpe?g|png|gif|svg|webp|css|js|ico|zip|mp[34]|woff2?)$", re.I)
+_MAANDEN = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september",
+            "oktober", "november", "december"]
+_DATUM_CIJFERS = re.compile(r"\b(\d{1,2})-(\d{1,2})-(20\d{2})\b")
+_DATUM_WOORD = re.compile(r"\b(\d{1,2}) (" + "|".join(_MAANDEN) + r") (20\d{2})\b", re.I)
+
+
+def datum_uit_tekst(t: str) -> str | None:
+    """Veel overzichtspagina's zetten de datum in de linktekst ('8 december 2026', '11-12-2026')."""
+    try:
+        m = _DATUM_WOORD.search(t)
+        if m:
+            return dt.datetime(int(m[3]), _MAANDEN.index(m[2].lower()) + 1, int(m[1]), tzinfo=NL).isoformat()
+        m = _DATUM_CIJFERS.search(t)
+        if m:
+            return dt.datetime(int(m[3]), int(m[2]), int(m[1]), tzinfo=NL).isoformat()
+    except ValueError:
+        pass
+    return None
 
 
 def lees_pagina(tekst: str, basis: str) -> tuple[list[dict], list[str]]:
@@ -310,12 +339,15 @@ def lees_pagina(tekst: str, basis: str) -> tuple[list[dict], list[str]]:
                 kop = kop[:helft].strip()
             if not url or url == basis_n or url in gezien:
                 continue
+            delen = urllib.parse.urlsplit(url)
+            if delen.path in ("", "/") and not delen.query:      # het logo, de voorpagina
+                continue
             if domein(urllib.parse.urlsplit(url).netloc) != eigen or _GEEN_ARTIKEL.search(urllib.parse.urlsplit(url).path):
                 continue
             if len(kop) < 25 or len(kop.split()) < 4:
                 continue
             gezien.add(url)
-            uit.append({"kop": kop, "url": url, "gepubliceerd": None, "omschrijving": ""})
+            uit.append({"kop": kop, "url": url, "gepubliceerd": datum_uit_tekst(kop), "omschrijving": ""})
         return uit
 
     items = kies(True)
@@ -405,6 +437,12 @@ def verwerk(bron: dict, ep: dict, vandaag: dt.date) -> dict:
             items += deel
         st["ok"] = st["fout"] is None and 200 <= st["http"] < 300
         # een lege dag (weekend) is bij de zoekdienst geen fout
+        alle = len(items)
+        items = [i for i in items
+                 if not ({r.strip().lower() for r in i.get("rubriek", "").split(";")} & SRU_ROUTINE)
+                 and i["kop"].strip().lower() not in SRU_ROUTINE_KOPPEN]
+        if alle != len(items):
+            print(f"  {blad}: {alle - len(items)} routinestukken niet bewaard, {len(items)} wel")
         return {"status": st, "items": items, "sleutel": f"sru:{blad}"}
 
     if not url:
@@ -453,7 +491,28 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--droog", action="store_true", help="niets wegschrijven")
     ap.add_argument("--alleen", default="", help="alleen bronnen met deze tekst in de naam")
+    ap.add_argument("--ruw", nargs="+", default=[], metavar="URL", help="toon wat de verzamelaar op deze adressen ziet en stop")
     args = ap.parse_args()
+
+    if args.ruw:
+        for adres in args.ruw:
+            a = haal(adres)
+            print(f"\n=== {adres}\n{a.status} {a.fout or ''} | {a.ctype} | {len(a.data)} bytes | {a.url}")
+            print("robots.txt staat het toe:", toegestaan(adres))
+            t = a.tekst()
+            print("adressen met rss, feed of atom:")
+            for m in list(dict.fromkeys(re.findall(r"""[\w:/.?=&%~+-]*(?:rss|feed|atom)[\w:/.?=&%~+-]*""", t, re.I)))[:15]:
+                print("   ", m[:160])
+            p = Links()
+            try:
+                p.feed(t)
+            except Exception as e:
+                print("html:", e)
+            p._sluit()
+            print(f"links: {len(p.links)}; aangekondigde feeds: {p.feeds}")
+            for href, tekst, in_nav in [l for l in p.links if not l[2]][:45]:
+                print("   ", href[:90], "|", schoon(tekst, 90))
+        return 0
 
     bronnen = json.loads(BRONNEN.read_text(encoding="utf-8"))["bronnen"]
     moment = nu()
