@@ -350,7 +350,14 @@ def lees_pagina(tekst: str, basis: str) -> tuple[list[dict], list[str]]:
             if len(kop) < 25 or len(kop.split()) < 4:
                 continue
             gezien.add(url)
-            uit.append({"kop": kop, "url": url, "gepubliceerd": datum_uit_tekst(kop), "omschrijving": ""})
+            wanneer = None
+            m = _GEDATEERD_PAD.search(delen.path)
+            if m:
+                try:
+                    wanneer = dt.datetime(int(m[2]), int(m[3]), int(m[4]), tzinfo=NL).isoformat()
+                except ValueError:
+                    pass
+            uit.append({"kop": kop, "url": url, "gepubliceerd": wanneer or datum_uit_tekst(kop), "omschrijving": ""})
         return uit
 
     items = kies(True)
