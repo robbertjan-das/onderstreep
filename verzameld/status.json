@@ -361,10 +361,10 @@
   "NS, ProRail": {
    "eindpunten": [
     {
-     "fout": "RemoteDisconnected: Remote end closed connection without response",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "feed",
      "url": "https://nieuws.ns.nl/feed/nl"
     },
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-15T05:00:51+01:00"
+ "gewijzigd": "2026-12-15T06:00:59+01:00"
 }
