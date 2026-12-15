@@ -204,10 +204,10 @@
   "Euronext Amsterdam, gereguleerd bedrijfsnieuws": {
    "eindpunten": [
     {
-     "fout": null,
-     "http": 200,
+     "fout": "TimeoutError: The read operation timed out",
+     "http": 0,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://live.euronext.com/en/markets/amsterdam/company-news"
     }
@@ -588,10 +588,10 @@
      "url": "sru:Staatsblad"
     },
     {
-     "fout": "TimeoutError: The read operation timed out",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "sru",
      "url": "sru:Staatscourant"
     }
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-15T00:21:10+01:00"
+ "gewijzigd": "2026-12-15T01:00:56+01:00"
 }
