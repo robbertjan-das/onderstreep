@@ -369,10 +369,10 @@
      "url": "https://nieuws.ns.nl/feed/nl"
     },
     {
-     "fout": "TimeoutError: The read operation timed out",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "pagina",
      "url": "https://www.prorail.nl/nieuws"
     }
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-15T15:00:53+01:00"
+ "gewijzigd": "2026-12-15T16:01:00+01:00"
 }
