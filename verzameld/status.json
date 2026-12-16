@@ -382,18 +382,18 @@
   "NU.nl": {
    "eindpunten": [
     {
-     "fout": null,
-     "http": 200,
+     "fout": "HTTP 403",
+     "http": 403,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "feed",
      "url": "https://www.nu.nl/rss/Algemeen"
     },
     {
-     "fout": null,
-     "http": 200,
+     "fout": "HTTP 403",
+     "http": 403,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "feed",
      "url": "https://www.nu.nl/rss/Economie"
     }
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-16T09:00:59+01:00"
+ "gewijzigd": "2026-12-16T09:05:09+01:00"
 }
