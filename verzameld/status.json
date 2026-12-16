@@ -403,10 +403,10 @@
   "NVWA, productwaarschuwingen en terugroepacties": {
    "eindpunten": [
     {
-     "fout": "URLError: <urlopen error _ssl.c:983: The handshake operation timed out>",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "pagina",
      "url": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen"
     }
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-16T08:00:57+01:00"
+ "gewijzigd": "2026-12-16T09:00:59+01:00"
 }
