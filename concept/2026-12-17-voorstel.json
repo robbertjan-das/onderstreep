@@ -1,0 +1,49 @@
+{
+  "datum": "2026-12-17",
+  "over": "2026-12-16",
+  "beoordeeld": 51,
+  "berichten": [
+    {
+      "id": "box3-werkelijk-rendement-2026-12-15",
+      "score": {
+        "hardheid": 3,
+        "reikwijdte": 3,
+        "houdbaarheid": 3,
+        "nieuwheid": 2
+      },
+      "label": "Geld",
+      "dossier": null,
+      "update": false,
+      "kop": "Box 3 gaat het werkelijke rendement op spaargeld en beleggingen belasten in plaats van een fictief rendement",
+      "wat": "De Eerste Kamer nam op 15 december 2026 de Wet werkelijk rendement box 3 aan, samen met de novelle Uitbreiding vermogenswinstbelasting box 3. Het fictieve rendement in box 3 vervalt. Belast wordt wat vermogen werkelijk opbrengt: rente, dividend en huur, plus waardestijging en waardedaling, met aftrek van kosten. Voor vastgoed en aandelen in start-ups wordt de waardestijging pas belast bij verkoop; huur en dividend wel in het jaar waarin ze binnenkomen. Volgens de memorie van antwoord gaat het nieuwe stelsel in op 1 januari 2028; de wet laat de datum aan een koninklijk besluit.",
+      "voor_wie": "Iedereen met spaargeld, beleggingen of een tweede woning boven de vrijstelling in box 3: volgens het kabinet 3,9 miljoen belastingplichtigen, van wie 1,4 miljoen in hun aangifte meer gegevens moeten aanleveren.",
+      "verloop": "De Hoge Raad oordeelde op 24 december 2021 dat het forfaitaire stelsel in strijd is met het Europees Verdrag voor de Rechten van de Mens. De Tweede Kamer nam het wetsvoorstel op 12 februari 2026 aan; de novelle werd op 3 november 2026 ingediend.",
+      "onbekend": "Het koninklijk besluit met de ingangsdatum is nog niet gepubliceerd. Wie er meer of minder gaat betalen, staat niet in de gelezen stukken.",
+      "bron": {
+        "naam": "Eerste Kamer, wetsvoorstel 36748, Wet werkelijk rendement box 3, aangenomen 15 december 2026",
+        "url": "https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box"
+      }
+    },
+    {
+      "id": "belastingplan-2027-2026-12-15",
+      "score": {
+        "hardheid": 3,
+        "reikwijdte": 4,
+        "houdbaarheid": 2,
+        "nieuwheid": 2
+      },
+      "label": "Geld",
+      "dossier": null,
+      "update": false,
+      "kop": "Tarieven voor inkomstenbelasting, vliegbelasting en reiskostenvergoeding voor 2027 liggen vast",
+      "wat": "De Eerste Kamer nam op 15 december 2026 het Belastingplan 2027 aan, samen met de wetten Overige fiscale maatregelen 2027 en Fiscale stimulering start-ups. Volgens het ministerie van Financiën gelden vanaf 1 januari 2027 onder meer deze bedragen. In box 1 loopt de eerste schijf tot 37.337 euro met 35,84 procent, de tweede tot 80.819 euro met 38,02 procent. Schijven en heffingskortingen gaan niet volledig mee met de inflatie. De arbeidskorting stijgt met 17 euro.\n\nDe vliegbelasting krijgt drie tarieven naar afstand: 31,04, 49,87 en 59,43 euro per persoon. De belastingvrije reiskostenvergoeding gaat van 0,23 naar 0,25 euro per kilometer. De zelfstandigenaftrek daalt van 1.200 naar 900 euro. De overdrachtsbelasting voor wie niet zelf in een woning gaat wonen, daalt van 8 naar 7 procent.",
+      "voor_wie": "Iedereen die in Nederland inkomstenbelasting betaalt, en daarnaast wie vliegt, een reiskostenvergoeding krijgt of als zelfstandige werkt.",
+      "verloop": "Het kabinet diende het Belastingplan 2027 op Prinsjesdag 2026 in. De wijzigingen gaan in op 1 januari 2027.",
+      "onbekend": "Het overzicht van het ministerie zegt niet per maatregel uit welke wet hij komt; een deel volgt uit eerder aangenomen wetten.",
+      "bron": {
+        "naam": "Eerste Kamer, stemming Belastingplan 2027 (37022), 15 december 2026; Rijksoverheid, Belangrijkste belastingwijzigingen 2027, 16 december 2026",
+        "url": "https://www.eerstekamer.nl/verslagdeel/20261215/belastingplan_2027"
+      }
+    }
+  ]
+}
