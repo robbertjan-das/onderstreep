@@ -382,18 +382,18 @@
   "NU.nl": {
    "eindpunten": [
     {
-     "fout": "HTTP 403",
-     "http": 403,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "feed",
      "url": "https://www.nu.nl/rss/Algemeen"
     },
     {
-     "fout": "HTTP 403",
-     "http": 403,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "feed",
      "url": "https://www.nu.nl/rss/Economie"
     }
@@ -580,18 +580,18 @@
   "Staatscourant en Staatsblad": {
    "eindpunten": [
     {
-     "fout": "TimeoutError: The read operation timed out",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "sru",
      "url": "sru:Staatsblad"
     },
     {
-     "fout": "TimeoutError: The read operation timed out",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "sru",
      "url": "sru:Staatscourant"
     }
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-16T20:00:53+01:00"
+ "gewijzigd": "2026-12-16T21:00:49+01:00"
 }
