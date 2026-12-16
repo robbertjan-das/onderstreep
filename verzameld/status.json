@@ -204,10 +204,10 @@
   "Euronext Amsterdam, gereguleerd bedrijfsnieuws": {
    "eindpunten": [
     {
-     "fout": "HTTP 503",
-     "http": 503,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "pagina",
      "url": "https://live.euronext.com/en/markets/amsterdam/company-news"
     }
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-16T03:00:57+01:00"
+ "gewijzigd": "2026-12-16T04:00:55+01:00"
 }
