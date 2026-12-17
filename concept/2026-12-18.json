@@ -1,0 +1,28 @@
+{
+  "datum": "2026-12-18",
+  "over": "2026-12-17",
+  "beoordeeld": 58,
+  "berichten": [
+    {
+      "id": "ecb-renteverhoging-2026-12-17",
+      "score": {
+        "hardheid": 3,
+        "reikwijdte": 3,
+        "houdbaarheid": 2,
+        "nieuwheid": 3
+      },
+      "label": "Geld",
+      "dossier": null,
+      "update": false,
+      "kop": "De rente in het eurogebied gaat op 23 december met 0,25 procentpunt omhoog",
+      "wat": "De Europese Centrale Bank verhoogde op 17 december 2026 de drie beleidsrentes met 0,25 procentpunt. Vanaf 23 december 2026 is de depositorente 2,75 procent, de rente op de basisherfinancieringstransacties 2,90 procent en de rente op de marginale beleningsfaciliteit 3,15 procent. Volgens de ECB duurt de energieschok die in maart begon langer dan verwacht en moet het besluit voorkomen dat hogere energieprijzen doorwerken in andere prijzen. De ECB verwacht in het eurogebied een inflatie van 3,1 procent in 2026 en in 2027, 2,3 procent in 2028 en 2,0 procent in 2029.",
+      "voor_wie": "Wie spaart of leent bij een bank in het eurogebied. Banken lenen en stallen zelf geld tegen deze rentes; of en wanneer zij hun spaarrentes en de rentes op leningen en hypotheken aanpassen, bepalen ze zelf.",
+      "verloop": "De ECB stelde haar inflatieramingen naar boven bij ten opzichte van september, vooral door hogere energieprijzen. De bank legt zich niet vast op een rentepad en beslist per vergadering op basis van de cijfers van dat moment.",
+      "onbekend": "Of en wanneer banken in Nederland hun spaar- en hypotheekrentes aanpassen. Het persbericht noemt de vorige rentestanden niet.",
+      "bron": {
+        "naam": "Europese Centrale Bank, Monetary policy decisions, 17 december 2026",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      }
+    }
+  ]
+}
