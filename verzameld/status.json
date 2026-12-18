@@ -183,10 +183,10 @@
      "url": "https://www.vattenfall.nl/nieuws/"
     },
     {
-     "fout": "ParseError: no element found: line 1, column 0",
+     "fout": null,
      "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "feed",
      "url": "https://www.kpn.com/overons/nieuws/feed/nl"
     },
@@ -541,10 +541,10 @@
   "Raad van State": {
    "eindpunten": [
     {
-     "fout": null,
-     "http": 200,
+     "fout": "TimeoutError: The read operation timed out",
+     "http": 0,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "feed",
      "url": "https://www.raadvanstate.nl/actueel/nieuws/?rss=true"
     }
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-18T06:29:40+01:00"
+ "gewijzigd": "2026-12-18T07:00:48+01:00"
 }
