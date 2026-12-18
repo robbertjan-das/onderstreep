@@ -16,10 +16,10 @@
   "AFM": {
    "eindpunten": [
     {
-     "fout": null,
-     "http": 200,
+     "fout": "HTTP 503",
+     "http": 503,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://www.afm.nl/nl-nl/sector/actueel"
     }
@@ -154,10 +154,10 @@
   "Eerste Kamer": {
    "eindpunten": [
     {
-     "fout": null,
-     "http": 200,
+     "fout": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+     "http": 0,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://www.eerstekamer.nl/stemmingen_per_vergaderdag"
     }
@@ -183,10 +183,10 @@
      "url": "https://www.vattenfall.nl/nieuws/"
     },
     {
-     "fout": null,
+     "fout": "ParseError: no element found: line 1, column 0",
      "http": 200,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "feed",
      "url": "https://www.kpn.com/overons/nieuws/feed/nl"
     },
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-18T16:00:55+01:00"
+ "gewijzigd": "2026-12-18T18:00:55+01:00"
 }
