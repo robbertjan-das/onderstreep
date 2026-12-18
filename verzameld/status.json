@@ -16,8 +16,8 @@
   "AFM": {
    "eindpunten": [
     {
-     "fout": "HTTP 503",
-     "http": 503,
+     "fout": "URLError: <urlopen error timed out>",
+     "http": 0,
      "leeg": false,
      "ok": false,
      "soort": "pagina",
@@ -154,10 +154,10 @@
   "Eerste Kamer": {
    "eindpunten": [
     {
-     "fout": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "pagina",
      "url": "https://www.eerstekamer.nl/stemmingen_per_vergaderdag"
     }
@@ -175,18 +175,18 @@
      "url": "https://nieuws.eneco.nl/feed/nl"
     },
     {
-     "fout": null,
-     "http": 200,
+     "fout": "HTTP 403",
+     "http": 403,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://www.vattenfall.nl/nieuws/"
     },
     {
-     "fout": "ParseError: no element found: line 1, column 0",
+     "fout": null,
      "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "feed",
      "url": "https://www.kpn.com/overons/nieuws/feed/nl"
     },
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-18T18:00:55+01:00"
+ "gewijzigd": "2026-12-18T19:00:52+01:00"
 }
