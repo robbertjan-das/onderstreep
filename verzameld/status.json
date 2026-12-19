@@ -16,8 +16,8 @@
   "AFM": {
    "eindpunten": [
     {
-     "fout": "URLError: <urlopen error timed out>",
-     "http": 0,
+     "fout": "HTTP 503",
+     "http": 503,
      "leeg": false,
      "ok": false,
      "soort": "pagina",
@@ -89,10 +89,10 @@
      "url": "https://www.cbs.nl/nl-nl/publicatieplanning"
     },
     {
-     "fout": null,
-     "http": 200,
+     "fout": "TimeoutError: The read operation timed out",
+     "http": 0,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://www.cbs.nl/nl-nl"
     }
@@ -601,10 +601,10 @@
   "Tweede Kamer": {
    "eindpunten": [
     {
-     "fout": null,
-     "http": 200,
+     "fout": "HTTP 400",
+     "http": 400,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen"
     }
@@ -614,10 +614,10 @@
   "Tweede Kamer, brieven van de regering": {
    "eindpunten": [
     {
-     "fout": null,
-     "http": 200,
+     "fout": "HTTP 504",
+     "http": 504,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://www.tweedekamer.nl/kamerstukken/brieven_regering"
     }
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-19T06:00:46+01:00"
+ "gewijzigd": "2026-12-19T15:00:51+01:00"
 }
