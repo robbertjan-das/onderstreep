@@ -16,10 +16,10 @@
   "AFM": {
    "eindpunten": [
     {
-     "fout": "HTTP 503",
-     "http": 503,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "pagina",
      "url": "https://www.afm.nl/nl-nl/sector/actueel"
     }
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-19T19:00:52+01:00"
+ "gewijzigd": "2026-12-19T23:00:46+01:00"
 }
