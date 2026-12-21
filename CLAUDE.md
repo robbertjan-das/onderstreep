@@ -22,7 +22,7 @@ Statische site van Onderstreep, een Nederlands nieuwsbulletin dat elke ochtend o
 - Het draait op GitHub (`.github/workflows/verzamel.yml`) en legt zelf vast in `verzameld/`. Doe daarom vóór elke push `git pull --rebase`.
 - Regels met `"basis": true` stonden al op een pagina bij de eerste meting van dat eindpunt en zijn geen nieuws.
 - Bij nieuwssites (laag vangnet) worden alleen kop en link bewaard; de repository is openbaar.
-- De sweep leest `verzameld/` in plaats van zelf te zoeken, en voert elk item van 9 of hoger terug naar de primaire bron.
+- De sweep leest `verzameld/` in plaats van zelf te zoeken, en voert elk item van 9 of hoger terug naar de primaire bron. De automatische sweep (geplande taak bij Claude) volgt `redactie/avondsweep.md`; verbeteringen aan het verloop horen in dat bestand, niet in de taak.
 - Proefdraaien zonder iets weg te schrijven: `python3 verzamel.py --droog --alleen NOS`.
 
 ## Pauze
