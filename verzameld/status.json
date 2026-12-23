@@ -588,10 +588,10 @@
      "url": "sru:Staatsblad"
     },
     {
-     "fout": null,
-     "http": 200,
+     "fout": "URLError: <urlopen error _ssl.c:983: The handshake operation timed out>",
+     "http": 0,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "sru",
      "url": "sru:Staatscourant"
     }
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-23T01:00:52+01:00"
+ "gewijzigd": "2026-12-23T03:28:16+01:00"
 }
