@@ -191,10 +191,10 @@
      "url": "https://www.kpn.com/overons/nieuws/feed/nl"
     },
     {
-     "fout": "IncompleteRead: IncompleteRead(24576 bytes read)",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "feed",
      "url": "https://newsroom.odido.nl/tagfeed/nl/tags/nieuws"
     }
@@ -601,10 +601,10 @@
   "Tweede Kamer": {
    "eindpunten": [
     {
-     "fout": null,
-     "http": 200,
+     "fout": "HTTP 400",
+     "http": 400,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen"
     }
@@ -614,10 +614,10 @@
   "Tweede Kamer, brieven van de regering": {
    "eindpunten": [
     {
-     "fout": null,
-     "http": 200,
+     "fout": "HTTP 400",
+     "http": 400,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://www.tweedekamer.nl/kamerstukken/brieven_regering"
     }
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-24T05:00:50+01:00"
+ "gewijzigd": "2026-12-24T06:00:49+01:00"
 }
