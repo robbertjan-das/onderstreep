@@ -614,10 +614,10 @@
   "Tweede Kamer, brieven van de regering": {
    "eindpunten": [
     {
-     "fout": "HTTP 504",
-     "http": 504,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "pagina",
      "url": "https://www.tweedekamer.nl/kamerstukken/brieven_regering"
     }
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-24T00:04:12+01:00"
+ "gewijzigd": "2026-12-24T01:00:50+01:00"
 }
