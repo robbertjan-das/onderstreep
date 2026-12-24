@@ -510,13 +510,21 @@ def tekst_uit_html(pagina: str) -> str:
     t = t.replace("\xa0", " ")
     t = re.sub(r"[ \t\r\f\v]+", " ", t)
     t = re.sub(r" ?\n ?", "\n", t)
-    return re.sub(r"\n{2,}", "\n", t).strip()
+    t = re.sub(r"\n{2,}", "\n", t).strip()
+    # de knoppen boven het stuk (PDF, Informatie, Printen, Delen) horen niet bij de tekst
+    regels = t.split("\n")
+    for i, r in enumerate(regels[:15]):
+        if r.strip() == "Delen":
+            regels = regels[i + 1:]
+            break
+    return "\n".join(regels).strip()
 
 
 def inwerkingtreding(t: str) -> list[str]:
     """Zinnen over de ingangsdatum, ook als ze voorbij de afkapgrens staan."""
     zinnen = []
-    for m in re.finditer(r"[^\n.]*\b(?:treedt|treden) in werking\b[^\n.]*\.?|[^\n.]*\bwerkt terug\b[^\n.]*\.?", t):
+    plat = t.replace("\n", " ")
+    for m in re.finditer(r"[^.]{0,200}\b(?:treedt|treden) in werking\b[^.]{0,250}\.?|[^.]{0,200}\bwerkt terug\b[^.]{0,250}\.?", plat):
         z = m.group(0).strip()
         if 20 <= len(z) and z not in zinnen:
             zinnen.append(z[:400])
