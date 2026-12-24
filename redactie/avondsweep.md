@@ -24,6 +24,7 @@ Robbert-Jan is er niet bij. Stel geen vragen tussendoor en werk door tot het ein
 
 Elk bericht van 9 of hoger gaat terug naar de primaire bron. In deze volgorde:
 
+0. Heeft de regel in `verzameld/` een veld `tekst`, lees dan dat bestand: het is de tekst van het besluit uit het Staatsblad of de Staatscourant en telt als de primaire bron gelezen. De ingangsdatum staat in het veld `inwerkingtreding`. Is de tekst afgekapt en ontbreekt wat je nodig hebt, ga dan verder met stap 1.
 1. Haal de pagina op met `curl` in de shell. Dat werkt alleen voor sites die Robbert-Jan voor de werkruimte heeft toegestaan. Weigert de verbinding, probeer dan geen andere route naar dezelfde site vanuit de shell.
 2. Zoek anders het stuk op het web en open het adres uit het zoekresultaat. Open geen adres rechtstreeks uit `verzameld/` met het webhulpmiddel: dat levert een toestemmingsvraag op waar niemand op antwoordt.
 3. Lukt geen van beide: zet "niet gecontroleerd" in `reden`, en plaats het bericht niet.

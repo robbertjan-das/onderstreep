@@ -20,10 +20,12 @@ Statische site van Onderstreep, een Nederlands nieuwsbulletin dat elke ochtend o
 
 - `verzamel.py` leest de eindpunten uit het veld `verzamel` in `redactie/bronnen.json` (feed, pagina of sru) en bewaart elk nieuw item als één regel in `verzameld/JJJJ-MM-DD.jsonl` (datum van ophalen, Nederlandse tijd). `verzameld/gezien.json` onthoudt wat al gezien is; `verzameld/status.json` zegt per eindpunt of het lukte en welke feeds een pagina zelf aankondigt.
 - Het draait op GitHub (`.github/workflows/verzamel.yml`) en legt zelf vast in `verzameld/`. Doe daarom vóór elke push `git pull --rebase`.
+- Van besluiten van algemene strekking in Staatsblad en Staatscourant (wetten, AMvB's, regelingen, beleidsregels, avv's, adviezen van de Raad van State) bewaart het script ook de tekst, in `verzameld/tekst/<nummer>.txt`; de regel in het dagbestand verwijst ernaar in het veld `tekst` en heeft de zinnen over de ingangsdatum in `inwerkingtreding`. Teksten boven de 30.000 tekens zijn afgekapt (begin en slot). Stukken over personen krijgen geen tekst.
+- Het eindpunt `rechtspraak` leest de open data van de Rechtspraak: nieuwe uitspraken van de Hoge Raad, de Centrale Raad van Beroep en het College van Beroep voor het bedrijfsleven, met de inhoudsindicatie in `omschrijving`. Uitspraken komen vaak dagen tot weken na de uitspraakdatum online; die datum staat in de kop. De Raad van State komt via zijn eigen nieuwspagina (168 uitspraken per woensdag is te veel).
 - Regels met `"basis": true` stonden al op een pagina bij de eerste meting van dat eindpunt en zijn geen nieuws.
 - Bij nieuwssites (laag vangnet) worden alleen kop en link bewaard; de repository is openbaar.
 - De sweep leest `verzameld/` in plaats van zelf te zoeken, en voert elk item van 9 of hoger terug naar de primaire bron. De automatische sweep (geplande taak bij Claude) volgt `redactie/avondsweep.md`; verbeteringen aan het verloop horen in dat bestand, niet in de taak.
-- Proefdraaien zonder iets weg te schrijven: `python3 verzamel.py --droog --alleen NOS`.
+- Proefdraaien zonder iets weg te schrijven: `python3 verzamel.py --droog --alleen NOS`. Met `--vers` erbij doet het script alsof niets eerder gezien is.
 
 ## Pauze
 

@@ -176,13 +176,13 @@
       "url": "https://www.rechtspraak.nl",
       "laag": "officieel",
       "levert": "uitspraken en persberichten van rechtbanken en hoven",
-      "toegang": "pagina en open data; gecontroleerd 4-11-2026 (sweep 3-11): nieuws via https://www.rechtspraak.nl/nieuwsoverzicht (200, lijst met plaats en datum; oude paden /Nieuws en /rss geven 404). Uitspraken via open data https://data.rechtspraak.nl/uitspraken/zoeken?modified=JJJJ-MM-DDT00:00:00&max=N (200, Atom). Een filter op creator gaf bij proef onbruikbare resultaten, dus eerst zonder filter lezen. Verzamelscript (getest 14-12-2026): https://www.rechtspraak.nl/nieuwsoverzicht weigert het script (HTTP 403); niet automatisch te verzamelen, in de sweep zelf nalopen.",
+      "toegang": "pagina en open data; gecontroleerd 4-11-2026 (sweep 3-11): nieuws via https://www.rechtspraak.nl/nieuwsoverzicht (200, lijst met plaats en datum; oude paden /Nieuws en /rss geven 404). Uitspraken via open data https://data.rechtspraak.nl/uitspraken/zoeken?modified=JJJJ-MM-DDT00:00:00&max=N (200, Atom). Een filter op creator gaf bij proef onbruikbare resultaten, dus eerst zonder filter lezen. Verzamelscript (getest 14-12-2026): https://www.rechtspraak.nl/nieuwsoverzicht weigert het script (HTTP 403); niet automatisch te verzamelen, in de sweep zelf nalopen. Sinds 24-12-2026 leest het verzamelscript de open data: uitspraken van Hoge Raad, Centrale Raad van Beroep en College van Beroep voor het bedrijfsleven, met het filter creator=http://standaarden.overheid.nl/owms/terms/<naam> (getest: werkt). De nieuwspagina en de rechtbanken en hoven loopt de sweep nog zelf na.",
       "opbrengst": {
         "items_9_plus": 0,
         "onleesbaar": 0,
         "bijgewerkt": null
       },
-      "verzamel": []
+      "verzamel": [{"soort": "rechtspraak", "instanties": ["HR", "CRVB", "CBB"]}]
     },
     {
       "naam": "Hoge Raad",
