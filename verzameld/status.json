@@ -601,10 +601,10 @@
   "Tweede Kamer": {
    "eindpunten": [
     {
-     "fout": "HTTP 400",
-     "http": 400,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "pagina",
      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen"
     }
@@ -614,10 +614,10 @@
   "Tweede Kamer, brieven van de regering": {
    "eindpunten": [
     {
-     "fout": "HTTP 400",
-     "http": 400,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "pagina",
      "url": "https://www.tweedekamer.nl/kamerstukken/brieven_regering"
     }
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-24T06:00:49+01:00"
+ "gewijzigd": "2026-12-24T07:00:45+01:00"
 }
