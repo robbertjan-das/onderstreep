@@ -614,10 +614,10 @@
   "Tweede Kamer": {
    "eindpunten": [
     {
-     "fout": "HTTP 504",
-     "http": 504,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "pagina",
      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen"
     }
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-24T12:35:35+01:00"
+ "gewijzigd": "2026-12-24T13:00:52+01:00"
 }
