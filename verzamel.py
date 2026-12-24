@@ -13,7 +13,7 @@ Drie soorten eindpunten:
   rechtspraak  de open data van de Rechtspraak: nieuwe uitspraken van de hoogste rechters
 
 Van besluiten van algemene strekking in Staatsblad en Staatscourant wordt ook de
-tekst bewaard, in verzameld/tekst/<nummer>.txt, zodat de sweep het besluit zelf
+tekst bewaard (van de webpagina op zoek.officielebekendmakingen.nl), in verzameld/tekst/<nummer>.txt, zodat de sweep het besluit zelf
 kan lezen. Stukken over personen (nalatenschappen, beschikkingen) krijgen geen tekst.
 
 Alleen de standaardbibliotheek. Eén bron die faalt, stopt de rest niet.
@@ -433,13 +433,6 @@ def lees_sru(data: bytes) -> tuple[list[dict], int]:
         ident = next((v for v in veld.get("identifier", []) if re.match(r"^[a-z]+-\d{4}-\d+", v)), None)
         if not ident:
             continue
-        xml_adres = ""
-        for el in rec.iter():
-            if lname(el) == "itemUrl" and (el.text or "").strip():
-                adres = el.text.strip()
-                if el.get("manifestation") == "xml" or re.search(r"/xml/|\.xml(?:[?#]|$)", adres, re.I):
-                    xml_adres = adres
-                    break
         types = [t for t in dict.fromkeys(veld.get("type", [])) if len(t) < 80]
         items.append({
             "kop": schoon((veld.get("title") or [""])[0], 400),
@@ -449,43 +442,72 @@ def lees_sru(data: bytes) -> tuple[list[dict], int]:
             "nummer": ident,
             "rubriek": "; ".join(types),
             "afzender": "; ".join(dict.fromkeys(veld.get("creator", [])))[:200],
-            "_xml": xml_adres,
         })
     return items, totaal
 
 
 # ---------------------------------------------------------------- tekst van een bekendmaking
 
-_BLOK = {"al", "p", "li", "lid", "artikel", "kop", "titel", "tussenkop", "intitule", "aanhef", "considerans",
-         "wij", "afkondiging", "regeling-sluiting", "wetsluiting", "slotformulering", "ondertekening", "row",
-         "entry", "divisie", "paragraaf", "hoofdstuk", "bijlage", "nota-toelichting", "toelichting", "table",
-         "circulaire-tekst", "tekst", "zakelijke-mededeling-tekst", "regeling-tekst", "definitie", "lijst"}
-_SLA_OVER = {"meta", "metadata", "kopblad", "plaatje", "illustratie"}
+_BLOK = {"p", "div", "li", "ul", "ol", "tr", "table", "h1", "h2", "h3", "h4", "h5", "h6", "br", "section",
+         "article", "dl", "dt", "dd", "blockquote", "td", "th"}
+_SLA_OVER = {"script", "style", "nav", "header", "footer", "form", "noscript", "svg", "button", "aside"}
+_KERN = {"broodtekst", "main", "content", "inhoud"}
 
 
-def tekst_uit_xml(data: bytes) -> str:
-    """Leesbare tekst uit het XML van een officiële bekendmaking."""
-    root = ET.fromstring(data)
-    uit: list[str] = []
+class Leestekst(HTMLParser):
+    """Leesbare tekst uit de webpagina van een officiële bekendmaking, zonder menu en voet."""
 
-    def loop(el) -> None:
-        naam = lname(el)
-        if naam in _SLA_OVER:
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.alles: list[str] = []
+        self.kern: list[str] = []
+        self.weg = 0          # diepte binnen een onderdeel dat we overslaan
+        self.in_kern = 0      # diepte binnen het hoofddeel van de pagina
+        self.stapel: list[tuple[str, bool, bool]] = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("br", "hr", "img", "meta", "link", "input"):
+            self._zet("\n")
             return
-        blok = naam in _BLOK
-        if blok:
-            uit.append("\n")
-        if el.text:
-            uit.append(el.text)
-        for kind in el:
-            loop(kind)
-            if kind.tail:
-                uit.append(kind.tail)
-        if blok:
-            uit.append("\n")
+        a = dict(attrs)
+        is_weg = tag in _SLA_OVER
+        is_kern = tag == "main" or (a.get("id") or "").lower() in _KERN
+        self.stapel.append((tag, is_weg, is_kern))
+        self.weg += is_weg
+        self.in_kern += is_kern
+        if tag in _BLOK:
+            self._zet("\n")
 
-    loop(root)
-    t = "".join(uit).replace("\xa0", " ")
+    def handle_endtag(self, tag):
+        for i in range(len(self.stapel) - 1, -1, -1):
+            if self.stapel[i][0] == tag:
+                for _, is_weg, is_kern in self.stapel[i:]:
+                    self.weg -= is_weg
+                    self.in_kern -= is_kern
+                del self.stapel[i:]
+                break
+        if tag in _BLOK:
+            self._zet("\n")
+
+    def handle_data(self, data):
+        self._zet(data)
+
+    def _zet(self, t: str) -> None:
+        if self.weg:
+            return
+        self.alles.append(t)
+        if self.in_kern:
+            self.kern.append(t)
+
+
+def tekst_uit_html(pagina: str) -> str:
+    p = Leestekst()
+    p.feed(pagina)
+    p.close()
+    t = "".join(p.kern)
+    if len(t.strip()) < 200:
+        t = "".join(p.alles)
+    t = t.replace("\xa0", " ")
     t = re.sub(r"[ \t\r\f\v]+", " ", t)
     t = re.sub(r" ?\n ?", "\n", t)
     return re.sub(r"\n{2,}", "\n", t).strip()
@@ -505,21 +527,21 @@ def inwerkingtreding(t: str) -> list[str]:
 
 def wil_tekst(it: dict) -> bool:
     rubrieken = {r.strip().lower() for r in (it.get("rubriek") or "").split(";")}
-    return bool(it.get("_xml")) and bool(rubrieken & TEKST_RUBRIEKEN)
+    return bool(rubrieken & TEKST_RUBRIEKEN)
 
 
 def haal_tekst(it: dict) -> dict:
     """Haalt de tekst van één bekendmaking op. Lukt dat niet, dan staat de reden in "fout"."""
-    adres = it["_xml"]
+    adres = it["url"]      # de webpagina op zoek.officielebekendmakingen.nl; robots.txt staat die toe
     if not toegestaan(adres):
         return {"fout": f"robots.txt staat {adres} niet toe"}
     a = haal(adres)
     if not a.ok:
         return {"fout": f"{adres} -> {a.fout or a.status}"}
     try:
-        t = tekst_uit_xml(a.data)
-    except ET.ParseError as e:
-        return {"fout": f"{adres} -> XML: {str(e)[:80]}"}
+        t = tekst_uit_html(a.tekst())
+    except Exception as e:
+        return {"fout": f"{adres} -> {type(e).__name__}: {str(e)[:80]}"}
     if len(t) < 200:
         return {"fout": f"{adres} -> te weinig tekst ({len(t)} tekens)"}
     ingang = inwerkingtreding(t)
@@ -781,11 +803,11 @@ def main() -> int:
             if soort == "pagina" and eerste_keer:
                 regel["basis"] = True     # stond er al bij de eerste meting: geen nieuws
             if soort == "sru" and wil_tekst(it):
-                regel["_xml"] = it["_xml"]
+                regel["_tekst"] = True
             nieuw.append(regel)
 
     # de tekst van nieuwe besluiten erbij halen
-    met_tekst = [r for r in nieuw if r.get("_xml")][:TEKST_PER_RUN]
+    met_tekst = [r for r in nieuw if r.get("_tekst")][:TEKST_PER_RUN]
     teksten: dict[str, dict] = {}
     mislukt: list[str] = []
     if met_tekst:
@@ -803,7 +825,7 @@ def main() -> int:
         for fout in mislukt[:5]:
             print(f"  TEKST {fout}")
     for r in nieuw:
-        r.pop("_xml", None)
+        r.pop("_tekst", None)
 
     # opruimen: links die lang niet meer op een pagina stonden
     grens = (vandaag - dt.timedelta(days=GEZIEN_DAGEN)).isoformat()
