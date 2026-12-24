@@ -169,7 +169,7 @@
     {
      "fout": null,
      "http": 200,
-     "leeg": false,
+     "leeg": true,
      "ok": true,
      "soort": "feed",
      "url": "https://nieuws.eneco.nl/feed/nl"
@@ -183,10 +183,10 @@
      "url": "https://www.vattenfall.nl/nieuws/"
     },
     {
-     "fout": null,
+     "fout": "ParseError: no element found: line 1, column 0",
      "http": 200,
-     "leeg": true,
-     "ok": true,
+     "leeg": false,
+     "ok": false,
      "soort": "feed",
      "url": "https://www.kpn.com/overons/nieuws/feed/nl"
     },
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-24T07:48:14+01:00"
+ "gewijzigd": "2026-12-24T10:00:51+01:00"
 }
