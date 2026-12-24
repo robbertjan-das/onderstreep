@@ -1,0 +1,817 @@
+Handboek digitale vervanging archiefbescheiden Rijksdienst voor het Cultureel Erfgoed
+https://zoek.officielebekendmakingen.nl/stcrt-2026-45217.html
+Ministerie van Onderwijs, Cultuur en Wetenschap
+
+Handboek digitale vervanging archiefbescheiden Rijksdienst voor het Cultureel Erfgoed
+Colofon
+Directie
+Rijksdienst voor het Cultureel Erfgoed
+Wettelijke Taken
+Hoofd
+Dhr. Gerrit Lensink
+Contactpersoon
+J. de Wilde
+M 06 55736487
+j.de.wilde@cultureelerfgoed.nl
+I.C.G. van Rijnberk
+M 06 25637091
+i.van.rijnberk@cultureelerfgoed.nl
+Ministerie van Onderwijs, Cultuur en Wetenschap
+Rijksdienst voor het Cultureel Erfgoed
+Smallepad 5 | 3811 MG | Amersfoort
+Postbus 1600 | 3800 BP | Amersfoort
+www.cultureelerfgoed.nl
+Auteurs
+J. de Wilde
+H. Schuthof
+I.C.G. van Rijnberk
+Versienummer
+0.9, 25-8-2026
+Distributielijst
+Versie
+Datum
+Aan
+Akkoord (J/N)
+0.7
+27 januari 2026
+Coördinatie Informatiebeheer
+J
+0.8
+31 maart 2026
+Juridische Zaken
+J
+0.9
+19 juni 2026
+CIO
+J
+0.9
+3 juli 2026
+Bibliotheek & Archiefcollecties
+J
+0.9
+2 juli 2026
+Wettelijke Taken
+J
+Inhoud
+Colofon
+Distributielijst
+Inhoud
+Inleiding
+Digitaal Archiefbeheer
+Reikwijdte van het vervangingsproces
+Organisatieonderdelen waarvoor de werkwijze geldt
+Beschrijving van de te vervangen archiefbescheiden
+Archiefbescheiden waarop vervanging niet van toepassing is
+Archiefcollecties als erfgoed
+Archieven die zijn uitgezonderd van vervanging
+Verantwoordelijkheden en Bevoegdheden
+Organisatie en taken bestuursdepartement OCW
+Organisatie en taken RCE
+Verantwoordelijkheden en bevoegdheden archiefbeheer
+Inrichting van de vervangingsprocessen
+Vervanging na interne digitalisering
+Vervanging na externe digitalisering
+Werkzaamheden voorbereiding digitalisering
+Afspraken transport / omgang met het materiaal
+Werkzaamheden scanning, controle, data-entry en archivering
+Werkzaamheden ontvangst
+Werkzaamheden scannen
+Werkzaamheden beoordelen imagekwaliteit
+Werkzaamheden data-entry
+Werkzaamheden archivering
+Ontvangst digitale bestanden en inladen in DMS
+Metadatering
+Hardware, software en specificatie van de scanners
+Beschrijving hardware
+Beschrijving software
+Proces van vernietiging
+Verklaring van vervanging
+Vernietiging na interne digitalisering
+Vernietiging na externe digitalisering
+Actualiseren handboek
+Beheren handboek
+Bijlagen
+Bijlage 1: Tabel taken informatiebeheer
+Bijlage 2: Eisen voor digitalisering van analoge archieven
+Scankwaliteit en kleurgebruik
+Documentaire oplevering gedigitaliseerd archief
+Bestandsformaten
+OCR en toegankelijkheid
+Kwaliteitsborging
+Metadata
+Authenticiteit en bewijsvoering
+Opslag en duurzaamheid
+Bijlage 3: Hoofdstuk ‘metadata’ uit rapport gemaakte keuzes digitalisering
+Bijlage 4: Instructie werkzaamheden voorbereiding digitalisering
+Bijlage 5: Voorbeeld Implementatieplan
+Bijlage 6: Voorbeeld Scanopdracht RCE
+Inleiding
+In 2010 is besloten om de archieven van de Rijksdienst voor het Cultureel Erfgoed
+(RCE) te digitaliseren om de gehele informatievoorziening te verbeteren. De beschikbare
+informatie wordt op deze manier beter ontsloten voor medewerkers van de rijksdienst,
+maar ook voor andere (rijks)ambtenaren, professionals en burgers. Het ontsluiten van
+informatie over het cultureel erfgoed is een van de kerntaken van de rijksdienst.
+Het digitaliseren van de archieven past in een bredere ontwikkeling bij de RCE, namelijk
+een ketengerichte invulling van de informatie-infrastructuur ten behoeve van nieuw
+beleid voor monumentenzorg. Het op een makkelijke en gebruiksvriendelijke wijze toegankelijk
+maken van archieven waarbij de gebruiker plaats-, tijd- en apparaatonafhankelijk kan
+werken vormt een belangrijke stap in voornoemd streven. Dit is van groot belang, aangezien
+veel medewerkers ‘in het veld’ werkzaam zijn, en flex- en thuiswerken steeds vaker
+voorkomt.
+De processen rondom het scannen van documenten zijn tweevoudig:
+• Inkomende poststukken en specifieke processtappen waarbij nog papier wordt gebruikt
+worden door de rijksdienst zelf gescand met eigen scanners. Hiervoor komen de eisen
+in een later hoofdstuk aan bod.
+• Het scannen van archief van 2010 en ouder zal de rijksdienst niet zelf uitvoeren,
+maar uitbesteden aan een extern scanbedrijf. Voor dit proces zullen de kwaliteitseisen
+van de scans overeenkomen met de eisen vanuit de eigen scanprocessen. De taken rondom
+voorbereiding, metadatering en controle zijn belegd bij de RCE. Hieraan wordt eveneens
+in een later hoofdstuk aandacht besteed.
+Inmiddels zijn de grootste archieven van de RCE gedigitaliseerd: circa 1.500 meter
+aan materiaal, waaronder de aanwijzingsdossiers en panddossiers. Toch blijft een deel
+van de archieven tot nu toe enkel in analoge staat. Hiervan is het wenselijk ze alsnog
+te digitaliseren. Deze archieven bevatten namelijk documenten behorende bij de wettelijke
+taken van de RCE, zoals subsidieverlening en het beheren van dossiers over diverse
+onderwerpen, zoals het aanwijzen van een cultuurhistorisch object als Rijksmonument.
+Tevens zijn ze een bron van interessante kennisgegevens.
+Artikel 4.3 in de Archiefwet 2026 biedt de zorgdrager de mogelijkheid een besluit
+tot vervanging van archiefbescheiden te nemen, rekening houdend met de voorwaarden
+gesteld in de artikelen 2, 6 en 8 van het Archiefbesluit 1995 (artikelen 2.3, 2.5
+en 4.2 van het Archiefbesluit 20xx). Onder het besluit tot digitale vervanging archieven
+Rijksdienst voor het Cultureel Erfgoed vallen alle vanaf 1920 via scanning gedigitaliseerde
+en in het DMS van de RCE opgenomen documenten.
+Digitaal Archiefbeheer
+De huidige structuur in het DMS is een combinatie van de afspiegeling van het Ministerie
+van Onderwijs, Cultuur en Wetenschap inclusief de daaronder vallende zelfstandige
+bestuursorganen en agentschappen op het hoogste niveau, met daarbinnen een structuur
+gebaseerd op de kerntaken en -processen van de desbetreffende organisatie(onderdelen).
+Archiefbeheer bij de RCE is tweevoudig, omdat de organisatie twee rollen kent, die
+van een kennisinstelling en die van een Rijksorganisatie.
+De focus van de ordening van de archieven die RCE beheert vanuit haar rol als kennisinstelling,
+is het dossieronderwerp. In de analoge situatie zijn documenten aangaande één onderwerp
+soms verspreid over meerdere archieven, afhankelijk van het proces / de afdeling waarbinnen
+de documenten opgemaakt zijn. Door metadatering is het mogelijk om, in tegenstelling
+tot de analoge situatie, snel informatie over één onderwerp uit meerdere archieven
+te vinden.
+Als we spreken over digitaal archief dat is opgemaakt door de organisatie vanuit de
+rol van de Rijksorganisatie, dan is de ordening op basis van de kerntaken en -processen.
+Hiervoor geldt dat er meerdere organisatieonderdelen in één map aan het werk kunnen
+zijn, omdat het proces uitvoering van stappen vereist door actoren uit verschillende
+afdelingen.
+Reikwijdte van het vervangingsproces
+Organisatieonderdelen waarvoor de werkwijze geldt
+De werkwijze geldt voor alle onderdelen van het de RCE.
+Beschrijving van de te vervangen archiefbescheiden
+De RCE wil een gedeelte van de te vernietigen en te bewaren analoge documenten vervangen
+door digitale documenten. Als jaartal wordt in of na 1920 aangehouden, het jaartal
+waarin de eerste archiefbescheiden zijn opgenomen.
+De vervanging heeft betrekking op alle papieren documenten:
+• Die tot stand zijn gekomen bij uitvoering van werkprocessen en taken van de RCE;
+• Die zijn opgenomen in de selectielijst van OCW én
+• Die zijn opgemaakt of ontvangen;
+• Die op papier zijn binnengekomen;
+• Die op papier zijn verstuurd (met 'natte' handtekening);
+• Die tijdens de zaakafhandeling enige tijd in papieren vorm beschikbaar zijn geweest
+en waarop ten aanzien van de inhoud belangrijke aantekeningen zijn gemaakt, worden
+na afhandeling gescand en digitaal opgenomen.
+Alle andere documenten die een rol spelen bij de werkprocessen van RCE zijn digitaal
+van oorsprong en worden dus niet vervangen. Het grootste gedeelte van de reeds gedigitaliseerde
+documenten zijn inmiddels vervangen. De archieven die nog in aanmerking komen voor
+digitaliseren liggen in de depots van de Rijksdienst.
+Van het meeste archiefmateriaal dat door de RCE beheert wordt is de kwaliteit van
+het papier is wisselend, evenals de formaten: van ansichtkaartformaat tot groter dan
+A0. De RCE heeft zelf niet de capaciteit of faciliteiten in huis om dergelijke hoeveelheden
+materiaal in afwijkend formaat zelfstandig te scannen. Daarom is besloten dit uit
+te besteden aan een externe scandienst.
+De archieven zelf zijn ingedeeld zoals ze zijn ontstaan, oftewel op dossieronderwerp.
+Dit houdt in dat voor elk onderwerp een dossier is aangemaakt. Door deze indeling
+is de context van de archieven soms moeilijk te achterhalen. In dossiers kunnen namelijk
+diverse zaken zitten, zoals subsidieaanvragen en vergunningen. Verder komt het voor
+dat zaken niet goed zijn geordend of dat het niet duidelijk is bij welke zaak een
+stuk heeft gehoord. De metadatering die mogelijk is op deze stukken wordt hierdoor
+beperkt.
+Archiefbescheiden waarop vervanging niet van toepassing is
+Archiefcollecties als erfgoed
+De RCE verzamelt en beheert als kennisinstelling archieven met cultureel-historische
+waarde. Deze archieven vallen niet onder de Archiefwet, maar onder de Erfgoedwet.
+Deze archieven, collecties en bibliotheekonderdelen worden niet digitaal vervangen,
+omdat vervanging een archiefwettelijke procedure is. Verder draagt het medium of de
+drager (papier, perkament, etc.) bij aan de meerwaarde van het informatieobject zelf.
+Ook is het besluit niet van toepassing op archiefbescheiden de RCE die op praktische
+gronden niet worden opgenomen en beheerd in het DMS. Het betreft hier dan bepaalde
+erfgoeddata of monsters die als bijlage worden meegestuurd voor onderzoek.
+In een aantal gevallen worden papieren archiefbescheiden wel gedigitaliseerd, maar
+niet vervangen. Dit betekent dat het digitale exemplaar een kopie is.
+Als het gaat om het kunnen herkennen of onderscheiden van archief als erfgoed, ten
+opzichte van de bij het uitvoeren van werkprocessen opgestelde archieven, sluit de
+RCE zich aan bij de 'elementen en kenmerken' zoals die in het ‘Besluit routinematige
+digitale vervanging archiefbescheiden OCW 2017’ zijn geformuleerd. Deze elementen
+en kenmerken die van belang zijn bij de beantwoording van de vraag of sprake is van
+documenten met intrinsieke waarde zijn:
+• De uiterlijke vorm van het bestanddeel is van belang voor de kennis van de technologische
+ontwikkeling;
+• Het bestanddeel heeft esthetische of artistieke waarde;
+• Het bestanddeel heeft unieke of bijzondere uiterlijke kenmerken (zegels, watermerken
+en dergelijke);
+• Het stuk is zo oud dat het daaraan zeldzaamheidswaarde ontleent;
+• Het stuk heeft aanzienlijke waarde als tentoonstellingsobject;
+• Er bestaat twijfel over de authenticiteit van het bestanddeel, waarbij alleen onderzoek
+van de originelen uitsluitsel kan geven;
+• Het bestanddeel is van aanzienlijk belang, vanwege de directe relatie met beroemde
+of historisch belangrijke personen, gebeurtenissen, plaatsen, zaken of voorwerpen;
+• Het bestanddeel is van belang als documentatie voor de oprichting of wettelijke grondslag
+van een institutie;
+• Het stuk is van belang om geformuleerd beleid op het hoogste beleidsniveau binnen
+een bestuurslaag c.q. in de organisatie te documenteren.
+Kostbare en historische archieven worden wel gedigitaliseerd, maar niet vernietigd.
+De digitale kopie dient als borging dat de stukken leesbaar blijven. Hier gaat het
+bijvoorbeeld om de Schetsboekjes Mulder, een historisch bestand aan originele schetsen
+van bouwwerken, gedateerd rond 1900.
+Archieven die zijn uitgezonderd van vervanging
+Waar archiefbescheiden die onder de Archiefwet vallen wel worden gedigitaliseerd,
+maar niet worden vervangen, baseert zich deze uitzondering op de beleidsregel digitale
+vervanging archiefbescheiden, waarin geschreven wordt dat vervanging in ieder geval
+onverenigbaar is met de waarde, bedoeld in artikel 1.3, onderdeel d van de Archiefwet
+2026, voor zover het vervanging betreft van archiefbescheiden:
+• waarvan de waarde als bestanddeel van het cultureel erfgoed geheel of gedeeltelijk
+betrekking heeft op de uitwendige vorm;
+• die als bestanddeel van het culturele erfgoed een symbolische waarde of historische
+belevingswaarde vertegenwoordigen.
+Digitale vervanging is verder onverenigbaar met het belang, voor zover het vervanging
+betreft van archiefbescheiden1:
+• waarvan de authenticiteit of integriteit niet of onvoldoende vaststaat;
+• die krachtens verdragen of op grond van wettelijke bepalingen in hun oorspronkelijke
+vorm moeten worden bewaard.
+Verantwoordelijkheden en Bevoegdheden
+In dit hoofdstuk wordt ingegaan op de organisatie en taken van de RCE. Dit om in het
+kader van de digitale vervanging de verantwoordelijkheden en bevoegdheden op het gebied
+van archiefvorming en het archiefbeheer te beschrijven.
+Organisatie en taken bestuursdepartement OCW
+In het organisatie- en mandaatbesluit OCW is de organisatie van het ministerie beschreven.
+Voor een up-to-date weergave van de organisatie, het organisatie – en mandaatbesluit
+en het organigram wordt verwezen naar het intranet / internet van OCW.
+Organisatie en taken RCE
+Het beheer van de archieven binnen de RCE is de verantwoordelijkheid van de afdeling
+Wettelijke Taken. De medewerkers van de afdeling zijn onder andere verantwoordelijk
+voor het ontsluiten van de post en het archiefbeheer. Het scanklaar maken, metadateren,
+registreren en controleren van de ter digitalisering aangeboden dossiers vindt eveneens
+binnen deze afdeling plaats.
+Gebruikersondersteuning van het DMS is bij het team functioneel beheer (FB) binnen
+de afdeling informatievoorziening (IV) belegd. Zodra de Recordmanagement(RM)-module
+is uitgerold zal bij de afdeling IV tevens het RM worden belegd. Verder verzorgt FB
+het functioneel beheer van het systeem.
+Verantwoordelijkheden en bevoegdheden archiefbeheer
+De Minister van OCW heeft de verantwoordelijkheid voor de uitvoering van het beheer
+van de archiefbescheiden geregeld in de Regeling Informatiebeheer OCW 2013.
+De Regeling Informatiebeheer OCW is hier te vinden.
+De Tabel taken Informatiebeheer is als bijlage 1 bij dit handboek gevoegd.
+Inrichting van de vervangingsprocessen
+Binnen de vervangingsprocessen maken we onderscheid tussen het interne en externe
+proces. Zo is er intern sprake van vervanging bij de postkamer/scanstraat: een poststuk
+komt per brief binnen, wordt gescand en geregistreerd in het zaaksysteem. Voor een
+groot deel van de analoge archiefbescheiden, bestaande uit kennisgegevens van cultuurhistorische
+objecten, wordt een externe partij ingehuurd om digitalisering te faciliteren. Dit
+proces raakt verschillende juridische belangen, waar het gaat om formele processen
+als de aanwijzing en de subsidiëring van monumenten. Het scanproces moet daarom zo
+opgezet zijn dat de waarde ten bate van verantwoording gehandhaafd blijft. De gescande
+documenten moeten aan dezelfde criteria voldoen als bij papier het geval is. Deze
+criteria liggen in de aard van: authenticiteit, betrouwbaarheid, integriteit, beschikbaarheid
+en duurzaamheid (NEN-ISO 15489).
+Vervanging na interne digitalisering
+Bij het binnenkomen van post worden stukken direct gescand. De RCE is daarnaast voornemens
+zelf documenten bij te scannen. Dit gaat bijvoorbeeld over kleine hoeveelheden documenten
+die aan dossiers toegevoegd moeten worden. Documenten worden gescand op een automatische
+doorvoerscanner. Na het inscannen vinden de kwaliteits- en volledigheidscontrole plaats. Als
+de controles zijn uitgevoerd en aan de voorwaarden is voldaan, worden de documenten
+in het DMS geladen in de relevante zaak of map en verrijkt met metadata. Overige opmerkingen,
+zoals onvolledige originelen, worden tevens vastgelegd.
+De RCE hanteert de volgende uitgangspunten voor interne digitalisering én vervanging:
+• Papieren documenten worden gescand naar PDF(A-1b);
+• Het gedigitaliseerde document wijkt NIET af van het originele papieren document;
+• Er wordt standaard in kleur gescand;
+• Na scanning wordt een kwaliteitscontrole op de gescande documenten uitgevoerd.
+Vervanging na externe digitalisering
+Bij ‘retrospectief scannen’ wordt vaak gebruikt gemaakt van de dienstverlening van
+externe digitaliseringspartijen. Hiervoor gelden dezelfde eisen als voor het interne
+scanproces. Deze eisen zijn in bijlage 2 opgenomen. Verder kunnen per deelarchief aanvullende specifieke eisen zijn uitgewerkt.
+Wanneer RCE niet zelf de digitaliserende partij is, worden de te digitaliseren/vervangen
+archiefbescheiden in samenwerking met een RCE-medewerker voorbereid. De medewerker
+zal in sommige gevallen de voorbereiding zelf doen en in andere gevallen de digitaliserende
+partij instrueren wat betreft de interpretatie en metadatering van de te scannen documenten.
+Werkzaamheden voorbereiding digitalisering
+Archieven
+Wanneer besloten is dat een archief wordt gedigitaliseerd, wordt hiervoor een handleiding
+digitalisering en een implementatieplan voor de digitaliserende partij opgesteld.
+De RCE bereidt vervolgens de digitalisering van de dossiers voor in samenwerking met
+de externe partij.
+• De documenten binnen de te digitaliseren archieven worden door de RCE scanklaar gemaakt.
+(Bijvoorbeeld het verwijderen van nietjes en ringbanden en het repareren van eventuele
+beschadigingen.)
+• Elk document wordt gescheiden, bijvoorbeeld door middel van een documentmarkeerblad.
+Het documentmarkeerblad geeft aan wanneer een nieuw document begint en zorgt er voor
+dat het dossier digitaal uit separate pdf’s bestaat.
+• Elk dossier wordt aangereikt met de metagegevens die voor alle documenten binnen een
+dossiermap gelden (bijvoorbeeld monumentnummer en soort archief, voor poststukken
+het zaaknummer).
+• Elk document binnen een dossier wordt voorzien van document specifieke metadata. Deze
+informatie wordt middels een code op elk document geschreven.
+• De dossiers worden per levering geregistreerd in een lijst.
+• Na de voorbereiding wordt een opdracht aangekondigd bij het digitaliseringsbedrijf.
+De levering wordt per koerier naar het digitaliseringsbedrijf verzonden in speciaal
+daarvoor bestemde kratten of archiefdozen.
+Afspraken transport / omgang met het materiaal
+De archieven bestaan over het algemeen uit niet-kwetsbare stukken waarbij vervoer
+in kratten en scannen met behulp van een automatische doorvoerscanner voldoende is.
+Voorafgaande aan het vervoer wordt een lijst met dozen met het betreffende archief
+opgesteld en gedeeld met de digitaliserende partij, waarna deze dozen door hen kunnen
+worden opgehaald binnen de afgesproken termijn.
+Een aantal oudere archieven zijn kwetsbaar en moeten met grote voorzichtigheid behandeld
+worden om het materiaal niet te beschadigden. Voor deze archieven worden in overleg
+met de conservator RCE specifieke eisen opgesteld waar het digitaliseringsbedrijf
+zich aan moet houden, zowel tijdens als na het transport. Hierbij kan bijvoorbeeld
+gedacht worden aan het dragen van handschoenen tijdens bewerking van de archieven.
+Werkzaamheden scanning, controle, data-entry en archivering
+Het scannen van de stukken is uitbesteed aan een extern scanbedrijf. Deze stelt per
+archief of poststukkenstroom in samenwerking met RCE een implementatieplan op, waarin
+het proces en de instellingen gedetailleerd beschreven zijn. In deze paragraaf worden
+een aantal van deze werkzaamheden beschreven. In bijlage 6 is een voorbeeld van een implementatieplan opgenomen. Hierin worden onderstaande
+stappen in detail beschreven. Op aanvraag zijn voor de diverse processtappen ook specifieke
+werkinstructies beschikbaar.
+Werkzaamheden ontvangst
+Bij ontvangst bij het digitaliseringsbedrijf worden alle toegezonden dozen gesorteerd
+op onderscheidende kenmerken. Deze dozen worden vervolgens vergeleken met de door
+de RCE gestuurde lijst. Indien hier verschil tussen is, wordt direct contact opgenomen
+met de RCE. Er wordt niet eerder begonnen met scannen tot duidelijk is wat de oorzaak
+van het verschil in lijsten is en dit is opgelost.
+Werkzaamheden scannen
+Binnen het proces zijn een aantal veiligheidsmaatregelen ingebouwd om te garanderen
+dat alle aangeleverde documenten gescand worden. Zo worden documenten die niet handmatig
+gescand worden, dubbel gescand op verschillende scanners. Het aantal images wordt
+vervolgens vergeleken, indien deze niet overeen komen wordt de gehele batch opnieuw
+gescand.
+Werkzaamheden beoordelen imagekwaliteit
+De kwaliteit van de gescande documenten wordt op twee punten in het proces gecontroleerd,
+namelijk zowel bij het scanbedrijf als bij de RCE. Tien procent van de images wordt
+aselect gekozen en beoordeeld.
+Werkzaamheden data-entry
+De metadata die door de RCE zijn aangegeven, worden door het scanbedrijf overgenomen.
+Ook hier zijn diverse veiligheidschecks ingebouwd. De metadata van elk document worden
+door het scanbedrijf ingegeven en door de RCE steekproefsgewijs gecontroleerd.
+Werkzaamheden archivering
+De digitale bestanden worden aan de hand van een veilige bestandsoverdracht (secure
+file transfer) aangeboden aan de RCE. De analoge documenten worden tijdelijk bij het
+scanbedrijf gearchiveerd. Bij vervanging worden de analoge documenten na een afgesproken
+termijn vernietigd. De aan het begin meegeleverde inventaris wordt in deze gevallen
+gebruikt als vernietigingslijst.
+Zowel tijdens het scanproces als hierna is het, tot aan de vernietiging, mogelijk
+een dossier terug te vragen, zowel digitaal (scanning on demand) als analoog (per
+koerier).
+Ontvangst digitale bestanden en inladen in DMS
+In het verleden heeft de RCE problemen ondervonden bij het inladen van de gedigitaliseerde
+stukken. Tegenwoordig worden daarom zowel de kwaliteit als de compleetheid van de
+scans gecontroleerd. Een volledige procesbeschrijving, inclusief handleidingen op
+werkinstructieniveau, is bij de RCE beschikbaar en kan op aanvraag worden geleverd.
+De meeste stappen worden door het scanbedrijf uitgevoerd, met uitzondering van het
+inladen in het DMS. Dit doet de RCE aan de hand van een door het scanbedrijf aangeleverd
+XML-script. Bij het uitvoeren van het script wordt automatisch gelogd of alle bestanden
+correct zijn ingeladen.
+Metadatering
+Qua metadatering is het doel zoveel mogelijk aan te sluiten bij het metagegevensschema
+voor duurzaam toegankelijke overheidsinformatie (MDTO). Door de staat en ordening
+van het analoge archief is het in een aantal gevallen onmogelijk of te kostbaar om
+elk metadatumveld toe te voegen. Een beschrijving van de gemaakte keuzes op dit terrein
+is terug te vinden in bijlage 3.
+Een belangrijk metagegeven is de classificatie ‘documenttype’. De RCE heeft besloten
+om hierbij aan te sluiten op de NEN 2084 (Taxonomie van de documenttypen). Om de terugvindbaarheid
+en herkenbaarheid van de diverse stukken te vergroten, zek
+
+[... 42639 tekens weggelaten; de volledige tekst staat op https://zoek.officielebekendmakingen.nl/stcrt-2026-45217.html ...]
+
+Account. Communicatie bij eventuele damage tijdens de productie is
+belegd bij de teammanagers van de opdrachtnemer.
+Voor Planning & Logistiek en voor Financiën zijn contactpersonen opgenomen in hoofdstuk
+1.
+Werkstromenmatrix
+Naam van de werkstroom
+: Brim
+Naam in EPGK
+: Brim
+Nr van de EPGK
+: 165
+TWR code
+: 6119
+Wijze van aanlevering
+: Opdrachtnemer
+Batchgrootte
+: 1 dossier tot max. 4 cm
+Onbestelbaar retour
+: nvt
+Formuliercode
+: nvt
+Doc omschrijving
+: Dossier
+Verwerkingsmethode
+: Intake
+Afnemend systeem
+: –
+Scheidingsblad
+: Brim Dossiers IT3
+: Brim Dossiers A0
+Aantal scheidingsbladen
+: 1 per batch
+Subnet voor verwerking
+: 11, 21
+Proceseigenaar 1
+: Truus Verheijden
+Vervanger proceseigenaar
+: Henk Coenen
+Aktielijst
+NR
+Omschrijving
+Actor
+Deadline
+1
+Inrichten EPGK
+Planning
+Gereed
+2
+TWR-code
+Planning
+gereed
+3
+Inrichten EXCEL-bestand
+Planning
+Gereed
+4
+Werkinstructies
+Procesinrichting
+Gereed
+5
+Inrichting KIS
+Kwaliteitsbureau
+Week 5
+6
+Werkstromenmatrix
+Planning
+Week 5
+7
+Configuratie DCX OV
+LIV
+Gereed
+8
+Testen DCX-OV
+LIV
+Gereed
+9
+Opstellen sjabloon verwerkingsverslag
+Account / Kwaliteitsbureau
+Gereed
+10
+Checklist opnemen
+Account
+Gereed
+Algemeen
+Aantal ontvangen dossiers
+Realisatie
+Aantal verwerkte FWP’s
+Aantal vervaardigde CSV-regels
+Aantal vervaardigde pdf’s
+Onregelmatigheden in het proces
+Bevindingen Kwaliteitsbureau
+Checklist
+Checklist oriëntatiefase (klanteisen):
+1
+Zijn eisen eindproduct bekend?
+X
+2
+Zijn eisen transport van klant naar CI bekend?
+X
+3
+Zijn eisen m.b.t. tijdelijke opslag (fysiek) bij de CI bekend?
+X
+4
+Zijn eisen m.b.t. tijdelijke opslag (digitaal bijv. back-up, dvd) bij de CI bekend?
+X
+5
+Zijn eisen doorlooptijd bekend?
+X
+6
+Zijn eisen transport terug naar klant bekend?
+X
+7
+Is een inschatting gemaakt m.b.t. benodigde capaciteit?
+X
+8
+Zijn eisen m.b.t. het soort (transport) medium bekend?
+X
+Checklist projectvoorbereiding (draaiboek):
+1
+Zijn alle klanteisen vertaald in het draaiboek?
+X
+2
+Zijn technische eisen vertaald in het draaiboek?
+X
+3
+Zijn proceseigenaren bekend?
+X
+Checklist projectvoorbereiding (technische inrichting):
+1
+Is de originele testset aanwezig?
+X
+2
+Gedetailleerde release informatie aanwezig?
+X
+Checklist projectvoorbereiding (pilot):
+1
+Klanteisen bij uitvoering bekend?
+X
+2
+Test materiaal beschikbaar voor de pilot?
+X
+3
+Testformulier aanwezig?
+X
+Checklist projectvoorbereiding (pilot review):
+1
+Verwerkt conform de gestelde klanteisen?
+X
+2
+Checklist volledig ingevuld?
+X
+3
+Review, opmerkingen verwerkt in draaiboek?
+X
+Checklist projectvoorbereiding (offreren):
+1
+Kostprijs berekend?
+X
+2
+Randvoorwaarden gesteld vanuit review pilot?
+X
+3
+Uitzonderingen gecommuniceerd met de klant?
+X
+4
+Offerte met CMT besproken?
+X
+Checklist operationalisering:
+1
+WI’s geschreven en uitgereikt?
+X
+2
+Logistiek ingericht (E-PGK, TWR)?
+X
+3
+Capaciteit ingepland en aanwezig?
+X
+4
+(Bedrijfs)proces ingericht (ondersteuning)?
+X
+5
+Werkopdracht uitgegeven (signaal richting planning)?
+6
+KPI's en KIS ingericht?
+7
+Overgedragen naar productie (producent)?
+X
+Bijlage 6: Voorbeeld Scanopdracht RCE
+Zaaktype:
+Ontvangstdatum:
+Gegevens Eigenaar
+Naam:
+Straatnaam + huisnummer:
+Postcode en woonplaats:
+Telefoonnummer
+E-mailadres
+BSN/KvK nummer
+Gegevens begunstigde
+Naam:
+Straatnaam + huisnummer:
+Postcode en woonplaats:
+BSN/KvK nummer
+Gegevens gemachtigde
+Naam:
+Straatnaam + huisnummer:
+Postcode en woonplaats:
+Telefoonnummer
+Gegevens contactpersoon
+Naam:
+Telefoonnummer
+E-mailadres
+Geef in de kolom naast de code het aantal documenten van dit type aan.
+Documentsoort
+Code
+Documentsoort
+Code
+Ontvangstbevestiging
+001
+Rapport/bodem/geochemisch rapport
+705
+Verzoek aanvullende informatie/opvraagbrief
+002
+Rapport/materiaalaantasting rapport
+706
+Verzoek aanvullende informatie/rappelbrief
+003
+Rapport/tuin/park historisch rapport
+707
+Besluit/beschikking afwijzing
+006
+Rapport/decoratie/kleurrapport
+708
+Besluit/beschikking subsidieverlening
+007
+Rapport/advies behandelingsmethode
+709
+Besluit/beschikking intrekking
+020
+Rapport/bouwfysisch rapport
+710
+Besluit/beschikking wijziging
+022
+Rapport/constructie rapport
+711
+Interne correspondentie/PARAF
+030
+Interne correspondentie/scanopdracht
+999
+Meerjarenbegroting
+037
+Besluit/verleningsbrief
+1000
+Aanvraag (geen specificatie)
+038
+Besluit/geen specificatie
+1001
+Melding/verantwoording
+040
+Besluit/ambtshalve toewijzing
+1002
+Ondertekening/machtiging: ondertekening
+150
+Besluit/niet behandelen
+1003
+Ondertekening/machtiging: machtiging financiële transacties
+151
+Besluit/vaststellingsbrief
+1004
+Ondertekening/machtiging: machtiging gemachtigde
+152
+Foto (geen specificatie)
+1012
+Verklaring/prestatieverklaring
+153
+Mededeling (geen specificatie)
+1013
+Verklaring/accountantsverklaring
+154
+Mededeling aanvang werk
+1014
+Verklaring/gemeentelijke verklaring
+155
+Mededeling einde werk
+1015
+Verklaring/BTW verklaring
+156
+Rapport (geen specificatie)
+1016
+Verklaring/BTW verklaring
+157
+Bouwhistorisch rapport
+1017
+Verklaring/monument verklaring
+158
+Bouwtechnisch rapport
+1018
+Verklaring/polis inzake herbouwwaarde
+159
+Tekening (geen specificatie)
+1019
+Verklaring/onderbouwing herbouwwaarde
+160
+Tekening/detailtekening
+1020
+Verklaring/onderbouwing prioriteit 1 kernwaarden
+161
+Tekening/doorsnede
+1021
+Overzichten/termijn -betalingsoverzicht
+200
+Tekening/kadastrale kaart
+1022
+Overzichten/meer -minderwerk/onvoorzien
+201
+Tekening/ontwerptekening
+1023
+Overzichten/overzicht architect(en)
+202
+Tekening/rioleringstekening
+1024
+Overzichten/overzicht adviseur(s)
+203
+Tekening/bestaande toestand
+1025
+Foto/overzichtsfoto
+400
+Tekening/constructie details
+1026
+Foto/detailfoto
+401
+Tekening/zelfstandig onderdeel
+1027
+Tekening/plankaart
+500
+Verslag (geen specificatie)
+1028
+Tekening/overzichtskaart
+501
+Bouwvergadering
+1029
+Tekening/overzichtstekening
+502
+Bestek (geen specificatie)
+1031
+Tekening/situatietekening (opnametekening)
+600
+Melding (geen specificatie)
+1032
+Tekening/situatietekening (plantekening)
+601
+Verzoek uitstel
+1033
+Tekening/doorsnede (opnametekening)
+602
+Offerte (geen specificatie)
+1034
+Tekening/doorsnede (plantekening)
+603
+Voornemen/geen specificatie
+1035
+Tekening/profiel (opnametekening)
+604
+Begeleidingsformulier
+1036
+Tekening/profiel (plantekening)
+605
+Kennisgeving derden/geen specificatie
+1037
+Tekening/constructiedetail (opnametekening)
+606
+Kennisgeving derden/aanbiedingsbrief
+1038
+Tekening/constructiedetail (plantekening)
+607
+Verklaring (geen specificatie)
+1039
+Tekening/plattegrond (opnametekening)
+608
+Begroting (geen specificatie)
+1040
+Tekening/plattegrond (plantekening)
+609
+Overzicht (geen specificatie)
+1041
+Tekening/dakplattegrond (opnametekening)
+610
+Ondertekening / machtiging (geen specificatie)
+1042
+Tekening/dakplattegrond (plantekening)
+611
+Interne correspondentie
+1043
+Tekening/gevelaanzicht (opnametekening)
+612
+Overige/algemene brief
+1061
+Tekening/gevelaanzicht (plantekening)
+613
+Wijziging
+1062
+Rapport/inspectierapport
+700
+Bijbehorend stuk
+1063
+Rapport/cultuurhistorisch rapport
+701
+Behandelingsbericht/reactie op melding
+1064
+Rapport/archeologisch rapport
+702
+Bestek/werkomschrijving
+1065
+Rapport/grondmechanisch rapport
+703
+FASA
+024
+Rapport/hydrologisch rapport
+704
+X Noot
+1
+In de Archiefwet 2026 en bijbehorende concepten van het Archiefbesluit en de Archiefregeling
+is deze bepaling niet letterlijk opgenomen, maar inhoudelijk verwerkt in bredere kaders
+die gaan over de waarborging van authenticiteit en integriteit van informatie, ten
+behoeve van juridische en historische doeleinden.
+Naar boven
+Permanente link
+Kopieer de link naar uw clipboard
+https://zoek.officielebekendmakingen.nl/stcrt-2026-45217.html

@@ -183,10 +183,10 @@
      "url": "https://www.vattenfall.nl/nieuws/"
     },
     {
-     "fout": "ParseError: no element found: line 1, column 0",
+     "fout": null,
      "http": 200,
-     "leeg": false,
-     "ok": false,
+     "leeg": true,
+     "ok": true,
      "soort": "feed",
      "url": "https://www.kpn.com/overons/nieuws/feed/nl"
     },
@@ -601,10 +601,10 @@
      "url": "sru:Staatsblad"
     },
     {
-     "fout": "TimeoutError: The read operation timed out",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "sru",
      "url": "sru:Staatscourant"
     }
@@ -614,10 +614,10 @@
   "Tweede Kamer": {
    "eindpunten": [
     {
-     "fout": null,
-     "http": 200,
+     "fout": "HTTP 504",
+     "http": 504,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen"
     }
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-24T12:00:51+01:00"
+ "gewijzigd": "2026-12-24T12:35:35+01:00"
 }
