@@ -564,6 +564,19 @@
    ],
    "laag": "merkbaar"
   },
+  "Rechtspraak": {
+   "eindpunten": [
+    {
+     "fout": null,
+     "http": 200,
+     "leeg": false,
+     "ok": true,
+     "soort": "rechtspraak",
+     "url": "rechtspraak:HR,CRVB,CBB"
+    }
+   ],
+   "laag": "officieel"
+  },
   "Rijksoverheid, nieuws": {
    "eindpunten": [
     {
@@ -651,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-24T07:00:45+01:00"
+ "gewijzigd": "2026-12-24T07:48:14+01:00"
 }
