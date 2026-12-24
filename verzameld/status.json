@@ -191,10 +191,10 @@
      "url": "https://www.kpn.com/overons/nieuws/feed/nl"
     },
     {
-     "fout": "IncompleteRead: IncompleteRead(24576 bytes read)",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "feed",
      "url": "https://newsroom.odido.nl/tagfeed/nl/tags/nieuws"
     }
@@ -588,8 +588,8 @@
      "url": "sru:Staatsblad"
     },
     {
-     "fout": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-     "http": 0,
+     "fout": "HTTP 500",
+     "http": 500,
      "leeg": false,
      "ok": false,
      "soort": "sru",
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-24T03:00:46+01:00"
+ "gewijzigd": "2026-12-24T04:00:50+01:00"
 }
