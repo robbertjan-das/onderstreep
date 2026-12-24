@@ -580,18 +580,18 @@
   "Staatscourant en Staatsblad": {
    "eindpunten": [
     {
-     "fout": "HTTP 500",
-     "http": 500,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "sru",
      "url": "sru:Staatsblad"
     },
     {
-     "fout": "HTTP 500",
-     "http": 500,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "sru",
      "url": "sru:Staatscourant"
     }
@@ -651,5 +651,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-24T04:00:50+01:00"
+ "gewijzigd": "2026-12-24T04:21:30+01:00"
 }
