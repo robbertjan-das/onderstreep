@@ -182,7 +182,7 @@
         "onleesbaar": 0,
         "bijgewerkt": null
       },
-      "verzamel": []
+      "verzamel": [{"soort": "rechtspraak", "instanties": ["HR", "RVS", "CRVB", "CBB"]}]
     },
     {
       "naam": "Hoge Raad",

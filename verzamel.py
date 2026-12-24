@@ -10,6 +10,11 @@ Drie soorten eindpunten:
   feed    RSS of Atom
   pagina  een overzichtspagina; nieuwe links ten opzichte van de vorige keer
   sru     de zoekdienst van officielebekendmakingen.nl, per blad en per dag
+  rechtspraak  de open data van de Rechtspraak: nieuwe uitspraken van de hoogste rechters
+
+Van besluiten van algemene strekking in Staatsblad en Staatscourant wordt ook de
+tekst bewaard, in verzameld/tekst/<nummer>.txt, zodat de sweep het besluit zelf
+kan lezen. Stukken over personen (nalatenschappen, beschikkingen) krijgen geen tekst.
 
 Alleen de standaardbibliotheek. Eén bron die faalt, stopt de rest niet.
 
@@ -17,6 +22,8 @@ Gebruik:
   python verzamel.py                 alles ophalen en wegschrijven
   python verzamel.py --droog         ophalen, niets wegschrijven
   python verzamel.py --alleen NOS    alleen bronnen met "NOS" in de naam
+  python verzamel.py --droog --vers --alleen Rechtspraak
+                                     proef: doe alsof niets eerder gezien is
 """
 from __future__ import annotations
 
@@ -61,6 +68,26 @@ SRU_ROUTINE = {
     "register streekproducten", "andere vergunning",
 }
 SRU_ROUTINE_KOPPEN = ("openbaar exploot",)
+# Alleen van deze rubrieken bewaren we de tekst: besluiten van algemene strekking, geen stukken over personen.
+TEKST_RUBRIEKEN = {
+    "wet", "rijkswet", "amvb", "klein koninklijk besluit",
+    "algemeen verbindend voorschrift (ministeriële regeling)", "beleidsregel",
+    "ander besluit van algemene strekking", "algemeenverbindendverklaring van cao-bepalingen",
+    "convenant", "advies raad van state",
+}
+TEKST_MAX = 30_000        # tekens per stuk; langere teksten worden afgekapt, met het slot erbij
+TEKST_PER_RUN = 80        # hooguit zoveel teksten per run ophalen
+TEKST_MAP = "tekst"
+RECHTSPRAAK = "https://data.rechtspraak.nl/uitspraken/zoeken"
+# Afkorting in de ECLI -> naam van de instantie in het filter van de open data.
+RECHTSPRAAK_INSTANTIES = {
+    "HR": "Hoge_Raad_der_Nederlanden",
+    "RVS": "Raad_van_State",
+    "CRVB": "Centrale_Raad_van_Beroep",
+    "CBB": "College_van_Beroep_voor_het_bedrijfsleven",
+}
+RECHTSPRAAK_MAX_DAGEN = 60   # uitspraken die langer geleden zijn gedaan slaan we over (latere wijzigingen)
+RECHTSPRAAK_MIN_SAMENVATTING = 40
 
 
 # ---------------------------------------------------------------- ophalen
@@ -406,6 +433,13 @@ def lees_sru(data: bytes) -> tuple[list[dict], int]:
         ident = next((v for v in veld.get("identifier", []) if re.match(r"^[a-z]+-\d{4}-\d+", v)), None)
         if not ident:
             continue
+        xml_adres = ""
+        for el in rec.iter():
+            if lname(el) == "itemUrl" and (el.text or "").strip():
+                adres = el.text.strip()
+                if el.get("manifestation") == "xml" or re.search(r"/xml/|\.xml(?:[?#]|$)", adres, re.I):
+                    xml_adres = adres
+                    break
         types = [t for t in dict.fromkeys(veld.get("type", [])) if len(t) < 80]
         items.append({
             "kop": schoon((veld.get("title") or [""])[0], 400),
@@ -415,8 +449,129 @@ def lees_sru(data: bytes) -> tuple[list[dict], int]:
             "nummer": ident,
             "rubriek": "; ".join(types),
             "afzender": "; ".join(dict.fromkeys(veld.get("creator", [])))[:200],
+            "_xml": xml_adres,
         })
     return items, totaal
+
+
+# ---------------------------------------------------------------- tekst van een bekendmaking
+
+_BLOK = {"al", "p", "li", "lid", "artikel", "kop", "titel", "tussenkop", "intitule", "aanhef", "considerans",
+         "wij", "afkondiging", "regeling-sluiting", "wetsluiting", "slotformulering", "ondertekening", "row",
+         "entry", "divisie", "paragraaf", "hoofdstuk", "bijlage", "nota-toelichting", "toelichting", "table",
+         "circulaire-tekst", "tekst", "zakelijke-mededeling-tekst", "regeling-tekst", "definitie", "lijst"}
+_SLA_OVER = {"meta", "metadata", "kopblad", "plaatje", "illustratie"}
+
+
+def tekst_uit_xml(data: bytes) -> str:
+    """Leesbare tekst uit het XML van een officiële bekendmaking."""
+    root = ET.fromstring(data)
+    uit: list[str] = []
+
+    def loop(el) -> None:
+        naam = lname(el)
+        if naam in _SLA_OVER:
+            return
+        blok = naam in _BLOK
+        if blok:
+            uit.append("\n")
+        if el.text:
+            uit.append(el.text)
+        for kind in el:
+            loop(kind)
+            if kind.tail:
+                uit.append(kind.tail)
+        if blok:
+            uit.append("\n")
+
+    loop(root)
+    t = "".join(uit).replace("\xa0", " ")
+    t = re.sub(r"[ \t\r\f\v]+", " ", t)
+    t = re.sub(r" ?\n ?", "\n", t)
+    return re.sub(r"\n{2,}", "\n", t).strip()
+
+
+def inwerkingtreding(t: str) -> list[str]:
+    """Zinnen over de ingangsdatum, ook als ze voorbij de afkapgrens staan."""
+    zinnen = []
+    for m in re.finditer(r"[^\n.]*\b(?:treedt|treden) in werking\b[^\n.]*\.?|[^\n.]*\bwerkt terug\b[^\n.]*\.?", t):
+        z = m.group(0).strip()
+        if 20 <= len(z) and z not in zinnen:
+            zinnen.append(z[:400])
+        if len(zinnen) == 4:
+            break
+    return zinnen
+
+
+def wil_tekst(it: dict) -> bool:
+    rubrieken = {r.strip().lower() for r in (it.get("rubriek") or "").split(";")}
+    return bool(it.get("_xml")) and bool(rubrieken & TEKST_RUBRIEKEN)
+
+
+def haal_tekst(it: dict) -> dict | None:
+    """Haalt de tekst van één bekendmaking op. Geeft None als dat niet lukt."""
+    adres = it["_xml"]
+    if not toegestaan(adres):
+        return None
+    a = haal(adres)
+    if not a.ok:
+        return None
+    try:
+        t = tekst_uit_xml(a.data)
+    except ET.ParseError:
+        return None
+    if len(t) < 200:
+        return None
+    ingang = inwerkingtreding(t)
+    tekens = len(t)
+    if tekens > TEKST_MAX:
+        kop, slot = TEKST_MAX * 3 // 4, TEKST_MAX // 4
+        t = (t[:kop] + f"\n\n[... {tekens - TEKST_MAX} tekens weggelaten; de volledige tekst staat op {it['url']} ...]\n\n"
+             + t[-slot:])
+    return {"tekst": t, "tekens": tekens, "inwerkingtreding": ingang}
+
+
+# ---------------------------------------------------------------- rechtspraak
+
+def lees_rechtspraak(data: bytes, code: str, vandaag: dt.date) -> tuple[list[dict], int]:
+    """Leest de Atom-lijst van de open data. Tweede waarde: aantal uitspraken van een andere instantie."""
+    root = ET.fromstring(data)
+    items, vreemd = [], 0
+    for e in root.iter():
+        if lname(e) != "entry":
+            continue
+        veld = {lname(c): (c.text or "").strip() for c in e}
+        ecli = veld.get("id", "")
+        delen = ecli.split(":")
+        if len(delen) < 5 or delen[0] != "ECLI":
+            continue
+        if delen[2].upper() != code:
+            vreemd += 1
+            continue
+        titel = veld.get("title", "")
+        stukken = [s.strip() for s in titel.split(",")]
+        instantie = stukken[1] if len(stukken) > 1 else code
+        dag = None
+        m = re.search(r"\b(\d{2})-(\d{2})-(\d{4})\b", titel)
+        if m:
+            try:
+                dag = dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+            except ValueError:
+                dag = None
+        if dag and (vandaag - dag).days > RECHTSPRAAK_MAX_DAGEN:
+            continue
+        sam = schoon(veld.get("summary", ""), 700)
+        if len(sam) < RECHTSPRAAK_MIN_SAMENVATTING:
+            continue
+        items.append({
+            "kop": schoon(f"{instantie}, {dag.strftime('%d-%m-%Y') if dag else 'datum onbekend'}: {sam}", 260),
+            "url": f"https://uitspraken.rechtspraak.nl/details?id={ecli}",
+            "gepubliceerd": datum(veld.get("updated", "")),
+            "omschrijving": sam,
+            "nummer": ecli,
+            "afzender": instantie,
+        })
+    return items, vreemd
 
 
 def haal_sru(blad: str, dag: dt.date) -> tuple[list[dict], Antwoord]:
@@ -470,6 +625,36 @@ def verwerk(bron: dict, ep: dict, vandaag: dt.date) -> dict:
             print(f"  {blad}: {alle - len(items)} routinestukken niet bewaard, {len(items)} wel")
         return {"status": st, "items": items, "sleutel": f"sru:{blad}"}
 
+    if soort == "rechtspraak":
+        st["url"] = "rechtspraak:" + ",".join(ep.get("instanties") or [])
+        sinds = (vandaag - dt.timedelta(days=1)).isoformat() + "T00:00:00"
+        for code in ep.get("instanties") or []:
+            naam = RECHTSPRAAK_INSTANTIES.get(code.upper())
+            if not naam:
+                st["fout"] = f"onbekende instantie {code}"
+                break
+            adres = (f"{RECHTSPRAAK}?modified={sinds}&max=1000&return=DOC"
+                     f"&creator={urllib.parse.quote('http://standaarden.overheid.nl/owms/terms/' + naam, safe='')}")
+            if not toegestaan(adres):
+                st["fout"] = "robots.txt staat dit niet toe"
+                break
+            a = haal(adres)
+            st["http"], st["fout"] = a.status, a.fout
+            if not a.ok:
+                break
+            try:
+                deel, vreemd = lees_rechtspraak(a.data, code.upper(), vandaag)
+            except ET.ParseError as e:
+                st["fout"] = f"XML: {str(e)[:80]}"
+                break
+            if vreemd:   # het filter op instantie werkte niet: liever niets dan alles
+                st["fout"] = f"filter {code} gaf {vreemd} uitspraken van een andere instantie"
+                break
+            print(f"  Rechtspraak {code}: {len(deel)} uitspraken met samenvatting")
+            items += deel
+        st["ok"] = st["fout"] is None and 200 <= st["http"] < 300
+        return {"status": st, "items": items if st["ok"] else [], "sleutel": st["url"]}
+
     if not url:
         st["fout"] = "geen adres"
         return {"status": st, "items": [], "sleutel": f"{soort}:"}
@@ -516,6 +701,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--droog", action="store_true", help="niets wegschrijven")
     ap.add_argument("--alleen", default="", help="alleen bronnen met deze tekst in de naam")
+    ap.add_argument("--vers", action="store_true", help="proef: doe alsof niets eerder gezien is (alleen met --droog)")
     ap.add_argument("--ruw", nargs="+", default=[], metavar="URL", help="toon wat de verzamelaar op deze adressen ziet en stop")
     args = ap.parse_args()
 
@@ -557,7 +743,10 @@ def main() -> int:
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         uitkomsten = list(pool.map(lambda w: verwerk(w[0], w[1], vandaag), werk))
 
-    gezien: dict = laad_json(UIT / "gezien.json", {})
+    if args.vers and not args.droog:
+        print("--vers werkt alleen samen met --droog")
+        return 2
+    gezien: dict = {} if args.vers else laad_json(UIT / "gezien.json", {})
     nieuw: list[dict] = []
     status: dict[str, dict] = {}
     # Een link telt als bekend als een van de eindpunten van dezelfde bron hem al zag:
@@ -591,7 +780,25 @@ def main() -> int:
                     regel[extra] = it[extra]
             if soort == "pagina" and eerste_keer:
                 regel["basis"] = True     # stond er al bij de eerste meting: geen nieuws
+            if soort == "sru" and wil_tekst(it):
+                regel["_xml"] = it["_xml"]
             nieuw.append(regel)
+
+    # de tekst van nieuwe besluiten erbij halen
+    met_tekst = [r for r in nieuw if r.get("_xml")][:TEKST_PER_RUN]
+    teksten: dict[str, dict] = {}
+    if met_tekst:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+            for r, t in zip(met_tekst, pool.map(haal_tekst, met_tekst)):
+                if t:
+                    teksten[r["nummer"]] = t
+                    r["tekst"] = f"verzameld/{TEKST_MAP}/{r['nummer']}.txt"
+                    r["tekens"] = t["tekens"]
+                    if t["inwerkingtreding"]:
+                        r["inwerkingtreding"] = t["inwerkingtreding"]
+        print(f"  teksten: {len(teksten)} van {len(met_tekst)} opgehaald")
+    for r in nieuw:
+        r.pop("_xml", None)
 
     # opruimen: links die lang niet meer op een pagina stonden
     grens = (vandaag - dt.timedelta(days=GEZIEN_DAGEN)).isoformat()
@@ -615,9 +822,21 @@ def main() -> int:
     if args.droog:
         for r in nieuw[:40]:
             print("   ", r["bron"], "|", r["kop"][:90], "|", r["url"][:80])
+            if r.get("omschrijving") and r["soort"] == "rechtspraak":
+                print("        ", r["omschrijving"][:200])
+        for nummer, t in list(teksten.items())[:6]:
+            print(f"\n--- {nummer}: {t['tekens']} tekens; inwerkingtreding: {t['inwerkingtreding']}")
+            print(t["tekst"][:700])
         return 0
 
     UIT.mkdir(exist_ok=True)
+    if teksten:
+        (UIT / TEKST_MAP).mkdir(exist_ok=True)
+        kop = {r["nummer"]: r for r in nieuw if r.get("tekst")}
+        for nummer, t in teksten.items():
+            r = kop[nummer]
+            (UIT / TEKST_MAP / f"{nummer}.txt").write_text(
+                f"{r['kop']}\n{r['url']}\n{r.get('afzender', '')}\n\n{t['tekst']}\n", encoding="utf-8")
     if nieuw:
         with (UIT / f"{vandaag.isoformat()}.jsonl").open("a", encoding="utf-8") as f:
             for r in nieuw:
