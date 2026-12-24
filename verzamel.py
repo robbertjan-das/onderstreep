@@ -508,20 +508,20 @@ def wil_tekst(it: dict) -> bool:
     return bool(it.get("_xml")) and bool(rubrieken & TEKST_RUBRIEKEN)
 
 
-def haal_tekst(it: dict) -> dict | None:
-    """Haalt de tekst van één bekendmaking op. Geeft None als dat niet lukt."""
+def haal_tekst(it: dict) -> dict:
+    """Haalt de tekst van één bekendmaking op. Lukt dat niet, dan staat de reden in "fout"."""
     adres = it["_xml"]
     if not toegestaan(adres):
-        return None
+        return {"fout": f"robots.txt staat {adres} niet toe"}
     a = haal(adres)
     if not a.ok:
-        return None
+        return {"fout": f"{adres} -> {a.fout or a.status}"}
     try:
         t = tekst_uit_xml(a.data)
-    except ET.ParseError:
-        return None
+    except ET.ParseError as e:
+        return {"fout": f"{adres} -> XML: {str(e)[:80]}"}
     if len(t) < 200:
-        return None
+        return {"fout": f"{adres} -> te weinig tekst ({len(t)} tekens)"}
     ingang = inwerkingtreding(t)
     tekens = len(t)
     if tekens > TEKST_MAX:
@@ -787,16 +787,21 @@ def main() -> int:
     # de tekst van nieuwe besluiten erbij halen
     met_tekst = [r for r in nieuw if r.get("_xml")][:TEKST_PER_RUN]
     teksten: dict[str, dict] = {}
+    mislukt: list[str] = []
     if met_tekst:
         with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
             for r, t in zip(met_tekst, pool.map(haal_tekst, met_tekst)):
-                if t:
+                if t.get("fout"):
+                    mislukt.append(t["fout"])
+                else:
                     teksten[r["nummer"]] = t
                     r["tekst"] = f"verzameld/{TEKST_MAP}/{r['nummer']}.txt"
                     r["tekens"] = t["tekens"]
                     if t["inwerkingtreding"]:
                         r["inwerkingtreding"] = t["inwerkingtreding"]
         print(f"  teksten: {len(teksten)} van {len(met_tekst)} opgehaald")
+        for fout in mislukt[:5]:
+            print(f"  TEKST {fout}")
     for r in nieuw:
         r.pop("_xml", None)
 
