@@ -183,10 +183,10 @@
      "url": "https://www.vattenfall.nl/nieuws/"
     },
     {
-     "fout": "ParseError: no element found: line 1, column 0",
+     "fout": null,
      "http": 200,
-     "leeg": false,
-     "ok": false,
+     "leeg": true,
+     "ok": true,
      "soort": "feed",
      "url": "https://www.kpn.com/overons/nieuws/feed/nl"
     },
@@ -593,18 +593,18 @@
   "Staatscourant en Staatsblad": {
    "eindpunten": [
     {
-     "fout": "HTTP 500",
-     "http": 500,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "sru",
      "url": "sru:Staatsblad"
     },
     {
-     "fout": "HTTP 500",
-     "http": 500,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "sru",
      "url": "sru:Staatscourant"
     }
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-25T17:00:45+01:00"
+ "gewijzigd": "2026-12-25T18:00:47+01:00"
 }
