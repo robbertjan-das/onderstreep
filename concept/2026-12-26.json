@@ -1,0 +1,28 @@
+{
+  "datum": "2026-12-26",
+  "over": "2026-12-25",
+  "beoordeeld": 16,
+  "berichten": [
+    {
+      "id": "datalek-serrala-verzekerden-2026-12-25",
+      "score": {
+        "hardheid": 4,
+        "reikwijdte": 2,
+        "houdbaarheid": 1,
+        "nieuwheid": 4
+      },
+      "label": "Veiligheid & gezondheid",
+      "dossier": null,
+      "update": false,
+      "kop": "E-mailadressen en betaalgegevens van ruim 300.000 verzekerden zijn mogelijk ingezien bij een leverancier",
+      "wat": "Onbevoegden hadden op 23 december 2026, in de nacht, toegang tot een systeem van Serrala, het softwarebedrijf dat voor verzekeraars betaalverzoeken en betaalbevestigingen verstuurt. Achmea meldde op 25 december dat betaalbevestigingen van circa 198.000 klanten mogelijk zijn ingezien, onder wie ongeveer 87.000 klanten van Zilveren Kruis, 48.000 van Centraal Beheer, 44.000 van FBTO en 9.000 van De Friesland. Het gaat om e-mailadres, betaald bedrag, betalingskenmerk, polisnummer en betalingsomschrijving. Menzis meldde op 24 december dat gegevens van ongeveer 115.000 klantcontacten mogelijk zijn ingezien, waaronder e-mailadressen en gegevens over betalingen. Volgens beide verzekeraars zijn er geen aanwijzingen dat bankrekeningnummers, creditcardgegevens of medische gegevens zijn ingezien.",
+      "voor_wie": "Wie van Menzis of van een merk van Achmea een e-mail over het datalek kreeg: beide verzekeraars waarschuwen deze klanten voor nepberichten over betalingen. Menzis zegt alle betrokkenen te hebben gemaild; Achmea mailde vrijwel alle betrokken klanten op de avond van 24 december.",
+      "verloop": "Serrala heeft het lek volgens Achmea kort na het incident gedicht.",
+      "onbekend": "Wie toegang had, of de gegevens zijn gekopieerd en of ook klanten van andere bedrijven zijn geraakt. Achmea en Menzis melden niet of het lek is gemeld bij de Autoriteit Persoonsgegevens.",
+      "bron": {
+        "naam": "Achmea, Achmea vraagt groep klanten extra alert te zijn op phishing, 25 december 2026; Menzis, Datalek bij leverancier van Menzis, 24 december 2026",
+        "url": "https://nieuws.achmea.nl/achmea-vraagt-groep-klanten-extra-alert-te-zijn-op-phishing/"
+      }
+    }
+  ]
+}
