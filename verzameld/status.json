@@ -175,10 +175,10 @@
      "url": "https://nieuws.eneco.nl/feed/nl"
     },
     {
-     "fout": null,
-     "http": 200,
+     "fout": "HTTP 403",
+     "http": 403,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://www.vattenfall.nl/nieuws/"
     },
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-27T09:55:08+01:00"
+ "gewijzigd": "2026-12-27T14:00:49+01:00"
 }
