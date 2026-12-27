@@ -89,10 +89,10 @@
      "url": "https://www.cbs.nl/nl-nl/publicatieplanning"
     },
     {
-     "fout": null,
-     "http": 200,
+     "fout": "TimeoutError: The read operation timed out",
+     "http": 0,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://www.cbs.nl/nl-nl"
     }
@@ -243,10 +243,10 @@
   "IGJ, NVWA, ILT": {
    "eindpunten": [
     {
-     "fout": null,
-     "http": 200,
+     "fout": "URLError: <urlopen error _ssl.c:983: The handshake operation timed out>",
+     "http": 0,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://www.nvwa.nl/actueel"
     },
@@ -403,10 +403,10 @@
   "NVWA, productwaarschuwingen en terugroepacties": {
    "eindpunten": [
     {
-     "fout": null,
-     "http": 200,
+     "fout": "URLError: <urlopen error _ssl.c:983: The handshake operation timed out>",
+     "http": 0,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen"
     }
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-26T05:00:51+01:00"
+ "gewijzigd": "2026-12-27T01:00:52+01:00"
 }
