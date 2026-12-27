@@ -567,10 +567,10 @@
   "Rechtspraak": {
    "eindpunten": [
     {
-     "fout": null,
-     "http": 200,
+     "fout": "RemoteDisconnected: Remote end closed connection without response",
+     "http": 0,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "rechtspraak",
      "url": "rechtspraak:HR,CRVB,CBB"
     }
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-27T21:47:46+01:00"
+ "gewijzigd": "2026-12-27T23:00:50+01:00"
 }
