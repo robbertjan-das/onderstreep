@@ -567,10 +567,10 @@
   "Rechtspraak": {
    "eindpunten": [
     {
-     "fout": "RemoteDisconnected: Remote end closed connection without response",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "rechtspraak",
      "url": "rechtspraak:HR,CRVB,CBB"
     }
@@ -593,18 +593,18 @@
   "Staatscourant en Staatsblad": {
    "eindpunten": [
     {
-     "fout": null,
-     "http": 200,
+     "fout": "TimeoutError: The read operation timed out",
+     "http": 0,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "sru",
      "url": "sru:Staatsblad"
     },
     {
-     "fout": null,
-     "http": 200,
+     "fout": "TimeoutError: The read operation timed out",
+     "http": 0,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "sru",
      "url": "sru:Staatscourant"
     }
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-27T23:00:50+01:00"
+ "gewijzigd": "2026-12-28T00:00:48+01:00"
 }
