@@ -1,0 +1,413 @@
+Convenant KIK-V
+https://zoek.officielebekendmakingen.nl/stcrt-2026-45727.html
+Ministerie van Volksgezondheid, Welzijn en Sport
+
+Convenant KIK-V
+Versie 2.0, d.d. 30 november 2026
+De ondergetekenden
+• Vereniging ActiZ, statutair gevestigd te Utrecht, kantoorhoudende te Oudlaan 4,
+3515 GA Utrecht, ingeschreven in het handelsregister van de Kamer van Koophandel onder
+nummer 30216479, te dezen rechtsgeldig vertegenwoordigd door Frank Hagelstein, Adjunct
+directeur, hierna te noemen: ActiZ
+• De Staat der Nederlanden, te dezen vertegenwoordigd door de Minister van Volksgezondheid,
+Welzijn en Sport, te dezen vertegenwoordigd door Carsten Herstel, Directeur-Generaal
+Langdurige Zorg, hierna te noemen: het Ministerie van VWS
+• Inspectie Gezondheidszorg en Jeugd, te dezen rechtsgeldig vertegenwoordigd door
+Arjan Gras, Directeur Toezichtregie, hierna te noemen: IGJ
+• Nederlandse Zorgautoriteit, te dezen rechtsgeldig vertegenwoordigd door Johan Rijneveld,
+Directeur Regulering, hierna te noemen: NZa
+• Vereniging Patiëntenfederatie Nederland, statutair gevestigd te Utrecht, kantoorhoudende
+te Orteliuslaan 871, 3528 BE Utrecht, ingeschreven in het handelsregister van de Kamer
+van Koophandel onder nummer 40482340, te dezen rechtsgeldig vertegenwoordigd door
+Linda Daniels-van Saase, Waarnemend directeur-bestuurder, hierna te noemen: Patiëntenfederatie
+Nederland
+• Zorginstituut Nederland, te dezen rechtsgeldig vertegenwoordigd door Mark Janssen,
+Voorzitter Raad van Bestuur, hierna te noemen: Zorginstituut Nederland
+• Vereniging Zorgverzekeraars Nederland, statutair gevestigd te Zeist, kantoorhoudende
+te Sparrenheuvel 16, 3708 JE Zeist, ingeschreven in het handelsregister van de Kamer
+van Koophandel onder nummer 40414433, te dezen rechtsgeldig vertegenwoordigd door
+Petra Wormser, Algemeen directeur, hierna te noemen: Zorgverzekeraars Nederland
+hierna ieder afzonderlijk te noemen “Partij” en gezamenlijk te noemen “Partijen”
+Overwegen het volgende:
+• Zorginstituut Nederland door het Ministerie van VWS is gevraagd om samen met de overige
+Partijen binnen het programma Keteninformatie Kerngegevens Verbeteren (KIK-V) de informatievoorziening
+over (de kwaliteit en bedrijfsvoering van) verpleegzorg te verbeteren.
+• Partijen in 2021 een eerdere versie van dit convenant hebben ondertekend ten behoeve
+van de samenwerking rondom KIK-V. Partijen hebben vastgesteld dat een nadere concretisering
+en verduidelijking van de verantwoordelijkheden van partijen kan bijdragen aan een
+doelmatige voortzetting en versnelling van de implementatie. Om die reden zijn Partijen
+overeengekomen het convenant te actualiseren en aan te scherpen, met behoud van de
+doelstellingen en uitgangspunten van het in 2021 gesloten convenant.
+• Partijen in het kader van het programma KIK-V blijven samenwerken om de informatievoorziening
+over (de kwaliteit en bedrijfsvoering van) verpleegzorg te verbeteren en de wens hebben
+elkaar blijvend te informeren over ontwikkelingen om hier gezamenlijk sturing aan
+te kunnen geven.
+• De manier van samenwerken op de informatievoorziening na het programma KIK-V is vervat
+in de Afsprakenset KIK-V1.
+• Partijen met elkaar sturing geven aan het beheer, de doorontwikkeling, het gebruik
+en het toezicht op de naleving van de Afsprakenset KIK-V.
+• Zorginstituut Nederland, in opdracht van het Ministerie van VWS en aangestuurd door
+Partijen in gezamenlijkheid, als Beheerorganisatie de samenwerking faciliteert.
+• Het Ministerie van VWS zowel opdrachtgever voor het programma KIK-V als informatievragende
+partij richting verpleegzorgaanbieders is.
+• Partijen in de Afsprakenset KIK-V afspraken opnemen over de wijze waarop Zorginstituut
+Nederland haar rol als Beheerorganisatie vormgeeft.
+• Partijen samen verantwoordelijk zijn voor (de besluitvorming over) de Afsprakenset
+KIK-V.
+• Partijen zich willen committeren aan de samenwerking zoals vervat in de Afsprakenset
+KIK-V en de onderlinge verwachtingen daaromtrent willen expliciteren en aanscherpen.
+• Partijen dit in de vorm van bestuurlijke afspraken schriftelijk in dit convenant willen
+vastleggen.
+• Partijen aanvullend op de bestuurlijke afspraken een aantal afgeleide verbintenissen
+ten aanzien van geheimhouding en privacy eveneens in dit convenant willen vastleggen.
+Komen het volgende overeen:
+Artikel 1. Definities
+In dit convenant wordt verstaan onder:
+• Aanbieders:
+○ de organisaties die informatie over de kwaliteit en bedrijfsvoering van verpleegzorg
+beschikbaar stellen, zoals bedoeld in de Afsprakenset.
+• Afnemers:
+○ de organisaties die gebruik maken van informatie over de kwaliteit en bedrijfsvoering
+van verpleegzorg, zoals bedoeld in de Afsprakenset.
+• Afsprakenset:
+○ de afsprakenset KIK-V, inclusief de afzonderlijk gepubliceerde uitwisselprofielen,
+waarmee Partijen afspraken maken over de manier waarop de informatievoorziening over
+kwaliteit en bedrijfsvoering van verpleegzorg wordt verbeterd en in praktijk wordt
+uitgewisseld. Voor de laatst geldende release wordt verwezen naar de publicatie door
+de Beheerorganisatie.
+• Beheerorganisatie:
+○ de organisatie die de samenwerking rondom de Afsprakenset KIK-V faciliteert en waarvan
+de taken en verantwoordelijkheden nader zijn gedefinieerd in dit convenant en de Afsprakenset.
+In ieder geval gedurende de looptijd van het programma wordt dit uitgevoerd door Zorginstituut
+Nederland.
+• Ketenraad:
+○ de Ketenraad KIK-V, het bestuurlijk gremium waarin Partijen uitvoering geven aan dit
+convenant en sturen op hoofdlijnen en waarvan de taken en verantwoordelijkheden nader
+zijn gedefinieerd in dit convenant en de Afsprakenset.
+• KIK-V:
+Keteninformatie Kerngegevens Verbeteren: het samenwerkingsverband van Partijen om
+de informatievoorziening over kwaliteit en bedrijfsvoering van verpleegzorg te verbeteren.
+• Tactisch Overleg:
+○ het Tactisch Overleg KIK-V, het ambtelijk gremium waarin Partijen uitvoering geven
+aan dit convenant en de sturing van de Ketenraad integraal voorbereiden en waarvan
+de taken en verantwoordelijkheden nader zijn gedefinieerd in dit convenant en de Afsprakenset.
+Artikel 2. Doel van het convenant
+1. Partijen spreken met het convenant de intentie uit tot samenwerking binnen KIK-V
+bij het beheer, de doorontwikkeling, het gebruik en de naleving van de Afsprakenset
+ter verbetering van
+de informatie-uitwisseling over de kwaliteit en bedrijfsvoering van verpleegzorg.
+Het voorgaande laat onverlet dat de bepalingen over gewijzigde en onvoorziene omstandigheden,
+geheimhouding en privacy (artikel 16 en verder) Partijen privaatrechtelijk verbinden.
+2. Indien het onderwerp van het convenant uitgebreid wordt naar andere gebieden dan
+de kwaliteit en bedrijfsvoering van verpleegzorg of andere soorten zorg dan verpleegzorg
+zal dat, na wederzijds akkoord tussen Partijen, in een door Partijen ondertekend addendum
+aan dit convenant worden gehecht en geacht worden daarvan deel uit te maken.
+Artikel 3. Bestaande rechten en plichten Partijen
+1. Partijen zijn (en blijven) zelf verantwoordelijk voor het voldoen aan hun wettelijke
+verplichtingen, met inbegrip van maar niet beperkt tot de wet- en regelgeving zoals
+opgenomen in het Juridisch Kader van de Afsprakenset.
+2. Waar wettelijke verplichtingen en verplichtingen voortkomend uit het convenant en
+de Afsprakenset strijdig zijn met elkaar, prevaleren wettelijke verplichtingen. Partijen
+worden hiermee in staat gesteld om te (blijven) voldoen aan de wet. De Afsprakenset
+bevat een procedure voor afwijkende uitvragen voor situaties waarin de Afnemer de
+afgesproken procedures in de Afsprakenset niet (tijdig) kan volgen doordat de reguliere
+KIK-V procedures ontoereikend zijn bij het uitvoeren van haar wettelijke taak of haar
+verplichtingen buiten KIK-V.
+Artikel 4. Bijdrage aan de doelstellingen van KIK-V
+1. Partijen verbinden zich ertoe actief bij te dragen aan de realisatie van de doelstellingen
+van KIK- V. In dat kader verplichten partijen zich tot het volgende:
+a. Conformiteit met de Afsprakenset:partijen houden zich aan de afspraken, standaarden en werkwijzen zoals vastgelegd
+in de op het moment van toepassing geldende, door KIK-V vastgestelde release van de
+Afsprakenset, en passen deze correct toe binnen hun organisatie en de processen waarvoor
+zij verantwoordelijk zijn.
+b. Uitdragen en implementeren binnen de achterban:partijen dragen de inhoud en de betekenis van de Afsprakenset actief uit binnen hun
+achterban of ledenkring, en bevorderen dat deze partijen de afspraken toepassen en
+naleven in overeenstemming met de doelstellingen van KIK-V.
+c. Het realiseren van de implementatie van KIK-V:conform de afspraken in het Hoofdlijnenakkoord Ouderenzorg wordt in 2025 en 2026 gewerkt
+aan het implementeren van KIK-V. De informatievragende partijen zorgen ervoor dat
+zij in 2025 en 2026 geautomatiseerd kunnen uitvragen. Dit houdt in dat zij hun vragen
+aan zorgaanbieders stellen via de in KIK-V verband afgesproken techniek en werkwijze.
+Vervolgens wordt er toegewerkt naar volledige implementatie binnen vijf jaar.
+d. Informatie-uitwisseling en samenwerking:partijen informeren elkaar tijdig, volledig en transparant over ontwikkelingen die
+relevant zijn voor KIK-V, waaronder – maar niet beperkt tot – ontwikkelingen die kunnen
+leiden tot nieuwe of gewijzigde informatiebehoeften, aanpassingen van werkwijzen of
+gevolgen voor de uitwisseling van gegevens.
+e. Totstandkoming van de strategische agenda en sturen op realisatie:partijen definiëren gezamenlijk een strategische agenda, bestaande uit een meerjarenagenda
+en daarvan afgeleid een jaaragenda, conform het proces dat daarvoor is afgesproken.
+f. Aanspreekbaarheid en transparantie:partijen zijn aanspreekbaar op de voortgang en kwaliteit van hun bijdrage. Zij rapporteren
+ieder half jaar over de implementatie en uitvoering van de gemaakte afspraken, conform
+de binnen het programma vastgestelde monitoringssystematiek.
+2. Partijen onderschrijven de grondslagen zoals opgenomen in de geldende release van
+de Afsprakenset. De grondslagen beschrijven onder meer de doelstellingen van KIK-V
+en de hoofdlijnen van de oplossing.
+3. Partijen leveren een actieve bijdrage aan de (strategische) koersbepaling van KIK-V
+en de Afsprakenset.
+4. Partijen leveren een actieve bijdrage aan de (door)ontwikkeling, evaluatie van en
+besluitvorming over de Afsprakenset.
+5. Partijen leveren een actieve bijdrage door uitvoering van de overeengekomen activiteiten
+om uitwisselprofielen te ontwikkelen en in hun eigen organisatie in gebruik te nemen
+conform de vastgestelde termijnen in de gezamenlijke meerjarenagenda.
+6. De mijlpalen uit de meerjarenagenda worden door de Beheerorganisatie op de website
+van KIK-V (https://www.kik-v.nl) gepubliceerd.
+Artikel 5. Rol van Zorginstituut Nederland bij het waarborgen van de doelstellingen
+1. Zorginstituut Nederland vervult de regierol binnen het programma KIK-V ten aanzien
+van de uitvoering. In deze hoedanigheid is het Zorginstituut verantwoordelijk voor:
+a. de inrichting en uitvoering van een effectieve programmasturing, inclusief planning,
+prioritering en fasering;
+b. het bewaken van de samenhang tussen deelprojecten en activiteiten;
+c. het faciliteren van besluitvorming binnen de daarvoor ingerichte governance-structuur;
+d. het monitoren van de voortgang, kwaliteit en naleving van gemaakte afspraken.
+2. Zorginstituut Nederland richt een transparante monitoringssystematiek in, op basis
+waarvan:
+a. de voortgang per Partij inzichtelijk wordt gemaakt;
+b. afwijkingen ten opzichte van planning of afspraken tijdig worden gesignaleerd;
+c. gerichte interventies of escalatie kunnen plaatsvinden indien de voortgang of naleving
+daartoe aanleiding geeft.
+3. Indien een Partij in gebreke blijft bij het nakomen van afspraken uit de Afsprakenset,
+treedt het Zorginstituut in overleg met de betreffende Partij om tot herstelafspraken
+te komen. Deze herstelafspraken zijn erop gericht de voortgang van de implementatie
+te waarborgen. Het Ministerie van Volksgezondheid, Welzijn en Sport wordt hierover
+geïnformeerd.
+Artikel 6. Specifieke intenties van de Beheerorganisatie
+1. In opdracht en met financiering van het Ministerie van VWS wordt de Beheerorganisatie
+ingericht. Gedurende de looptijd van het programma wordt deze rol ingevuld door Zorginstituut
+Nederland. De opdrachtformulering voor de Beheerorganisatie na de programmaperiode
+wordt nader ingevuld in overleg met Partijen. De uiteindelijke opdrachtverlening en
+financiering vallen buiten de reikwijdte van dit convenant.
+2. De Beheerorganisatie beoogt het beheer, de doorontwikkeling, het gebruik en het toezicht
+op de naleving van de Afsprakenset te faciliteren, die door Partijen in gezamenlijkheid
+wordt ontwikkeld. Een uitgebreide beschrijving van de taken en verantwoordelijkheden
+van de Beheerorganisatie gedurende de looptijd van het programma is opgenomen in de
+Afsprakenset.
+3. De Beheerorganisatie beoogt de vormgeving, publicatie en verspreiding van de Afsprakenset
+te verzorgen. Daarbij hoort ook de registratie en verslaglegging van activiteiten
+om hiertoe te komen.
+4. De Beheerorganisatie beoogt bij het invullen van haar rol de processen zoals opgenomen
+in de Afsprakenset te volgen.
+5. De Beheerorganisatie beoogt dat Partijen te allen tijde kennis kunnen nemen van de
+Afsprakenset en daaruit voortvloeiende processen, zodat Partijen in relatie tot het
+beheer, de doorontwikkeling, het gebruik en de naleving van de Afsprakenset hun taken
+en verantwoordelijkheid kunnen nemen en/of vervullen.
+6. De Beheerorganisatie beoogt de consistentie tussen de Afsprakenset en dit convenant
+te waarborgen, toe te zien op de onderlinge impact van wijzigingen en de analyse hiervan
+voor te leggen aan Partijen.
+OVERIGE BEPALINGEN
+Artikel 7. Uitvoering en kosten
+1. De samenwerking in het kader van dit convenant en de Afsprakenset vraagt capaciteit
+bij de Partijen. Partijen leveren deze capaciteit voor deelname aan de samenwerking
+ieder voor eigen rekening of indien anders overeengekomen tussen Partijen.
+2. Een Partij die om wat voor reden dan ook zijn aandeel in de samenwerking niet (meer)
+kan leveren, informeert daarover middels schriftelijke kennisgeving direct de andere
+Partijen. In onderling overleg tussen Partijen wordt tot een oplossing gekomen voor
+desbetreffende situatie.
+3. Partijen kunnen zich door een andere Partij op onderwerpen laten vertegenwoordigen.
+Artikel 8. Communicatie
+1. Partijen maken schriftelijk afspraken met betrekking tot communicatie en PR over
+KIK-V en de Afsprakenset in een gezamenlijk opgesteld en geaccordeerd communicatieplan.
+Over de uitvoering van het communicatieplan vindt een periodiek overleg plaats tussen
+de communicatievertegenwoordigers van de Partijen.
+2. De Beheerorganisatie faciliteert de vormgeving, publicatie en verspreiding van het
+communicatieplan, alsmede de registratie en verslaglegging van activiteiten om hiertoe
+te komen.
+3. Het communicatieplan wordt ingebracht in en vastgesteld door de Ketenraad.
+4. Partijen kunnen nieuwe initiatieven voor het communicatieplan aandragen, die na afstemming
+met en accordering van de andere Partijen en na vaststelling door de Ketenraad in
+het communicatieplan zullen worden vastgelegd.
+5. Met inachtneming van de afspraken in het gezamenlijk communicatieplan kunnen Partijen
+melding maken van deelname aan de samenwerking in het kader van KIK-V en de resultaten
+daarvan in eigen communicatie-uitingen.
+6. Partijen zullen er gedurende de samenwerking in het kader van KIK-V voor zorgen dat
+de boodschap, die naar buiten wordt gebracht over de samenwerking en de resultaten
+daarvan, actief met de andere Partijen wordt afgestemd. Dat geldt ook voor de (publicatie)vorm
+en de duiding. Waar het de toepassing van resultaten in eigen werkprocessen betreft,
+is afstemming over communicatie niet noodzakelijk.
+7. Partijen geven toestemming voor vermelding van hun organisatie op de website ten
+behoeve van KIK-V, zoals beschikbaar gesteld door de Beheerorganisatie.
+Artikel 9. Governance – Strategische besluitvorming
+1. De Ketenraad is het hoogste gremium waarin een bestuurlijke vertegenwoordiging van
+Partijen uitvoering geeft aan dit convenant en sturing geeft op hoofdlijnen. De Ketenraad
+geeft richting aan het beheer, de doorontwikkeling, het gebruik en de naleving van
+de Afsprakenset en besluit over nieuwe releases. Een uitgebreide beschrijving van
+de taken en verantwoordelijkheden van de Ketenraad is opgenomen in de Afsprakenset.
+2. De Ketenraad vergadert minimaal vier keer per jaar, of zoveel meer als noodzakelijk.
+De Ketenraad kan ook bepalen besluitvorming schriftelijk te organiseren en te laten
+vastleggen.
+3. Partijen wijzen elk een directie- of bestuurslid aan als vertegenwoordiger die zitting
+neemt in de Ketenraad. Partijen dragen er zorg voor dat, ook bij incidentele afwezigheid,
+de vertegenwoordiger in de Ketenraad over het benodigde mandaat beschikt om namens
+de Partij besluiten te nemen.
+4. De Ketenraad besluit op basis van consent. Een voorstel wordt geacht te zijn aangenomen,
+tenzij één of meer leden van de Ketenraad een zwaarwegend bezwaar naar voren brengen.
+5. Van een zwaarwegend bezwaar is sprake indien een Partij van oordeel is dat het aannemen
+van het voorstel het belang van de samenwerking, de organisatie of de doelstellingen
+van het convenant wezenlijk zou schaden.
+6. Indien een zwaarwegend bezwaar wordt aangevoerd, wordt het voorstel niet aangenomen.
+De Ketenraad onderzoekt vervolgens gezamenlijk of het voorstel kan worden aangepast
+zodanig dat het bezwaar wordt weggenomen. Daarna wordt het voorstel opnieuw geagendeerd.
+7. Indien in de Ketenraad niet tot een oplossing voor het zwaarwegend bezwaar kan worden
+gekomen en het voorstel niet opnieuw wordt geagendeerd, volgen partijen de escalatieroute
+zoals vastgelegd in artikel 19.
+8. Partijen kunnen elkaar indien nodig via de Ketenraad aanspreken op de naleving van
+afspraken.
+9. De Ketenraad wijst uit haar midden een voorzitter aan voor de Ketenraad. In geval
+dat geen van Partijen als voorzitter wil fungeren, wordt de voorzitter door de Beheerorganisatie
+geleverd. De voorzitter wordt (her)benoemd voor de periode van één jaar.
+10. De Beheerorganisatie verzorgt de voorbereiding en verslaglegging van vergaderingen
+van de Ketenraad en ziet toe op de opvolging van besluiten. Partijen kunnen onderwerpen
+aandragen voor de agenda.
+Artikel 10. Governance – Tactische besluitvorming
+1. Het Tactisch Overleg is het gremium waarin een ambtelijke vertegenwoordiging van
+Partijen uitvoering geeft aan dit convenant en de besluitvorming van de Ketenraad
+integraal voorbereidt. Het Tactisch Overleg is, in aanvulling op deze taak, zelfstandig
+bevoegd om zonder directe tussenkomst van de Ketenraad te besluiten over kleine of
+urgente wijzigingen aan de afsprakenset of uitwisselprofielen. Besluiten worden in
+een volgende vergadering van de Ketenraad bekrachtigd in een besluit van de Ketenraad.
+2. Het Tactisch Overleg vergadert minimaal zes keer per jaar, of zoveel meer als noodzakelijk.
+3. Partijen wijzen elk een (beleids)medewerker aan als vertegenwoordiging in het Tactisch
+Overleg. Deze (beleids)medewerkers zijn tevens dagelijks aanspreekpunt voor de uitvoering
+van de afspraken in dit convenant en de Afsprakenset (single point of contact). Een
+overzicht van deze (beleids)medewerkers wordt bijgehouden door de Beheerorganisatie.
+4. Het Tactisch Overleg besluit op basis van consent. Een voorstel wordt geacht te zijn
+aangenomen, tenzij één of meer leden van het Tactisch Overleg een zwaarwegend bezwaar
+naar voren brengen. In het geval van een zwaarwegend bezwaar, wordt een voorstel afgewezen
+of de besluitvorming geëscaleerd naar de Ketenraad.
+5. Van een zwaarwegend bezwaar is sprake indien een Partij van oordeel is dat het aannemen
+van het voorstel het belang van de samenwerking, de organisatie of de doelstellingen
+van het convenant wezenlijk zou schaden.
+6. De Beheerorganisatie zit het Tactisch Overleg voor, verzorgt de voorbereiding en
+verslaglegging van vergaderingen en ziet toe op de opvolging van besluiten. Partijen
+kunnen onderwerpen aandragen voor de agenda.
+Artikel 11. Wijzigingen of aanvullingen
+1. Wijziging van het convenant of een of meerdere bijbehorende bijlage(n), kan op verzoek
+van een Partij plaatsvinden indien juridische, maatschappelijke, beleidsmatige en/of
+politieke
+ontwikkelingen of de uitkomst van een evaluatie daartoe aanleiding geven. Partijen
+treden in overleg binnen twee maanden nadat een Partij de wens daartoe schriftelijk
+aan de andere Partij(en) heeft meegedeeld. De wijziging behoeft de schriftelijke instemming
+van alle Partijen.
+2. De wijziging van het convenant en de verklaring(en) tot instemming worden als bijlage
+aan het gewijzigde convenant gehecht en gepubliceerd in de Staatscourant.
+Artikel 12. Evaluatie
+1. Partijen evalueren de uitvoering en werking van dit convenant voor het eerst vóór
+1 januari 2029.
+2. De evaluatie wordt verricht en een verslag daarvan wordt opgemaakt door Zorginstituut
+Nederland.
+3. Indien de meningen binnen de Ketenraad over de evaluatie of de uitkomsten daarvan
+verschillen, vermeldt het verslag de verschillende meningen.
+Artikel 13. Toetredingsregeling
+1. Gedurende de looptijd van het convenant kunnen nieuwe partijen toetreden. Een toetredende
+partij dient de verplichtingen die voor haar uit het convenant voortvloeien, te aanvaarden.
+2. Een toetredende partij maakt haar verzoek tot toetreding schriftelijk bekend aan
+de Ketenraad. Zodra alle Partijen schriftelijk hebben ingestemd met het verzoek tot
+toetreding, ontvangt de toetredende partij de status van partij bij het convenant
+en gelden voor die partij de voor haar uit het convenant voortvloeiende rechten en
+verplichtingen.
+3. Het verzoek tot toetreding en de verklaring tot instemming worden als bijlage aan
+het convenant gehecht en gepubliceerd in de Staatscourant.
+Artikel 14. Beëindiging
+1. Iedere Partij is gerechtigd deelname aan deze afspraken met inachtneming van een
+opzegtermijn van drie maanden op ieder moment in zijn geheel op te zeggen, middels
+schriftelijke kennisgeving aan de andere Partijen.
+2. Wanneer een Partij het convenant opzegt, blijft het convenant voor de overige Partijen
+in stand voor zover de inhoud en de strekking ervan zich daartegen niet verzetten.
+3. In geval van beëindiging van het convenant krachtens opzegging is geen van de Partijen
+jegens een andere Partij schadeplichtig.
+Artikel 15. Voortdurende bepalingen
+Bepalingen uit deze afspraken, die naar hun aard zijn bestemd om ook na beëindiging
+van de samenwerking voort te duren, zoals de bepalingen ter zake van geheimhouding
+en privacy, behouden na de beëindiging van deze samenwerking hun werking.
+Artikel 16. Gewijzigde en onvoorziene omstandigheden
+1. Partijen treden met elkaar in overleg indien zich onvoorziene omstandigheden voordoen
+die wezenlijke gevolgen hebben voor de uitvoering van dit convenant.
+2. Het in het eerste lid bedoelde overleg vindt plaats binnen drie maanden nadat een
+Partij de wens hiertoe aan de andere Partijen schriftelijk kenbaar heeft gemaakt.
+3. In geval het overleg niet binnen drie maanden tot overeenstemming heeft geleid, is
+sprake van een geschil als bedoeld in lid 1 van artikel 19.
+Artikel 17. Geheimhouding
+Partijen verbinden zich over en weer, de in het kader van (de uitvoering van) dit
+convenant uitgewisselde dan wel uit te wisselen informatie geheim te houden en deze
+geheel noch gedeeltelijk aan enige derde bekend te maken, behoudens voor zover een
+verplichting tot openbaarmaking voortvloeit uit de wet, een rechterlijke uitspraak
+of dit convenant.
+Artikel 18. Afspraken over verwerking van gegevens en privacy
+1. Partijen nemen bij de eventuele verwerking van persoonsgegevens de grootst mogelijke
+zorgvuldigheid in acht, en houden zich daarbij aan de wettelijk eisen (waaronder begrepen
+– maar niet beperkt tot – de AVG en de UAVG).
+2. Indien in het kader van dit convenant persoonsgegevens worden verwerkt door meerdere
+Partijen die in hun onderlinge verhouding als verwerkingsverantwoordelijke of verwerker
+in de zin van art. 4 AVG aan te duiden zijn, dan sluiten de verwerkingsverantwoordelijke
+en de verwerker met elkaar een verwerkersovereenkomst voor zover dit noodzakelijk
+is op grond van de AVG en UAVG.
+3. Indien in het kader van dit convenant persoonsgegevens worden verwerkt door meerdere
+Partijen die gezamenlijk verwerkingsverantwoordelijke zijn, dan zullen Partijen een
+overeenkomst sluiten die hun onderlinge rechten en plichten beheerst.
+Artikel 19. Geschilbeslechting
+1. Er is sprake van een geschil indien één van de Partijen daarvan schriftelijk en gemotiveerd
+melding maakt aan de andere Partijen.
+2. Indien er een geschil ontstaat tussen Partijen over dit convenant of afspraken die
+daarmee samenhangen, proberen Partijen, binnen 10 werkdagen, in onderling overleg
+tot een oplossing te komen.
+3. Indien noodzakelijk volgt verdere afstemming via de Ketenraad zoals beschreven in
+artikel 9.
+4. Indien in de Ketenraad niet tot een oplossing voor het geschil kan worden gekomen,
+vindt escalatie plaats via overleg tussen de Directeur-Generaal Langdurige Zorg van
+het Ministerie van VWS, de Raad van Bestuur van het Zorginstituut Nederland en de
+betreffende informatievragende partij.
+5. Mochten Partijen niet in onderling overleg of via de escalatie tot een oplossing
+weten te komen, trachten Partijen het geschil op te lossen met behulp van mediation
+overeenkomstig het reglement van de Mediatorsfederatie Nederland te Rotterdam.
+6. Indien het onmogelijk is gebleken een geschil over dit convenant of afspraken die
+daarmee samenhangen met behulp van mediation op te lossen, wordt het geschil beslecht
+door de bevoegde rechter.
+7. Indien het volgen van de procedure zoals omschreven in lid 2 tot en met 6 van dit
+artikel niet binnen 3 maanden leidt tot een oplossing van het geschil dan kunnen Partijen
+dit convenant beëindigen met inachtneming van artikel 14.
+Artikel 20. Afdwingbaarheid
+1. Dit convenant is in rechte afdwingbaar.
+2. Geschillen of afspraken die daarmee samenhangen worden beslecht door de bevoegde
+rechter te Den Haag.
+3. Een Partij kan zich pas op andere wijze dan in kort geding tot de rechter wenden,
+indien het geschil niet volgens de procedure van artikel 19 is opgelost.
+SLOTBEPALINGEN
+Artikel 21. Verenigbaarheid met het recht
+De afspraken in dit convenant en de nadere uitwerking daarvan zullen in overeenstemming
+met het internationale recht, het Unierecht en het Nederlandse recht worden uitgevoerd,
+in het bijzonder voor
+zover de afspraken vallen onder de werking van de internationale, Europese en Nederlandse
+regels met betrekking tot onder meer aanbesteding, mededinging, staatssteun en technische
+normen en voorschriften. Bij strijdigheid met deze regels, blijft het convenant voor
+Partijen in stand voor zover de inhoud en de strekking ervan zich niet daartegen verzetten.
+Artikel 22. Inwerkingtreding en looptijd
+Dit convenant vervangt het op 2 december 2020 tussen partijen gesloten convenant en
+treedt in werking na ondertekening door alle Partijen. Het convenant geldt voor de
+duur van één jaar. Na één jaar wordt de duur van het convenant telkens stilzwijgend
+met een jaar verlengd, tenzij Partijen uiterlijk drie maanden voor het aflopen van
+hiervoor genoemde termijn besluiten het convenant te beëindigen.
+Artikel 23. Toepasselijk recht
+Op deze afspraken is Nederlands recht van toepassing.
+Artikel 24. Publicatie
+1. Binnen twee maanden na ondertekening van dit convenant wordt de tekst daarvan gepubliceerd
+in de Staatscourant.
+2. Bij wijzigingen in het convenant vindt het eerste lid overeenkomstige toepassing.
+3. Van toetreden, uittreden, opzeggen of ontbinden wordt binnen vier weken melding gemaakt
+in de Staatscourant.
+Utrecht, 10-12-2026
+ActiZ F.J. Hagelstein
+Den Haag, 7-12-2026
+het Ministerie van Volksgezondheid, Welzijn en Sport
+C.A. Herstel
+Utrecht, 3-12-2026
+Inspectie Gezondheidszorg en Jeugd, A.J. Gras,
+directeur Toezichtregie
+Utrecht, 10-12-2026
+Nederlandse Zorgautoriteit, J. Rijneveld
+Utrecht, 2-12-2026
+Patiëntenfederatie Nederland, A.M.C. Daniels-van Saase, Waarnemend Directeur-Bestuurder
+Utrecht, 10-12-2026
+Zorginstituut Nederland M.J. Janssen
+Zeist, 4-12-2026
+Zorgverzekeraars Nederland P.H. Wormser, algemeen directeur
+Naar boven
+Permanente link
+Kopieer de link naar uw clipboard
+https://zoek.officielebekendmakingen.nl/stcrt-2026-45727.html

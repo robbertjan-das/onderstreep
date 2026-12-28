@@ -1,0 +1,450 @@
+Regeling van de Minister van Volksgezondheid, Welzijn en Sport van 17 december 2026, kenmerk 4595241-1108274-GMT, houdende wijziging van het GVS januari 2027
+https://zoek.officielebekendmakingen.nl/stcrt-2026-45676.html
+Ministerie van Volksgezondheid, Welzijn en Sport
+
+Regeling van de Minister van Volksgezondheid, Welzijn en Sport van 17 december 2026,
+kenmerk 4595241-1108274-GMT, houdende wijziging van het GVS januari 2027
+De Minister van Volksgezondheid, Welzijn en Sport,
+Gelet op artikel 2.8 van het Besluit zorgverzekering;
+Besluit:
+ARTIKEL I
+De Regeling zorgverzekering wordt als volgt gewijzigd:
+A
+Bijlage 1 wordt gewijzigd als volgt:
+1. Aan onderdeel A worden de volgende regels toegevoegd:
+0A02BCAO V
+132336
+ESOMEPRAZOL XIROMED TABLET MSR 20MG
+1,00
+STUK
+1,68111
+0A02BCAO V
+132338
+ESOMEPRAZOL XIROMED TABLET MSR 40MG
+0,50
+STUK
+3,36221
+0A02BCAO V
+136706//21684
+LOSEC MUPS TABLET MSR 20MG
+1,00
+STUK
+1,68111
+0A16AXDO V
+135882
+MIGLUSTAT G.L. CAPSULE 100MG
+3,00
+STUK
+84,33333
+0B01ACDO V
+127239
+CLOPIDOGREL AMAROX TABLET FILMOMHULD 75MG
+1,00
+STUK
+1,88043
+0B01AXBO V
+131962
+APIXABAN DEVATIS TABLET FILMOMHULD 2,5MG
+4,00
+STUK
+1,86136
+0B01AXBO V
+131963
+APIXABAN DEVATIS TABLET FILMOMHULD 5MG
+2,00
+STUK
+3,10227
+0B01AXBO V
+127434
+APIXABAN KRKA TABLET FILMOMHULD 2,5MG
+4,00
+STUK
+1,86136
+0B01AXBO V
+127435
+APIXABAN KRKA TABLET FILMOMHULD 5MG
+2,00
+STUK
+3,10227
+0B01AXBO V
+131274
+APIXABAN XIROMED TABLET FILMOMHULD 2,5MG
+4,00
+STUK
+1,86136
+0B01AXBO V
+131295
+APIXABAN XIROMED TABLET FILMOMHULD 5MG
+2,00
+STUK
+3,10227
+0J07BGBP V
+117796
+RABIPUR INJPDR FLACON + SOLVENS 1ML IN WWSP
+1,00
+STUK
+48,96000
+0L02AEADI V
+136952//18562
+ZOLADEX IMPLANTATIESTIFT 10,8MG IN WWSP SAFESYSTEM
+0,33
+STUK
+552,22770
+0N03AXDO V
+136985
+ABAVALEX DRANK 10MG/ML
+10,00
+ML
+0,35749
+2N06AAAO V
+129029
+VENLAFAXINE TEVA RETARD CAPSULE MVA 37,5MG
+2,67
+STUK
+0,47987
+0R01ADAN V
+135453//24013
+BUDESONIDE ADDIMED NEVEL NEUSSPRAY 100MCG/DO 200DO
+2,00
+DO
+0,16850
+0R01ADAN V
+125866
+FLUTICASONPROPIONAAT BP NEUSSPR 50MCG/DO FL 150DO
+4,00
+DO
+0,08425
+YS01EDKG V
+33660
+COSOPT CONSERVEERMIDDELVRIJ OOGDRUPPELS FLAC 0,2ML
+1,00
+STUK
+0,87266
+YS01EDKG V
+122792//33660
+COSOPT CONSERVEERMIDDELVRIJ OOGDRUPPELS FLAC 0,2ML
+1,00
+STUK
+0,87266
+YS01EDKG V
+120935
+COSOPT MULTIDOSE CONSERVEERMIDDELVRIJ FLACON 10ML
+1,00
+ML
+7,22913
+YS01EDKG V
+135045
+DORZO/TIM SANDOZ OOGD 20/5MG/ML MINIM 0,166ML
+1,00
+STUK
+0,87266
+YS01EDKG V
+120553
+DORZO/TIM STULLN OOGD 20/5MG/ML Z CONS MINIM 0,3ML
+1,00
+STUK
+0,87266
+YS01EDKG V
+112681
+DUALKOPT OOGDRUPPELS
+1,00
+ML
+7,22913
+2. In onderdeel A worden de volgende regels vervangen door de daarbij vermelde teksten:
+"0C07ABAO V
+103182
+METOPROLOLSUCCINAAT MYLAN RET 25 TABL MVA 23,75MG
+6,00
+STUK
+0,10830
+":
+0C07ABAO V
+103182
+METOPROLOLSUCCINAAT VIATRIS RET 25 TABL MVA23,75MG
+6,00
+STUK
+0,10830
+;
+"0G04CAAO V
+32577
+TAMSULOSINE HCL MYLAN RETARD CAPSULE MGA 0,4MG
+1,00
+STUK
+0,96201
+":
+0G04CAAO V
+32577
+TAMSULOSINE HCL VIATRIS RETARD CAPSULE MGA 0,4MG
+1,00
+STUK
+0,96201
+;
+"0R06ADBO V
+50250
+PROMETHAZINE CF TABLET OMHULD 25MG
+1,00
+STUK
+0,02042
+":
+2R06ADBO V
+50250
+PROMETHAZINE CF TABLET OMHULD 25MG
+1,00
+STUK
+0,50499
+;
+"YS01EDAG V
+120091
+BIMATOPROST-TIMOLOL HORUS PHARMA 0,3/5MG/ML OOGDR
+1,00
+ML
+9,47766
+":
+YS01EDAG V
+120091
+GANZED OOGDRUPPELS 0,3/5MG/ML FLACON 3ML
+1,00
+ML
+9,47766
+;
+3. In onderdeel A vervallen per 1 juli 2027 de volgende regels:
+0A03AAAO V
+11657
+DUSPATAL RETARD CAPSULE MGA 200MG
+2,00
+STUK
+0,35055
+0A03AAAO V
+119231//11657
+DUSPATAL RETARD CAPSULE MGA 200MG
+2,00
+STUK
+0,35055
+0A03AAAO V
+119122
+MEBEVERINE HCL AUROBINDO RETARD CAPS MGA 200MG
+2,00
+STUK
+0,35055
+0A03AAAO V
+57183=11657
+MEBEVERINE HCL MYLAN RETARD CAPS MGA 200MG
+2,00
+STUK
+0,35055
+0A03AAAO V
+123532
+MEBEVERINE HCL ARISTO RETARD CAPS MGA 200MG
+2,00
+STUK
+0,35055
+4. Aan onderdeel B worden de volgende regels toegevoegd:
+EU/1/21/1544/005
+ORLADEYO 108 MG FILMOMHULDE GRANULAAT IN SACHET
+EU/1/21/1544/006
+ORLADEYO 132 MG FILMOMHULDE GRANULAAT IN SACHET
+EU/1/21/1544/003
+ORLADEYO 72 MG FILMOMHULDE GRANULAAT IN SACHET
+EU/1/21/1544/004
+ORLADEYO 96 MG FILMOMHULDE GRANULAAT IN SACHET
+137212//5251
+PRIMPERAN INJVLST 5MG/ML AMPUL 2ML
+5. In onderdeel B vervallen de volgende regels:
+33660
+COSOPT CONSERVEERMIDDELVRIJ OOGDRUPPELS FLAC 0,2ML
+122792//33660
+COSOPT CONSERVEERMIDDELVRIJ OOGDRUPPELS FLAC 0,2ML
+120935
+COSOPT MULTIDOSE CONSERVEERMIDDELVRIJ FLACON 10ML
+120553
+DORZO/TIM STULLN OOGD 20/5MG/ML Z CONS MINIM 0,3ML
+112681
+DUALKOPT OOGDRUPPELS
+B
+Bijlage 2 wordt gewijzigd als volgt:
+58. Dulaglutide, exenatide, semaglutide en tirzepatide.
+Voorwaarde:
+a. Bij een verzekerde met diabetes mellitus type 2 en een BMI ≥ 30 kg/m² bij wie de bloedglucosewaarden
+onvoldoende gereguleerd kunnen worden ondanks behandeling met:
+1. een combinatie van metformine én een sulfonylureumderivaat in de maximaal verdraagbare
+doseringen, of met metformine in de maximaal verdraagbare dosering in combinatie met
+optimaal getitreerd basaal insuline (NPH-insuline/langwerkend insuline analoog) na
+3 maanden behandeling, al dan niet gecombineerd met een sulfonylureumderivaat,
+2. waarbij de GLP1-agonist wordt toegevoegd aan bovengenoemde behandeling, en
+3. bij wie geen andere glucoseverlagende middelen (waaronder kortwerkende/bolusinsulines)
+worden gebruikt, of
+b. Bij een verzekerde met diabetes mellitus type 2 met een zeer hoog risico op hart-
+en vaatziekten (overeenkomstig de NHG-richtlijn Diabetes Mellitus type 2) als toevoeging
+aan metformine in de maximaal verdraagbare dosering en een SGLT2-remmer, of wanneer
+er een contra-indicatie bestaat voor een SGLT2-remmer, toegevoegd aan de standaardbehandeling,
+behorend tot de groepen:
+1. met eerder bewezen hart- en vaatziekten, en/of
+2. met chronische nierschade.
+141. Liraglutide
+Voorwaarde:
+a. Bij een verzekerde met diabetes mellitus type 2 en een BMI ≥ 30 kg/m² bij wie de bloedglucosewaarden
+onvoldoende gereguleerd kunnen worden ondanks behandeling met:
+1. een combinatie van metformine én een sulfonylureumderivaat in de maximaal verdraagbare
+doseringen, of met metformine in de maximaal verdraagbare dosering in combinatie met
+optimaal getitreerd basaal insuline (NPH-insuline/langwerkend insuline analoog) na
+3 maanden behandeling, al dan niet gecombineerd met een sulfonylureumderivaat,
+2. waarbij de GLP1-agonist wordt toegevoegd aan bovengenoemde behandeling, en
+3. bij wie geen andere glucoseverlagende middelen (waaronder kortwerkende/bolusinsulines)
+worden gebruikt, of
+b. Bij een verzekerde met diabetes mellitus type 2 met een zeer hoog risico op hart-
+en vaatziekten (overeenkomstig de NHG-richtlijn Diabetes Mellitus type 2) als toevoeging
+aan metformine in de maximaal verdraagbare dosering en een SGLT2-remmer, of wanneer
+er een contra-indicatie bestaat voor een SGLT2-remmer, toegevoegd aan de standaardbehandeling,
+behorend tot de groepen:
+1. met eerder bewezen hart- en vaatziekten, en/of
+2. met chronische nierschade.
+c. Bij een volwassene zonder diabetes mellitus type 2 met een extreem verhoogd gewichtsgerelateerd
+gezondheidsrisico en die (nog) niet in aanmerking komt voor metabole chirurgie, in
+combinatie met een door het RIVM erkende gecombineerde leefstijlinterventie (GLI),
+indien de GLI niet succesvol is na 1 jaar, met:
+1. BMI ≥35 kg/m2 in combinatie met een comorbiditeit (hart- en vaatziekte, slaapapneu en/of artrose)
+óf
+2. BMI ≥40 kg/m2.
+De behandeling dient te worden gestaakt indien na 3 maanden gebruik van de onderhoudsdosering
+het aanvankelijke gewicht niet met ten minste 5% is afgenomen.
+In bijlage 2 vervallen de volgende onderdelen:
+85. Lixisenatide
+Voorwaarde:
+uitsluitend voor een verzekerde van achttien jaar en ouder:
+a. met diabetes mellitus type 2 en een BMI ≥30kg/m2, bij wie de bloedglucosewaarden onvoldoende kunnen worden gereguleerd met de combinatie
+van metformine en een sulfonylureumderivaat in de maximaal verdraagbare doseringen
+en die geen insuline gebruikt, of
+b. als toevoeging aan metformine en basaal-insuline (NPH-insuline/langwerkend insuline
+analoog) bij een verzekerde met diabetes mellitus type 2 en een BMI ≥ 30 kg/m2 bij wie de bloedglucosewaarden onvoldoende zijn gereguleerd na ≥ 3 maanden behandeling
+met optimaal getitreerd basaal insuline in combinatie met metformine (al dan niet
+met een sulfonylureumderivaat) in een maximaal verdraagbare dosering.
+146. Dulaglutide en Semaglutide
+Voorwaarde:
+a. uitsluitend voor een verzekerde met diabetes mellitus type 2 en een BMI ≥ 30 kg/m2, bij wie de bloedglucosewaarden onvoldoende kunnen worden gereguleerd met de combinatie
+van metformine en een sulfonylureumderivaat in de maximaal verdraagbare doseringen
+en die geen insuline gebruikt,
+b. als toevoeging aan metformine en basaal-insuline (NPH-insuline/langwerkend insuline
+analoog) bij een verzekerde met diabetes mellitus type 2 en een BMI ≥ 30 kg/m2, bij wie de bloedglucosewaarden onvoldoende zijn gereguleerd na ≥ 3 maanden behandeling
+met optimaal getitreerd basaal insuline in combinatie met metformine (al dan niet
+met een sulfonylureumderivaat) in een maximaal verdraagbare dosering, of
+c. als toevoeging aan een SGLT2-remmer en metformine of wanneer er een contra-indicatie
+bestaat voor een SGLT2-remmer, toegevoegd aan de standaardbehandeling, bij een verzekerde
+met diabetes mellitus type 2 met een zeer hoog risico op hart- en vaatziekten (overeenkomstig
+de NHG-richtlijn Diabetes Mellitus type 2):
+1. met eerder bewezen hart- en vaatziekten, en/of
+2. chronische nierschade.
+194. Tirzepatide
+Voorwaarde:
+uitsluitend voor een verzekerde van achttien jaar en ouder:
+a. met diabetes mellitus type 2 en een BMI ≥30kg/m2, bij wie de bloedglucosewaarden onvoldoende kunnen worden gereguleerd met de combinatie
+van metformine en een sulfonylureumderivaat in de maximaal verdraagbare doseringen
+en die geen insuline gebruikt, of
+b. als toevoeging aan metformine en basaal-insuline (NPH-insuline/langwerkend insuline
+analoog) bij een verzekerde met diabetes mellitus type 2 en een BMI ≥ 30 kg/m2 bij wie de bloedglucosewaarden onvoldoende zijn gereguleerd na ≥ 3 maanden behandeling
+met optimaal getitreerd basaal insuline in combinatie met metformine (al dan niet
+met een sulfonylureumderivaat) in een maximaal verdraagbare dosering.
+c. als toevoeging aan een SGLT2-remmer en metformine of wanneer er een contra-indicatie
+bestaat voor een SGLT2-remmer, toegevoegd aan de standaardbehandeling, bij een verzekerde
+met diabetes mellitus type 2 met een zeer hoog risico op hart- en vaatziekten (overeenkomstig
+de NHG-richtlijn Diabetes Mellitus type 2):
+1. met eerder bewezen hart- en vaatziekten; en/of
+2. chronische nierschade.
+C
+Aan bijlage 3A worden de volgende regels toegevoegd, luidende:
+131604 MIDAZOLAM FAGRON UNIT DOSE NEUSSPRAY 2,5MG
+131605 MIDAZOLAM FAGRON UNIT DOSE NEUSSPRAY 3,75MG
+131606 MIDAZOLAM FAGRON UNIT DOSE NEUSSPRAY 5MG
+Aan bijlage 3B worden de volgende regels per 1 juli 2027 toegevoegd, luidende:
+11657
+DUSPATAL RETARD CAPSULE MGA 200MG
+119231//11657
+DUSPATAL RETARD CAPSULE MGA 200MG
+119122
+MEBEVERINE HCL AUROBINDO RETARD CAPS MGA 200MG
+57183=11657
+MEBEVERINE HCL MYLAN RETARD CAPS MGA 200MG
+123532
+MEBEVERINE HCL ARISTO RETARD CAPS MGA 200MG
+ARTIKEL II
+Deze regeling treedt in werking met ingang van 1 januari 2027. Indien de Staatscourant
+waarin deze regeling wordt geplaatst, wordt uitgegeven na 1 januari 2027, treedt zij
+in werking met ingang van de dag na de datum van uitgifte van de Staatscourant waarin
+zij wordt geplaatst en werkt terug tot en met 1 januari 2027. Deze regeling zal in
+de Staatscourant worden geplaatst.
+De Minister van Volksgezondheid, Welzijn en Sport,
+S.Th.M. Hermans
+Bezwaar
+Diegene wiens belang rechtstreeks is betrokken bij dit besluit, kan daartegen binnen
+zes weken na de dag waarop deze regeling tot wijzing van de Regeling zorgverzekering
+in de Staatscourant is geplaatst, bezwaar maken bij het Ministerie van Volksgezondheid,
+Welzijn en Sport (VWS).
+Het bezwaarschrift moet zijn ondertekend, en dient ten minste te bevatten de naam
+en adres van de indiener, de dagtekening (datum van het zetten van de handtekening),
+de omschrijving van het besluit waartegen het bezwaar zich richt en de reden(en) waarom
+u het niet eens bent met het besluit1. Bij voorkeur bevat het bezwaarschrift ook een telefoonnummer waarop de bezwaarmaker
+te bereiken is en de jaargang en het nummer van de Staatscourant waarin de wijziging
+van de Regeling zorgverzekering staat of een kopie van de wijziging van de Regeling
+zorgverzekering.
+Het bezwaarschrift kan digitaal worden ingediend via https://www.rijksoverheid.nl/ministeries/ministerie-van-volksgezondheid-welzijn-en-sport/contact/bezwaarschriften-vws of per e-mail naar: WJZ.bezwaarenberoep@minvws.nl. Indien mogelijk met een gescande
+handtekening.
+Het bezwaarschrift kan ook per post worden verstuurd naar:
+De Minister van Volksgezondheid, Welzijn en Sport
+t.a.v. directie Wetgeving en Juridische Zaken
+Postbus 20350
+2500 EJ Den Haag
+Het is ook mogelijk om een pro forma (voorlopig) bezwaar op te sturen. Dat betekent
+dat bezwaar wordt gemaakt en op een later moment de gronden van het bezwaar worden
+toegestuurd. Op deze manier wordt tijdig bezwaar gemaakt, ook als de bezwaren nog
+niet helemaal duidelijk zijn.
+TOELICHTING
+Midazolam Fagron neusspray
+Het Zorginstituut heeft op 7 juni 2024 een advies uitgebracht over nasaal midazolam
+voor de behandeling van langdurige, acute, convulsieve aanvallen bij volwassenen en
+kinderen > 12 kg van 2 jaar en ouder. Hierin is opgenomen dat nasaal midazolam voldoet
+aan de stand van de wetenschap en praktijk. Verder heeft het Zorginstituut ook geconcludeerd
+dat nasaal midazolam therapeutisch gelijkwaardig is aan oromucosaal midazolam, een
+ander geregistreerd geneesmiddel dat opgenomen is in het GVS.
+Omdat nasaal midazolam en oromucosaal midazolam gelijke therapeutische waarde hebben,
+heeft de Minister besloten dat nasaal midazolam niet meer mag kosten dan oromucosaal
+midazolam. Omdat de kosten van Midazolam Fagron neusspray hoger zijn dan de kosten
+van oromucosaal midazolam voldoet Midazolam Fagron neusspray niet aan het criterium
+kosteneffectiviteit. Aangezien een prijsverlaging uitbleef zal Midazolam Fagron neusspray
+per 1 januari 2027 opgenomen worden in bijlage 3A.
+In bijlage 3, onderdeel A, worden in beginsel de geregistreerde geneesmiddelen genoemd
+die niet in het GVS zijn opgenomen vanwege een ongunstige kosteneffectiviteit of een
+hoog macrokostenbeslag, waardoor het middel een te groot risico is voor de uitvoerbaarheid
+van de zorgverzekering.
+Mebeverine
+Met ingang van met ingang van 1 juli 2027 wordt de Regeling zorgverzekering (hierna:
+Rzv) gewijzigd ten aanzien van mebeverine. De wijziging houdt in dat mebeverine met
+ingang van 1 juli 2027 wordt verwijderd van bijlage 1A van de Rzv en wordt opgenomen
+in bijlage 3B van de Rzv.
+Mebeverine is een receptplichtig geneesmiddel dat geregistreerd is voor de symptomatische
+behandeling van het prikkelbaredarmsyndroom (PDS) bij volwassenen en kinderen ouder
+dan 10 jaar. Het is momenteel opgenomen in het geneesmiddelenvergoedingssysteem (GVS)
+op bijlage 1A van de Rzv.
+Om te beoordelen of zorg vergoed moet worden vanuit de basisverzekering hanteert het
+Zorginstituut vier pakketcriteria: effectiviteit, kosteneffectiviteit, noodzakelijkheid
+en uitvoerbaarheid. Het Ministerie van Volksgezondheid, Welzijn en Sport heeft echter
+signalen ontvangen dat mebeverine mogelijk niet voldoet aan de stand van wetenschap
+en praktijk (effectiviteit). Daarom heeft de Minister van VWS op 15 april 2026 het
+Zorginstituut verzocht een advies uit te brengen over de pakketwaardigheid van mebeverine.
+Op 9 september 2026 heeft het Zorginstituut geconcludeerd dat mebeverine voor de behandeling
+van PSD niet voldoet aan het pakketcriterium effectiviteit. Het Zorginstituut adviseert
+daarom om mebeverine uit het GVS te verwijderen.
+De Minister van VWS heeft besloten het advies van het Zorginstituut op te volgen en
+mebeverine te verplaatsen van bijlage 1A naar bijlage 3B. Dit betekent dat mebeverine
+vanaf dan niet langer vergoed wordt vanuit het verzekerde basispakket.
+Om de zorg goed, passend, toegankelijk en betaalbaar te houden is het van belang dat
+het basispakket zoveel mogelijk zorg bevat die voldoet aan de vier pakketcriteria.
+Met het niet vergoeden van niet-passende zorg, ontstaat meer ruimte voor de vergoeding
+van passende zorg.
+De Minister van Volksgezondheid, Welzijn en Sport,
+S.Th.M. Hermans
+X Noot
+1
+Artikel 6:5 Awb
+Naar boven
+Permanente link
+Kopieer de link naar uw clipboard
+https://zoek.officielebekendmakingen.nl/stcrt-2026-45676.html
