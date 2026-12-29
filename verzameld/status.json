@@ -89,10 +89,10 @@
      "url": "https://www.cbs.nl/nl-nl/publicatieplanning"
     },
     {
-     "fout": null,
-     "http": 200,
+     "fout": "TimeoutError: The read operation timed out",
+     "http": 0,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "pagina",
      "url": "https://www.cbs.nl/nl-nl"
     }
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-28T21:00:50+01:00"
+ "gewijzigd": "2026-12-29T01:01:12+01:00"
 }
