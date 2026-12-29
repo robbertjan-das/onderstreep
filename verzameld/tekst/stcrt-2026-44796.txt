@@ -1,0 +1,491 @@
+Regeling van de Minister van Klimaat en Groene Groei van 15 december 2026, nr. WJZ/108733927, tot wijziging van de Uitvoeringsregeling energie-investeringsaftrek 2001 (vaststelling Energielijst 2027) [ketenID WGK29783]
+https://zoek.officielebekendmakingen.nl/stcrt-2026-44796.html
+Ministerie van Economische Zaken en Klimaat
+
+Regeling van de Minister van Klimaat en Groene Groei van 15 december 2026, nr. WJZ/108733927,
+tot wijziging van de Uitvoeringsregeling energie-investeringsaftrek 2001 (vaststelling
+Energielijst 2027) [ketenID WGK29783]
+De Minister van Klimaat en Groene Groei, handelende in overeenstemming met de Staatssecretaris
+van Financiën;
+Gelet op artikel 3.42, tweede en vijfde lid, van de Wet inkomstenbelasting 2001;
+Besluit:
+ARTIKEL I
+De bijlage bij de Uitvoeringsregeling energie-investeringsaftrek 2001 wordt vervangen
+door de bij deze regeling behorende bijlage.
+ARTIKEL II
+Deze regeling treedt in werking met ingang van 1 januari 2027.
+Deze regeling zal met de toelichting in de Staatscourant worden geplaatst.
+’s-Gravenhage, 15 december 2026
+De Minister van Klimaat en Groene Groei,
+S. van Veldhoven-van der Meer
+BIJLAGE BEHORENDE BIJ ARTIKEL 2 VAN DE UITVOERINGSREGELING ENERGIE-INVESTERINGSAFTREK
+2001
+Artikel 1
+Als energie-investeringen als bedoeld in artikel 3.42, tweede lid, van de wet worden
+aangemerkt:
+A. Investeringen voor energiebesparing in of bij bedrijfsgebouwen
+Technische voorzieningen voor energiebesparing in of bij bedrijfsgebouwen, door:
+1. De verbetering van de energie-efficiëntie door:
+1.1.A. Toepassing van automatische meet- en regelapparatuur.
+1.1.B.
+1. Besparingssysteem voor het verminderen van het energiegebruik van klimaatinstallaties
+in of bij bestaande bedrijfsgebouwen door het toepassen van een (individueel) instelbare
+ruimteregelaar voor het schakelen, afhankelijk van automatische aan- of afwezigheidsdetectie,
+en bestaande uit individuele ruimteregelaar met (bewegings)sensor, (eventueel) regelunit, (eventueel) individuele ruimteregelklep
+2. Hierbij geldt dat het maximumbedrag dat voor energie-investeringsaftrek in aanmerking
+komt, € 1.000 per ruimteregelaar bedraagt.
+1.2.A. Toepassing van efficiëntere apparatuur.
+1.2.B.
+1. Warmtepomp voor het verwarmen van bestaande bedrijfsgebouwen of het collectief verwarmen
+van bestaande woningen, en bestaande uit:
+a. elektrisch gedreven brine-water-warmtepomp op basis van een gesloten (bodem)bron met een seizoensgebonden energie-efficiëntie van ruimteverwarming (SCOP)
+≥5,2, (eventueel) bodemwarmtewisselaar of grondwaterbron, (eventueel) restwarmteopslagvat,
+(eventueel) aansluiting op het afgiftenet, (eventueel) afgiftenet, (eventueel) (ijs)buffer,
+(eventueel) noodzakelijke aanpassing van de bestaande elektriciteitsaansluiting; of
+b. elektrisch gedreven water-water-warmtepomp op basis van een open (bodem)bron met een
+SCOP ≥6,2, (eventueel) grondwaterbron, (eventueel) (ijs)buffer, (eventueel) restwarmteopslagvat,
+(eventueel) aansluiting op het afgiftenet, (eventueel) afgiftenet, (eventueel) noodzakelijke
+aanpassing van de bestaande elektriciteitsaansluiting.
+2. Hierbij geldt dat:
+• het maximumbedrag dat voor energie-investeringsaftrek in aanmerking komt, € 2.250
+bedraagt per geïnstalleerde kWth van het nominaal thermisch vermogen van het systeem; onder nominaal thermisch vermogen
+wordt verstaan: 'rated heating capacity (Prated,h)' bij condities geldend voor een buitentemperatuur van -10°C volgens Verordening
+(EU) 813/2013;
+• de SCOP wordt gemeten bij stookseizoen ‘A’ = average, onder conditie LT (35°C), volgens
+NEN-EN 14825:2022;
+• onder afgiftenet wordt verstaan: leidingnet en installatieonderdelen voor warmte-
+of koudeafgifte binnen het gebouw van de eindgebruiker;
+• warmtepompen die worden geplaatst in woningen niet voor energie-investeringsaftrek
+in aanmerking komen, maar centraal opgestelde warmtepompen die worden gebruikt voor
+verwarming van woningen of andere gebouwen, wel daarvoor in aanmerking komen; en
+• luchtkanalen niet in aanmerking komen.
+1.2.C.
+1. Warmtepomp voor het verwarmen van bedrijfsgebouwen of het collectief verwarmen van
+woningen, en bestaande uit elektrisch gedreven brine-water-warmtepomp of water-water-warmtepomp
+voorzien van een halogeenvrij koudemiddel op basis van een open of gesloten (bodem)bron
+met een seizoensgebonden energie-efficiëntie van ruimteverwarming (SCOP) ≥4,5, (eventueel)
+grondwaterbron, (eventueel) (ijs)buffer, (eventueel) restwarmteopslagvat, (eventueel)
+aansluiting op het afgiftenet, (eventueel) afgiftenet, (eventueel) noodzakelijke aanpassing
+van de bestaande elektriciteitsaansluiting.
+2. Hierbij geldt dat:
+• het maximumbedrag dat voor energie-investeringsaftrek in aanmerking komt, € 3.000
+per geïnstalleerde kWth van het thermisch vermogen van het systeem bedraagt; onder nominaal thermisch vermogen
+wordt verstaan: 'rated heating capacity (Prated,h)' bij condities geldend voor een buitentemperatuur van -10°C volgens Verordening
+(EU) 813/2013;
+• de SCOP wordt gemeten bij stookseizoen ‘A’ = average, onder conditie LT (35°C), volgens
+NEN-EN 14825:2022;
+• warmtepompen die worden geplaatst in woningen niet voor energie-investeringsaftrek
+in aanmerking komen, maar centraal opgestelde warmtepompen die worden gebruikt voor
+verwarming van woningen of andere gebouwen, wel daarvoor in aanmerking komen; en
+• luchtkanalen niet in aanmerking komen.
+1.2.D.
+1. Warmtepomp voor het verwarmen van bestaande bedrijfsgebouwen of het collectief verwarmen
+van bestaande woningen, en bestaande uit lucht-water-warmtepomp met een seizoensgebonden
+energie-efficiëntie van ruimteverwarming (SCOP) ≥4,0 voor de buitenunit voorzien van
+halogeenvrij koudemiddel, (eventueel) restwarmteopslagvat, (eventueel) aansluiting
+op het afgiftenet, (eventueel) afgiftenet, (eventueel) noodzakelijke aanpassing van
+de bestaande elektriciteitsaansluiting.
+2. Hierbij geldt dat:
+• het maximumbedrag dat voor energie-investeringsaftrek in aanmerking komt, € 2.500
+per geïnstalleerde kWth van het nominaal thermisch verwarmingsvermogen van de buitenunit bedraagt; onder
+nominaal thermisch vermogen wordt verstaan: 'rated heating capacity (Prated,h)' bij condities geldend voor een buitentemperatuur van -10°C volgens Verordening
+(EU) 813/2013;
+• de SCOP wordt gemeten bij stookseizoen ‘A’ = average, onder conditie LT (35°C), volgens
+NEN-EN 14825:2022;
+• onder een afgiftenet wordt verstaan: leidingnet en installatieonderdelen voor warmte-
+of koudeafgifte binnen het gebouw van de eindgebruiker;
+• warmtepompen die worden geplaatst in woningen, niet voor energie-investeringsaftrek
+in aanmerking komen, maar centraal opgestelde warmtepompen die worden gebruikt voor
+verwarming van woningen of andere gebouwen, wel daarvoor in aanmerking komen; en
+• luchtkanalen niet in aanmerking komen.
+1.2.E.
+1. Warmtepomp voor het verwarmen van bestaande bedrijfsgebouwen en bestaande uit lucht-lucht-warmtepomp
+volgens de Guidelines van de Europese Commissie (ENER Lot 21) bij Verordening (EU)
+2016/2281met een nominaal thermisch vermogen >12 kW met een seizoensgebonden energie-efficiëntie
+van ruimteverwarming (SCOP) ≥4,0 voor de buitenunit, (eventueel) noodzakelijke aanpassing
+van de bestaande elektriciteitsaansluiting.
+2. Hierbij geldt dat:
+• het maximumbedrag dat voor de warmtepomp inclusief afgiftenet voor energie-investeringsaftrek
+in aanmerking komt, € 1.400 per geïnstalleerde kWth van het nominaal thermisch vermogen van de buitenunit bedraagt;
+• de SCOP wordt gemeten bij stookseizoen ‘A’ = average, onder conditie A7-A20, volgens
+NEN-EN 14825:2022;
+• onder nominaal thermisch vermogen wordt verstaan: verwarmingsvermogen ‘Prated heating’;
+• onder afgiftenet wordt verstaan: leidingnet en installatieonderdelen voor warmte-
+of koudeafgifte binnen het gebouw van de eindgebruiker; en
+• lucht-lucht-warmtepompen die zijn bedoeld voor het (collectief) verwarmen van woningen
+niet in aanmerking komen.
+1.2.F. Warmtepompboiler voor de verwarming van tapwater in bedrijfsgebouwen of het collectief
+verwarmen van tapwater voor woningen, en bestaande uit elektrisch gedreven warmtepompboiler
+voorzien van een halogeenvrij koudemiddel met een COP ≥3,0, opslagvat, (eventueel)
+bodemwarmtewisselaar of grondwaterbron.
+1.2.G. HR-pomp voor klimaatinstallaties in bedrijfsgebouwen, en bestaande uit stand-alone
+inline droogloper-circulatiepomp voorzien van een elektromotor met een nominaal vermogen
+kleiner dan 75 kW die voldoet aan de IE5 efficiency-klasse gemeten volgens NEN-EN-IEC
+60034-30-1:2026 of NEN-EN-IEC 60034-30-2:2021.
+1.2.H.
+1. Energiezuinige ventilator voor mechanisch ventilatiesysteem in bewaarloodsen voor
+seizoensopslag van agrarische producten, en bestaande uit direct aangedreven axiaalventilator
+waarvan de efficiëntiegraad (N) ten minste 60 is voor meetcategorie A en C (efficiëntiecategorie:
+statisch), of ten minste 74 is voor meetcategorie B en D (efficiëntiecategorie: totaal)
+volgens Verordening (EU) 2024/1834, (eventueel) frequentieomvormer, (eventueel) sensoren,
+(eventueel) regeleenheid.
+2. Hierbij geldt dat de elektrische aansluiting van de ventilator niet in aanmerking
+komt.
+1.2.I.
+1. Droog- en verwarmingssysteem voor ventilatielucht in bewaarloodsen voor het drogen
+van akkerbouwproducten, en bestaande uit warmtepomp werkend met een halogeenvrij koudemiddel,
+direct werkende verdamper (eventueel) met CO2 of NH3 als koudedrager in de ingaande luchtstroom, (eventueel) warmtewisselaar in de uitgaande
+luchtstroom, (eventueel) ventilator, (eventueel) regeling.
+2. Hierbij geldt dat een droog- en verwarmingsinstallatie waarbij in het samenstel van
+voorzieningen een halogeenhoudend koudemiddel of een andere koudedrager dan CO2 of NH3 wordt toegepast, niet voor energie-investeringsaftrek in aanmerking komt; onder samenstel
+van voorzieningen wordt verstaan: alle aanwezige middelen die onderling met elkaar
+verbonden zijn voor het drogen of verwarmen van producten.
+1.2.J.
+1. Verduurzaming van een bestaande luchtbehandelingskast in of op een bestaand bedrijfsgebouw
+door het vervangen van ventilatoren, en bestaande uit een of meer direct aangedreven
+EC-ventilatoren met een minimaal luchtdebiet van 1.000 m3/h per ventilator waarvan de efficiëntiegraad (N) ten minste 74 is voor meetcategorie
+A en C (efficiëntiecategorie: statisch), of ten minste 77 is voor meetcategorie B
+en D (efficiëntiecategorie: totaal) volgens Verordening (EU) 2024/1834 (eventueel)
+voor- of nameting van het luchtdebiet door de luchtbehandelingskast, (eventueel) drukschotten,
+(eventueel) meet- en regeltechniek voor de ventilator, (eventueel) toepassing van
+een warmteterugwinningsysteem, (eventueel) inwendig coaten van de luchtbehandelingskast.
+2. Hierbij geldt dat:
+• het maximumbedrag dat voor energie-investeringsaftrek in aanmerking komt, € 3,00 per
+m3/h per geïnstalleerde ventilator bedraagt; en
+• het luchtkanaalsysteem (kanalen, roosters, appendages, regelkleppen, brandkleppen,
+toebehoren en het luchtzijdig inregelen) niet in aanmerking komt.
+1.3.A. Additionele efficiency-verhogende voorzieningen.
+2. Vermindering van de warmte- of koellast door:
+2.1.A.
+1. Isolerende beglazing in buitengevel- of dakconstructies voor bedrijfsgebouwen, en
+bestaande uit meervoudig glas dat gemeten is volgens NEN-EN 673:2024 voor warmtereflecterend
+isolerend glas met een vacuüm of gasgevulde spouw, met een warmtedoorlatingscoëfficiënt
+(Ug) van maximaal 0,7 W/m2K, (eventueel) kozijn, (eventueel) kierdichting.
+2. Hierbij geldt dat het maximumbedrag dat voor energie-investeringsaftrek in aanmerking
+komt, € 400 /m2 glas bedraagt.
+2.1.B.
+1. Isolerende beglazing met zonwering, en bestaande uit meervoudig glas met een vacuüm
+of gasgevulde spouw met een warmtedoorlatingscoëfficiënt (Ug) van maximaal 0,7 W/m2K gemeten volgens NEN-EN 673:2024, gecombineerd met aan de buitenzijde geplaatste
+horizontale lamelluifels per verdieping of gecombineerd met lamellen evenwijdig aan
+het kozijn die minimaal 50% van het glasoppervlak beslaan of gecombineerd met bedienbare
+screens die het glasoppervlak volledig bedekken evenwijdig aan het kozijn, (eventueel)
+kozijn, (eventueel) kierdichting.
+2. Hierbij geldt dat:
+• het maximumbedrag dat voor energie-investeringsaftrek in aanmerking komt voor glas
+gecombineerd met zonwering, € 750/m2 glas bedraagt;
+• het maximumbedrag dat voor energie-investeringsaftrek in aanmerking komt voor alleen
+zonwering bij bestaand glas dat voldoet aan bovenstaande eisen, € 350/m2 glas bedraagt; en
+• raamfolie en coating op bestaande beglazing niet voor de energie-investeringsaftrek
+in aanmerking komt.
+2.1.C. Isolatie voor bestaande constructies door:
+1.
+a. verbetering van de isolatie van bestaande daken of plafonds van bedrijfsgebouwen,
+anders dan koel- of vriesruimten, en bestaande uit isolatiemateriaal waarbij de som
+van de warmteweerstand van de lagen R = Σ (Rm) = Σ (d/λ) toeneemt met ten minste 2,00 m2K/W ten opzichte van de oude situatie, waarbij de totale warmteweerstand van de lagen
+R = Σ(Rm) = Σ(d/λ) ten minste 5,00 m2K/W bedraagt, (eventueel) kierdichting; hierbij geldt dat het maximumbedrag dat voor
+energie-investeringsaftrek in aanmerking komt, € 50/m2 te isoleren oppervlak bedraagt;
+b. verbetering van de isolatie en de warmtereflectie van bestaande daken van bedrijfsgebouwen,
+anders dan koel- of vriesruimten, en bestaande uit dak-isolatiemateriaal gecombineerd
+met witte dakbedekking, waarbij de som van de warmteweerstand van de lagen R = Σ(Rm)
+= Σ(d/λ) toeneemt met ten minste 2,00 m2K/W ten opzichte van de oude situatie, waarbij de totale warmteweerstand van de lagen
+R = Σ(Rm) = Σ(d/λ) ten minste 5,00 m2K/W bedraagt, (eventueel) kierdichting; hierbij geldt dat het maximumbedrag dat voor
+energie-investeringsaftrek in aanmerking komt, € 60/m2 te isoleren oppervlak bedraagt;
+c. verbetering van de isolatie van bestaande wanden van bedrijfsgebouwen, anders dan
+koel- of vriesruimten, en bestaande uit isolatiemateriaal, waarbij de som van de warmteweerstand
+van de lagen R = Σ(Rm) = Σ(d/λ) toeneemt met ten minste 2,00 m2K/W ten opzichte van de oude situatie, (eventueel) kierdichting; hierbij geldt dat
+het maximumbedrag dat voor energie-investeringsaftrek in aanmerking komt, € 70/m2 te isoleren oppervlak bedraagt; of
+d. verbetering van de isolatie van bestaande vloeren van bedrijfsgebouwen, anders dan
+koel- of vriesruimten, en bestaande uit isolatiemateriaal, waarbij de som van de warmteweerstand
+van de lagen R = Σ(Rm) = Σ(d/λ) toeneemt met ten minste 2,00 m2 K/W ten opzichte van de oude situatie, waarbij de totale warmteweerstand van de lagen
+R = Σ(Rm) = Σ(d/λ) ten minste 3,00 m2 K/W bedraagt, (eventueel) kierdichting; hierbij geldt dat het maximumbedrag dat voor
+energie-investeringsaftrek in aanmerking komt, € 50/m2 te isoleren oppervlak bedraagt.
+2. Hierbij geldt dat spouwmuurisolatie niet in aanmerking komt.
+2.1.D. Biobased isolatie voor bestaande constructies door:
+1.
+a. verbetering van de isolatie van bestaande daken of plafonds van bedrijfsgebouwen,
+anders dan koel- of vriesruimten, en bestaande uit biobased milieuvriendelijk isolatiemateriaal
+waarbij de som van de warmteweerstand van de lagen R = Σ(Rm) = Σ(d/λ) toeneemt met
+ten minste 2,00 m2 K/W ten opzichte van de oude situatie, waarbij de totale warmteweerstand van de lagen
+R = Σ(Rm) = Σ(d/λ) ten minste 5,00 m2 K/W bedraagt, (eventueel) kierdichting; hierbij geldt dat het maximumbedrag dat voor
+energie-investeringsaftrek in aanmerking komt, € 75/m2 te isoleren oppervlak bedraagt;
+b. verbetering van de isolatie en de warmtereflectie van bestaande daken van bedrijfsgebouwen,
+anders dan koel- of vriesruimten, en bestaande uit biobased milieuvriendelijk isolatiemateriaal
+gecombineerd met witte dakbedekking, waarbij de som van de warmteweerstand van de
+lagen R = Σ(Rm) = Σ(d/λ) toeneemt met ten minste 2,00 m2 K/W ten opzichte van de oude situatie, waarbij de totale warmteweerstand van de lagen
+R = Σ(Rm) = Σ(d/λ) ten minste 5,00 m2 K/W bedraagt, (eventueel) kierdichting; hierbij geldt dat het maximumbedrag dat voor
+energie-investeringsaftrek in aanmerking komt, € 90/m2 te isoleren oppervlak bedraagt;
+c. verbetering van de isolatie van bestaande wanden van bedrijfsgebouwen, anders dan
+koel- of vriesruimten, en bestaande uit biobased milieuvriendelijk isolatiemateriaal,
+waarbij de som van de warmteweerstand van de lagen R = Σ(Rm) = Σ(d/λ) toeneemt met
+ten minste 2,00 m2 K/W ten opzichte van de oude situatie, (eventueel) kierdichting; hierbij geldt dat
+het maximumbedrag dat voor energie-investeringsaftrek in aanmerking komt, € 100/m2 te isoleren oppervlak bedraagt; of
+d. verbetering van de isolatie van bestaande vloeren van bedrijfsgebouwen, anders dan
+koel- of vriesruimten, en bestaande uit biobased milieuvriendelijk isolatiemateriaal,
+waarbij de som van de warmteweerstand van de lagen R = Σ(Rm) = Σ(d/λ) toeneemt met
+ten minste 2,00 m2 K/W ten opzichte van de oude situatie, waarbij de totale warmteweerstand van de lagen
+R = Σ(Rm) = Σ(d/λ) ten minste 3,00 m2 K/W bedraagt na maatregelen, (eventueel) kierdichting; hierbij geldt dat het maximumbedrag
+dat voor energie-investeringsaftrek in aanmerking komt, € 75/m2 te isoleren oppervlak bedraagt.
+2. Hierbij geldt dat:
+• spouwmuurisolatie niet in aanmerking komt; en
+• onder biobased milieuvriendelijk isolatiemateriaal wordt verstaan: isolatiemateriaal
+waarvan ten minste 70% van de massa bestaat uit biobased materiaal als bedoeld in
+de EN16575:2014, genoemd in de environmental product declaration van de fabrikant
+en met een maximale milieukostenindicator van 1,90, genoemd in de categorie 2-kaart,
+bedoeld in de Nationale Milieudatabase van het betreffende product, bij een Rd-waarde
+van 3,5 m2K/W.
+2.1.E.
+1. Faseovergangsmaterialen voor het verminderen van het energieverbruik voor het koelen
+of verwarmen van bedrijfsgebouwen, en bestaande uit faseovergangsmaterialen met een
+gedefinieerd overgangstraject en een capaciteit in het overgangstraject van minimaal
+100 kJ/kg.
+2. Hierbij geldt dat het maximumbedrag dat voor energie-investeringsaftrek in aanmerking
+komt, € 15 per kg faseovergangsmateriaal bedraagt.
+2.2.A. Beperking van ventilatie- of tochtverliezen.
+3. Warmtehergebruik door:
+3.1.A. Warmteterugwinning.
+3.1.B.
+1. Luchtbehandelingskast voor bestaande bedrijfsgebouwen voor het ventileren en het koelen
+of verwarmen van bestaande bedrijfsgebouwen door het benutten van koude of warmte
+uit de afzuiglucht, en bestaande uit:
+a. luchtbehandelingskast met een luchtdebiet van meer dan 1.000 m3 per uur, voorzien van een warmtewisselaar voor warmteterugwinning met een thermisch
+rendement (ηt) van minimaal 78%, een maximaal drukverlies van 230 Pa over de warmtewisselaar en
+een maximale luchtsnelheid van 1,6 m/s in de kast; of
+b. luchtbehandelingskast met een luchtdebiet van meer dan 1.000 m3 per uur, voorzien van een warmtewisselaar voor warmteterugwinning en voorzien van
+het huidige Eurovent label A, of beter, in wintercondities.
+2. Hierbij geldt dat:
+• het maximumbedrag voor niet-geïntegreerde meet- en regeltechniek voor de luchtbehandelingskast
+dat voor energie-investeringsaftrek in aanmerking komt, € 5.000 per luchtbehandelingskast
+bedraagt;
+• de genoemde technische eisen gemeten worden onder nominale condities volgens NEN-EN
+13053:2019; en
+• koelmachines, ketels, warmtepompen, leidingwerk en het luchtkanaalsysteem (kanalen,
+roosters, appendages, regelkleppen, brandkleppen, toebehoren en het luchtzijdig inregelen)
+bevochtigingssystemen en adiabatische koeling niet in aanmerking komen.
+3.1.C.
+1. Luchtbehandelingskast voor nieuwe bedrijfsgebouwen voor het ventileren en het koelen
+of verwarmen van nieuwe bedrijfsgebouwen door het benutten van koude of warmte uit
+de afzuiglucht, en bestaande uit:
+a. luchtbehandelingskast met een luchtdebiet van meer dan 1.000 m3 per uur, voorzien van een warmtewisselaar voor warmteterugwinning met een thermisch
+rendement (ηt) van minimaal 83%, een maximaal drukverlies van 250 Pa over de warmtewisselaar en
+een maximale luchtsnelheid van 1,4 m/s in de kast; of
+b. luchtbehandelingskast met een luchtdebiet van meer dan 1.000 m3 per uur, voorzien van een warmtewisselaar voor warmteterugwinning en voorzien van
+het huidige Eurovent label A+ in wintercondities.
+2. Hierbij geldt dat:
+• het maximumbedrag voor niet-geïntegreerde meet- en regeltechniek voor de luchtbehandelingskast
+dat voor energie-investeringsaftrek in aanmerking komt, € 5.000 per luchtbehandelingskast
+bedraagt;
+• de genoemde technische eisen gemeten worden onder nominale condities volgens NEN-EN
+13053:2019; en
+• koelmachines, ketels, warmtepompen, leidingwerk en het luchtkanaalsysteem (kanalen,
+roosters, appendages, regelkleppen, brandkleppen, toebehoren en het luchtzijdig inregelen),
+bevochtigingssystemen en adiabatische koeling niet in aanmerking komen.
+3.1.D. Koude- of warmteterugwinningssysteem uit ventilatielucht voor het koelen of verwarmen
+van veestallen door het benutten van koude of warmte in de afzuiglucht, en bestaande
+uit luchtbehandelingskast met warmtewisselaar met een rendement van minimaal 78%,
+gemeten volgens NEN-EN 13053:2019.
+3.1.E.
+1. Luchtbehandelingskast voor het ontvochtigen, ventileren en verwarmen van zwembaden,
+en bestaande uit luchtbehandelingskast voorzien een warmtewisselaar voor warmteterugwinning
+met een thermisch rendement (ηt) van minimaal 73%, een geïntegreerde warmtepomp, automatische regeling, (eventueel)
+warmtewisselaar voor het verwarmen van zwembadwater (badwatercondensor).
+2. Hierbij geldt dat:
+• het maximumbedrag voor niet-geïntegreerde meet- en regeltechniek voor de luchtbehandelingskast
+dat in aanmerking komt voor energie-investeringsaftrek, € 5.000 per luchtbehandelingskast
+bedraagt;
+• de ketel en het luchtkanaalsysteem (kanalen, roosters, appendages, regelkleppen, brandkleppen,
+toebehoren en het luchtzijdig inregelen) niet in aanmerking komen; en
+• het rendement van de warmtewisselaar wordt gemeten onder nominale condities volgens
+NEN-EN 13053:2019.
+4. Efficiënte verlichting door:
+4.1.A. Toepassing van automatische meet- en regelapparatuur.
+4.2.A. Toepassing van efficiëntere apparatuur.
+4.2.B. LED-belichtingssysteem voor podium- of theaterbelichting, en bestaande uit spot- of
+floodlightarmaturen, DMX driver. De Power Factor van het belichtingssysteem bedraagt
+ten minste 0,90.
+4.3.A. Additionele efficiëntieverhogende voorzieningen.
+5.
+1. Energieprestatieverbetering van bestaande bedrijfsgebouwen, vastgelegd in ISSO-publicatie
+75.1 ‘Energieprestatie utiliteitsgebouwen’, bestaande uit:
+a. pakket van energie-investeringen gebaseerd op een Energieprestatieadvies utiliteit
+EP-U MWA, dat is opgesteld volgens ISSO-publicatie 75.2 ‘Maatwerkadvies utiliteitsgebouwen’;
+de energieprestatie van het bedrijfsgebouw voldoet door het pakket van energie-investeringen
+ten minste aan energielabel A en verbetert met minimaal drie labels ten opzichte van
+het referentielabel, opgenomen in het EP-U MWA; of
+b. pakket van energie-in
+
+[... 96955 tekens weggelaten; de volledige tekst staat op https://zoek.officielebekendmakingen.nl/stcrt-2026-44796.html ...]
+
+ielopslagsysteem voor de opslag van overtollige elektrische
+energie’ is verwijderd. Reden is dat deze niet werd aangevraagd.
+Artikel 1, onderdeel F (Investeringen voor de energietransitie en CO2-emissiereductie)
+Verwijdering
+De omschrijving ‘Technische voorzieningen voor het reduceren van CO2-emissie van bestaande inrichtingen’ is verwijderd. De omschreven techniek werd niet
+aangevraagd.
+Aanpassingen
+In de omschrijving 2.1.B (Warmte- of koudenet voor het uitkoppelen bij de bron en
+het transporteren van warmte of koude voor het verwarmen of koelen van gebouwen of
+processen) was de definitie van power to heat: conversie van overtollige elektriciteit
+naar warmte met een elektrisch vermogen. De laatste drie worden zijn geschrapt, omdat
+deze niet onder de definitie vallen.
+De omschrijving 2.1.I (Brandstofcel voor het rechtstreeks omzetten van waterstof in
+waterstof in elektrische energie) is uitgebreid. Voor een samengebouwd systeem waarin
+ook een accu (met uitzondering van een accu met vloeibaar loodzuur) is opgenomen hoeft
+nu nog maar één aanvraag ingediend te worden. Voorheen moesten hiervoor twee aanvragen
+ingediend worden.
+Nieuw
+Nieuw is de omschrijving 2.1.C (Aansluiting op een warmte- of koudenet voor het verwarmen
+of koelen van bestaande bedrijfsgebouwen). Om een bestaand bedrijfsgebouw te kunnen
+aansluiten op een warmte- of koudenet moeten meestal extra investeringen gedaan worden
+voor het aanpassen van de gebouwinstallaties. Daarnaast moet de ondernemer een éénmalige
+bijdrage betalen voor aansluitkosten. Om de ondernemer hierin financieel tegemoet
+te komen, is hiervoor de omschrijving toegevoegd.
+Verder is de omschrijving 4.1.A (Het automatisch sturen van elektriciteitsvraag en
+-aanbod vanuit meerdere aansluitingen op het elektriciteitsnet) toegevoegd. Het lokaal
+uitwisselen van elektrische energie kan gedaan worden via een energiehub. Het elektriciteitsnet
+wordt ontlast, wat netcongestie kan voorkomen. Daarnaast geeft het ondernemers de
+kans om hun onderneming te laten groeien zonder op een zwaardere aansluiting (dus
+waar een groter vermogen over kan worden getransporteerd) te moeten wachten.
+G. Energieadvies of maatwerkadvies zoals vastgelegd in ISSO-publicatie 75.2 en blowerdoortest
+Verwijdering
+In onderdeel G is het CO2-emissiereductieplan verwijderd. Dit hangt samen met het schrappen van de omschrijving
+‘Technische voorzieningen voor het reduceren van CO2-emissie van bestaande inrichtingen’ in onderdeel F.
+In onderstaande tabellen zijn bovenstaande wijzigingen samengevat.
+Ten opzichte van 2026 zijn de volgende omschrijvingen verwijderd:
+Bedrijfsmiddelcode
+Omschrijving
+Reden
+210803
+Systeem voor benutting van afvalwarmte
+De terugverdientijd bedraagt inmiddels minder dan vijf jaar.
+211001a
+Energiezuinige circulatiepomp natloper
+Dit type pomp is inmiddels gangbaar.
+210602
+Energieprestatieverbetering bestaande liften
+Inmiddels een gangbare techniek.
+221220
+Toerengeregelde vacuümpomp voor melkwinningsinstallaties
+Inmiddels een gangbare techniek.
+221225
+Mobiele compressed natural gas (CNG) hogedrukreiniger
+Van deze omschrijving werd in zeer geringe mate gebruik gemaakt.
+220720
+Energiezuinige krattendroger
+Werd niet aangevraagd.
+241201
+Lichtgewicht composieten kipperbak
+Werd niet aangevraagd.
+260404
+Opslag van elektrische energie met vliegwielopslagsysteem
+Werd niet aangevraagd.
+270302
+Technische voorzieningen voor CO2-reductie
+Werd niet aangevraagd, tevens is ook het CO2 reductieplan verwijderd.
+Ten opzichte van 2026 zijn de volgende omschrijvingen aangepast:
+Bedrijfsmiddelcode
+Omschrijving
+Reden
+Diverse
+Warmtepompen
+Omschrijvingen verduidelijkt.
+210306
+Energiezuinige ventilator in bewaarloodsen
+Eisen verhoogd, ook op grond van de nieuwe Europese Verordening.
+210804
+Verduurzaming bestaande luchtbehandelingskast
+Voor de eisen verwezen naar nieuwe Europese Verordening.
+210400
+Isolerende beglazing met zonwering
+Ook maximuminvesteringsbedrag voor alleen zonwering.
+210404
+Biobased isolatie voor bestaande constructies
+Omschrijving isolatie van vloeren gelijkgetrokken met omschrijving gewone isolatie.
+Definitie biobased isolatie afgestemd op de definitie in de ISDE.
+210405
+Faseovergangsmateriaal
+Maximuminvesteringsbedrag opgehoogd.
+210000 & 210001
+Energieprestatieverbetering bestaande bedrijfsgebouwen
+Maatregel moet geheel voor EIA gemeld worden om mee te tellen voor de labelverbetering.
+220913
+Intelligent lokaal warmtenetwerk
+Ook koude toegevoegd.
+220216
+Energie-efficiënte melkkoeling
+Uitgebreid met meerdere opties, ook benutting zelf opgewekte elektriciteit.
+220403
+Horizontale energieschermen
+Omschrijving verduidelijkt en spouwscherm toegevoegd.
+220408
+Faseovergangsmateriaal voor processen
+Maximuminvesteringsbedrag opgehoogd.
+220304
+Systeem voor ontvochtiging en/of koelen en verwarmen tuinbouwkassen
+Aangepast vanwege marktontwikkelingen.
+240208
+Elektrische koeling op koel/vries wegtransport
+De omschrijving beperkt tot halogeenvrije systemen met daarbij een keuze tussen een
+energie-as of zonnecellen.
+251202
+Grondwarmtewisselaar
+Omschrijving verduidelijkt.
+251300
+Opslag van duurzaam geproduceerde warmte
+Toevoeging elektrisch element bij opslag in vaste stof.
+251203
+Oppervlaktewaterwisselaar
+Omschrijving verbreed met afvalwarmte.
+270404
+Brandstofcelsysteem voor waterstof
+De accu toegevoegd.
+Ten opzichte van 2026 zijn de volgende omschrijvingen nieuw:
+Bedrijfsmiddelcode
+Omschrijving
+Reden
+221235
+Elektrische voerwagen voor herkauwers
+Besparen veel energie vergeleken met de dieselvariant.
+240602
+Elektrische aandrijflijn
+Elektrische voertuigen besparen veel energie vergeleken met de dieselvarianten.
+251111
+Gecombineerde aanschaf zonnepanelen en batterijopslag
+Verdere stimulering van batterijen bij aanschaf van zonnepanelen voor terugdringen
+netcongestie.
+251303
+Systeem voor de benutting van warmte uit aerobe compostering
+Bevordert de toepassing van hernieuwbare warmtesystemen.
+251122
+Kleine windturbines
+Voor kleine windturbines met een vermogen van 15 tot 80 kW is stimulering vanuit andere
+regelingen vaak lastig.
+270203
+Inpandige kosten voor aansluiting op een warmte- en/of koudenet
+Extra kosten voor aansluiting op een warmte- en/of koudenet worden nu ondersteund
+met EIA.
+270501
+Energiehubs
+De kosten voor investeringen om een lokale energiehub te vormen komen voor aftrek
+in aanmerking.
+Artikelen 2 tot en met 6
+De indeling van de voormalige artikelen 2, 3 en 4 is aangepast om de leesbaarheid
+te vergroten, en er zijn enkele tekstuele en wetstechnische verbeteringen doorgevoerd.
+Het betreft geen inhoudelijke wijzigingen.
+Het voormalige artikel 2 is gesplitst:
+• het eerste tot en met zesde lid is nu in artikel 2 opgenomen;
+• het zevende en achtste lid zijn in artikel 3 opgenomen;
+• het negende, tiende, elfde en veertiende lid zijn in artikel 4 opgenomen;
+• het twaalfde lid is in artikel 5 opgenomen;
+• het dertiende lid is verplaatst naar artikel 1, onderdeel A, bij omschrijving 1.3.D
+(Spudpaal voor het stabiel houden van een bestaand werkschip).
+Het voormalige artikel 3 is overgenomen in artikel 6 en het voormalige artikel 4 is
+overgenomen in artikel 7. Het voormalige artikel 5 is verplaatst naar artikel 1, onderdeel
+A, bij omschrijving 5 (Energieprestatieverbetering van bestaande bedrijfsgebouwen).
+Artikel II
+Dit artikel regelt de inwerkingtreding (met ingang van 1 januari 2027).
+De Minister van Klimaat en Groene Groei,
+S. van Veldhoven-van der Meer
+Naar boven
+Permanente link
+Kopieer de link naar uw clipboard
+https://zoek.officielebekendmakingen.nl/stcrt-2026-44796.html

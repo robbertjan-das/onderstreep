@@ -1,0 +1,689 @@
+Regeling van het College voor toetsen en examens van 7 december 2026, nummer CvTE-26.00411, houdende wijziging van de Regeling beoordelingskader doorstroomtoetsen po in verband met enkele technische verbeteringen en aanvullingen
+https://zoek.officielebekendmakingen.nl/stcrt-2026-45394.html
+Ministerie van Onderwijs, Cultuur en Wetenschap
+
+Regeling van het College voor toetsen en examens van 7 december 2026, nummer CvTE-26.00411,
+houdende wijziging van de Regeling beoordelingskader doorstroomtoetsen po in verband
+met enkele technische verbeteringen en aanvullingen
+Het College voor toetsen en examens,
+Gelet op artikel 3a, eerste lid, onderdeel g, van de Wet College voor toetsen en examens;
+Gezien de goedkeuring van de Staatssecretaris van Onderwijs, Cultuur en Wetenschap,
+gegeven op 14 december 2026, nummer 67097744;
+Besluit:
+ARTIKEL I
+De Regeling beoordelingskader doorstroomtoetsen po wordt als volgt gewijzigd:
+De bijlage wordt vervangen door de bijlage bij deze regeling.
+ARTIKEL II INWERKINGTREDING
+Deze regeling treedt in werking met ingang van de dag na de datum van uitgifte van
+de Staatscourant waarin de regeling wordt geplaatst.
+Deze regeling zal met de toelichting in de Staatscourant worden geplaatst.
+Het College voor toetsen en examens, de voorzitter, J.H. van der Vegt
+BIJLAGE 1 BEOORDELINGSKADER VOOR DE DOORSTROOMTOETS
+Bijlage behorende bij artikel 1 van de Regeling beoordelingskader doorstroomtoetsen
+po.
+1. Inleiding
+1.1. Begrippen en definities
+Aanbieder
+aanbieder van een doorstroomtoets.
+Absolute normen
+standaarden waaraan de vaardigheidsniveaus van leerlingen gerelateerd kunnen worden.
+Deze standaarden worden vastgesteld op basis van inhoudelijke en/of toetsspecifieke
+criteria.
+Afnemer
+een afnemer van een toets zoals een leerkracht, intern-begeleider, directeur of observator.
+Algoritme (beslisregel)
+systeem van regels, logische of wiskundige handelingen, die als stappenplan gelden
+en kunnen worden uitgevoerd om tot een bepaald resultaat te komen.
+A-parameter
+geeft bij een 2PL itemresponsmodel het discriminerend (onderscheidend) vermogen van
+een item weer. Hoe hoger het onderscheidend vermogen, hoe beter het item onderscheid
+maakt tussen lage en hoge vaardigheidsniveaus. In de praktijk worden de waarden relatief
+– d.w.z. tussen de items onderling – bekeken: hoe hoger de waarde van een bepaald
+item, hoe hoger het onderscheidend vermogen ten opzichte van de andere items.
+A-waarde
+is de proportie leerlingen die, of het percentage leerlingen dat, bij een meerkeuzevraag
+de desbetreffende afleider als antwoord heeft gekozen.
+Beoordelaarsovereenstemming
+de mate waarin verschillende beoordelaars tot identieke beoordelingen komen van (bijvoorbeeld)
+het werk van leerlingen. Twee veel gebruikte maten voor beoordelaarsovereenstemming
+zijn het percentage overeenstemming tussen twee beoordelaars en Cohen's Kappa.
+Betrouwbaarheid
+de mate waarin de toetsscores – op groepsniveau – vrij zijn van toevallige meetfouten.
+B-parameter
+verwijst over het algemeen naar de parameter in itemresponsmodellen die betrekking
+heeft op de moeilijkheidsgraad van een item.
+CAT
+computergestuurde adaptieve toets op itemniveau, waarbij een item wordt gekozen die
+qua moeilijkheid het beste aansluit op de vaardigheid zoals ingeschat op basis van
+de antwoorden op de eerdere opgaven.
+Cesuur
+minimale prestatie (gerepresenteerd als vaardigheid of toetsscore) die net indicatief
+is voor het halen van een (referentie)niveau en toetsadviescategorie.
+Constructvaliditeit
+eigenschap die een doorstroomtoets heeft als kan worden aangetoond dat de toets het
+door de constructeur beoogde kenmerk van de leerling (kennisniveau, vaardigheid) meet.
+Deze wordt per kenmerk binnen een doorstroomtoets bepaald.
+Dichotome scoring
+wijze van scoren (punten toekennen) waarbij slechts twee waarderingen van het antwoord
+worden onderscheiden: bijvoorbeeld 'goed' of 'fout'. Een meerkeuzevragen wordt dichotoom
+gescoord (0 = niet correct, 1 = correct).
+Differentieel item functioneren (DIF)
+is een maat waarin items verschillend functioneren voor bepaalde (sub)groepen leerlingen,
+zelfs wanneer deze (sub)groepen leerlingen een vergelijkbaar prestatieniveau hebben.
+Het gaat hierbij over de vraagonzuiverheid, dat wil zeggen wanneer de verschillen
+in de prestaties op het item tussen groepen niet geheel verklaard kunnen worden door
+verschillen in de (latente) vaardigheid die aan de opgave ten grondslag ligt.
+Discriminerend vermogen
+mate waarin op grond van de scores op een item hoog- en laagscorende leerlingen (op
+de hele toets) onderscheiden kunnen worden.
+Domein
+verzameling van onderling samenhangende kennis en vaardigheden waarover getoetst wordt.
+Zo bestaat het terrein rekenen uit de vier domeinen getallen, verhoudingen, meten
+en meetkunde en verbanden.
+Effectgrootte
+statistische maat om de grootte van een effect – bijvoorbeeld het verschil in de gemiddelde
+rekenprestaties tussen jongens en meisjes – weer te geven. Er wordt een onderscheid
+gemaakt tussen niet gestandaardiseerde (ruwe) effectgroottes en gestandaardiseerde
+effectgroottes. De bekendste gestandaardiseerde effectmaat is Cohen's d. Deze maat
+geeft het verschil tussen twee gemiddelden in het aantal standaarddeviaties. Ook de
+correlatie kan worden gezien als een gestandaardiseerde maat voor de effectgrootte.
+Gezamenlijk anker
+verzameling van items die in alle doorstroomtoetsen wordt opgenomen om verschillen
+in de moeilijkheidsgraad tussen de betreffende doorstroomtoetsen vast te kunnen stellen.
+Inhoudsgebied
+vaardigheid die in het onderwijsaanbod in het primair onderwijs is opgenomen. Zoals
+vaardigheden waarover referentieniveaus kunnen worden gerapporteerd (rekenen, lezen,
+taalverzorging) of andere vaardigheden waarop op hoofdniveau wordt gerapporteerd.
+Inhoudsvaliditeit
+mate waarin de inhoud van de doorstroomtoets een representatieve weergave is van het
+te meten referentieniveau.
+Itemkalibratie
+schatting (berekening) van de psychometrische eigenschappen (parameters) van een verzameling
+items met het doel om deze items op dezelfde schaal te brengen.
+Itemtype
+vraagvorm, zoals meerkeuze, open, dictee.
+Jaarset
+de selectie van gezamenlijke ankeritems uit de ankerbank die in een bepaald afnamejaar
+wordt afgenomen.
+Leerdoel
+beoogde resultaat van onderwijsleeractiviteiten. Als het beoogde leerresultaat wordt
+geformuleerd in termen van uiterlijke condities en waarneembaar leerlinggedrag spreekt
+men van 'concrete leerdoelen' of 'gedragsdoelen'. Als het beoogde leerresultaat wordt
+geformuleerd in termen van cognitief gedrag of van cognitieve structuren, spreekt
+men van cognitieve leerdoelen.
+Meetnauwkeurigheid
+mate waarin de toetsscores op een specifiek deel van de meetschaal vrij zijn van toevallige
+meetfouten.
+Module
+set van items in een multistage toets (MST), vaak van vergelijkbare moeilijkheid.
+Moeilijkheidsgraad
+in hoeverre leerlingen uit de doelpopulatie in staat zijn om de vraag of vragen goed
+te beantwoorden. De moeilijkheid wordt meestal uitgedrukt met een p-waarde.
+Multistage toets (MST)
+adaptieve doorstoomtoets op moduleniveau. Een MST lijkt op een CAT, maar in plaats
+dat items een voor een worden geselecteerd, worden er sets van items afgenomen in
+modules. Nadat een leerling een set heeft afgerond, wordt een nieuwe inschatting van
+de vaardigheid gemaakt en op basis daarvan wordt een nieuwe set gekozen. Een MST kan
+een digitale toets zijn, of één op papier.
+Normeren
+toekennen van een waardering aan een score. Bij de landelijke (toetsoverstijgende)
+normering van de doorstroomtoets betreft dit het vaststellen van de cesuren van de
+referentieniveaus en de toetsadviescategorieën.
+Onderwijstype
+specificatie van onderwijssoort op basis van de mate van extra ondersteuning. Onderscheiden
+worden regulier basisonderwijs (bo), speciaal onderwijs (so) en speciaal basisonderwijs
+(sbo).
+Plan, Do, Check, Act (PDCA) cyclus
+een model om de continue verbetering en vernieuwing in een organisatie te sturen.
+Het cyclisch karakter zorgt ervoor dat de kwaliteitsverbetering continu onder de aandacht
+is.
+Populatie
+verzameling van vooraf gedefinieerde eenheden waarover men met behulp van statistisch
+onderzoek op steekproeven uit die populatie uitspraken wil doen.
+Pretesten
+afnemen van een aantal opgaven bij een groep leerlingen, meestal met het doel de eigenschappen
+van de doorstroomtoets te onderzoeken. Deze groep leerlingen is zoveel mogelijk vergelijkbaar
+met de populatie waarvoor de doorstroomtoets oorspronkelijk is ontwikkeld.
+P-waarde
+is een getal van minimaal 0 en maximaal 1 waarmee de moeilijkheidsgraad van een opgave
+kan worden weergegeven. De p-waarde wordt berekend door de gemiddelde score op een
+opgave te delen door de maximaal haalbare score op die opgave. De p-waarde voor een
+meerkeuzevraag is gelijk de proportie van de leerlingen die het juiste antwoord heeft gekozen.
+Rar-waarde
+correlatie tussen een afleider van een item en de totaalscore minus het betreffende
+item. Hiermee wordt de kwaliteit van de afleiders onderzocht voor meerkeuze-opgaven.
+Referentiekader
+beschrijving van wat leerlingen op verschillende momenten in hun schoolloopbaan op
+het gebied van Nederlandse taal en rekenen moeten kennen en kunnen (zie ook: Besluit
+referentieniveaus Nederlandse taal en rekenen).
+Referentieniveaus
+beschrijvingen van beheersingsdoelen voor Nederlandse taal en rekenen die aangeven
+wat leerlingen moeten kennen en kunnen op verschillende momenten tijdens een schoolloopbaan.
+De referentieniveaus zijn wettelijk verankerd in de Wet referentieniveaus Nederlandse
+taal en rekenen.
+Rit-waarde
+correlatie tussen het item en de totaalscore op alle items. De item-testcorrelatie is een maat
+voor het discriminerend vermogen van items. De item-testcorrelatie valt hoger uit dan de item-restcorrelatie omdat
+hier de itemscore in de totaalscore van een toets wordt meegeteld, waardoor sprake
+is van autocorrelatie. Daarom wordt aangeraden om de item-restcorrelatie te gebruiken.
+Rir-waarde
+correlatie tussen het item en de totaalscore minus het betreffende item. De item-restcorrelatie
+is een maat voor het discriminerend vermogen van een item.
+Schaal
+reeks getallen die volgens een bepaald voorschrift gekoppeld worden aan waarnemingen.
+Steekproef
+verzameling leerlingen met specifieke kenmerken die op aselecte wijze uit de te onderzoeken
+populatie zijn getrokken.
+Stopcriterium
+criteria op basis waarvan een CAT wordt stopgezet. Na iedere opgave in de adaptieve
+module wordt automatisch geëvalueerd of het criterium is bereikt (e.g., de standaardfout
+op de vaardigheidsschatting is onder een bepaalde grenswaarde gedaald, een vooraf
+vastgestelde maximale toetslengte is bereikt).
+Subdomein
+verzameling van onderling samenhangende kennis en vaardigheden waarover getoetst wordt.
+Zo bestaat het domein lezen uit de subdomeinen zakelijke en fictionele teksten.
+Taaktype/taakuitvoering
+classificering of combinatie van classificaties van de onderverdeling van een inhoudsgebied,
+zoals begrijpen, interpreteren, contextloos, morfologische spelling.
+Terrein
+centraal onderdeel dat in de doorstroomtoets aan bod moet komen. Het referentiekader
+onderscheidt twee centrale terreinen: het terrein Nederlandse taal en het terrein
+rekenen. Beide terreinen worden uitgewerkt in onderliggende (sub)domeinen.
+Toetsadvies
+op basis van de behaalde resultaten op de doorstroomtoets berekende best passende
+niveau voor het volgen van aansluitend voorgezet onderwijs voor de leerling.
+(Toets)item/(toets)opgave
+een onderdeel van een toets dat altijd een stimulus (een middel of prikkel om een
+bepaald gedrag van een kandidaat uit te lokken) bevat waarop een respons (het uitgelokte
+gedrag) mogelijk moet zijn.
+Toetsmatrijs
+een tabel die de blauwdruk is van een toets. Bevat o.a. het aantal vragen per toets
+verdeeld over aspecten en niveaus.
+Toetsreglement
+document waarin de wijze van afnemen wordt geregeld.
+Toetsterm
+concrete, eenduidige en meetbare operationalisering van het betreffende leerdoel zoals
+beschreven in het bijpassende referentieniveau Nederlandse taal en rekenen.
+Zaai-opgave
+een toetsopgave die in een doorstroomtoets wordt gepretest om data over te verzamelen
+ten behoeve van parameterschattingen.
+1.2. Reikwijdte
+Sinds het schooljaar 2023–2024 zijn scholen in het primair onderwijs (po) verplicht
+in groep 8 een doorstroomtoets af te nemen die leerlingen toetst op de Nederlandse
+taal en rekenen. De Wet doorstroomtoets po schrijft voor dat het College voor Toetsen
+en Examens (CvTE) als wettelijke taak heeft om doorstroomtoetsen te erkennen. Doorstroomtoetsen
+die het CvTE erkent, worden voor een periode van vier jaar toegelaten tot het primair
+onderwijs.
+Het CvTE maakt voor het erkennen van een doorstroomtoets gebruik van een adviseur.
+De adviseur baseert diens advies op het beoordelingskader vastgesteld met deze regeling.
+Op basis van het advies van de adviseur stelt het CvTE tevens jaarlijks vast of de
+erkende doorstroomtoets voor dat jaar voldoet aan de criteria van de Regeling beoordelingskader
+doorstroomtoetsen po (hierna: deze regeling).
+Bij het beoordelen van extra kennisgebieden, buiten de verplichte en optionele domeinen
+van de terreinen Nederlandse taal en Rekenen, oordeelt het CvTE ook of dat deel van
+de toets inhoudelijk valide en betrouwbaar is en of het van een deugdelijke normering
+is voorzien. Voor de beoordeling van dit deel worden de toetsbare onderdelen van dit
+beoordelingskader toegepast.
+Het CvTE beoordeelt ook de door de overheid aangeboden OCW doorstroomtoets1. Vanwege de bijzondere aard van de OCW doorstroomtoets, bestaat de jaarlijkse vaststelling
+slechts uit een inhoudelijke check op actualiteiten en de kalibratie. Indien de OCW
+doorstroomtoets in enig jaar moet worden ingezet, wordt een nieuwe toets voor het
+daarop volgende jaar ontwikkeld. Deze dient dan opnieuw erkend te worden door het
+CvTE.
+1.3. Relatie beoordelingskader tot andere wetgeving
+Deze regeling geeft een beoordelingskader voor de erkenning en jaarlijkse vaststelling
+van de doorstroomtoets primair onderwijs, ten aanzien van de toepassing van de psychometrische,
+onderwijskundige en organisatorische aspecten van de toets als bedoeld in artikel
+3a, eerste lid aanhef en onder g van de Wet College voor toetsen en examens. Het CvTE
+betrekt bij zijn beoordeling niet of de aanbieder voldoet aan andere wet- en regelgeving
+zoals die geldt voor het gebruik van intellectueel eigendom of die geldt op grond
+van de Artificial Intelligence-verordening.
+1.4. Relatie beoordelingskader tot beoordelingsnormen
+De Regeling beoordelingsnormen doorstroomtoetsen po bevat algemeen verbindende voorschriften
+voor toetsaanbieders van een tot het stelsel toegelaten doorstroomtoets po en voor
+de normering. Als een doorstroomtoets niet (langer) aan de voorschriften van deze
+Regeling beoordelingsnormen doorstroomtoetsen po voldoet, kan de erkenning door het
+CvTE worden ingetrokken op grond van artikel 3a, vierde lid, van de Wet College voor
+toetsen en examens.
+De Regeling beoordelingskader doorstroomtoetsen po schrijft voor dat een toets alleen
+zal worden erkend als de procedure om te komen tot de beoordelingsnormen van de doorstroomtoets
+wordt gevolgd door een toetsaanbieder. In het geval van ingrijpen door het CvTE omdat
+de normering van enig jaar bij een specifieke doorstroomtoets niet volledig of op
+de juiste manier kan worden uitgevoerd, kan dat consequenties hebben voor de erkenning
+of vaststelling van de betreffende doorstroomtoets.
+1.5 Wat minimaal aan te leveren bij een indiening?
+Het CvTE controleert of alle gegevens en bescheiden als bedoeld in de paragrafen 1.5.1
+t/m 1.5.2 en eventueel paragrafen 1.5.3 t/m 1.5.4 zijn aangeleverd bij het indienen
+van de aanvraag. Indien dit het geval is, zal de adviseur worden ingeschakeld voor
+het opstellen van een advies op basis van de kwaliteitseisen in hoofdstuk 3, 4 en
+5. De adviseur kan vaststellen dat hij nog informatie mist om de aanvraag te kunnen
+beoordelen. Het CvTE zal dan vragen aan de aanbieder het gebrek in de aanvraag (alsnog)
+te herstellen. Het CvTE kan dan de indiening buiten behandeling laten als de toetsaanbieder
+het gebrek in de aanvraag binnen de termijn die hij hiervoor krijgt niet herstelt.
+1.5.1 Aan te leveren documentatie
+De aanvrager moet minimaal de volgende gegevens en bescheiden verstrekken:
+○ Een aanbiedingsbrief met daarin het KvK-nummer van de toetsaanbieder en de officiële
+naam van de toetsaanbieder en het aangeboden instrument;
+○ Een ingevuld door het CvTE beschikbaar gestelde model voor een leeswijzer2 met daarin uiteengezet in welk aangeleverd document en hoofdstuk een kwaliteitscriterium
+uit het beoordelingskader wordt verantwoord;
+○ Toets met bijbehorende ondersteunende materialen voor de gebruiker (inclusief beschikbare
+versie(s) voor leerlingen met ondersteuningsbehoeften). De aanbieder wordt gevraagd
+om alle toetsopgaven inzichtelijk aan te leveren. Daaronder vallen alle items van
+de doorstroomtoets zelf én ankeropgaven en eventuele zaai-opgaven;
+○ Itemlijst met itemgegevens:
+• volgnummer;
+• itemcode;
+• (sub)domein;
+• itemtype;
+• sleutel en/of scoringsregels;
+• kenmerk van de taakuitvoering;
+• referentieniveau;
+• ankertype (intern of gezamenlijk);
+• indien van toepassing vermelden in welk jaartal item in de itembank is opgenomen;
+• indien van toepassing aangeven of en wanneer de items zijn aangeboden voor de onderwijskundige
+opgaven feedbackservice (OOF) inclusief bij nieuwe items vermelden of en hoe de feedback
+van de OOF is verwerkt;
+• indien items al eerder zijn afgenomen in operationele setting deze jaartallen vermelden.
+○ Indien beschikbaar, een overzicht met daarin de toetstermen per toetsonderdeel (bijvoorbeeld
+een toetskader of toetsspecificatieplan waarin het Referentiekader is geoperationaliseerd
+in concrete doelstellingen of itemkenmerken);
+○ Praktische handleiding voor leerkrachten;
+○ Wetenschappelijke en inhoudelijke verantwoording, inclusief de psychometrische aspecten
+van de doorstroomtoets, zoals beschreven in Hoofdstuk 5 van deze regeling en zoals
+beschreven in de Regeling beoordelingsnormen doorstroomtoetsen po.
+○ Toetsreglement van de betreffende toets;
+○ Informatie over de toetsinhoud en de afnamevorm;
+○ Voorbeeld leerlingrapportage en eventueel andere rapportages;
+○ Toetsveiligheidsplan;
+○ Actieplan hoe om te gaan met diefstal van toetsinhoud;
+○ Fraudepreventieplan;
+○ Calamiteitenplan;
+○ Indien van toepassing: Cd's, dvd's en/of usbsticks en log-ins en wachtwoorden;
+○ Indien van toepassing: Antwoordformulieren;
+○ Indien van toepassing: ISO-certificaat inclusief een verklaring van toepasbaarheid
+(c.q. de scope van het certificaat).
+Een aanbieder heeft de mogelijkheid om voor verschillende wijzen van afname (bijv.
+digitaal en papier) een erkenning of vaststelling aan te vragen (naast de optie om
+verschillende wijzen van afname in één aanvraag in te dienen bij het CvTE). Indien
+een aanbieder hiervoor kiest, moet de aanbieder ook daadwerkelijk meerdere aanvragen
+in te dienen, in separate mappen op de terminal server, met separaat ingevulde leeswijzers.
+Allebei de aanvragen krijgen dan ook separaat een erkenning of vaststelling. Deze
+aanvragen moeten volledig onafhankelijk van elkaar kunnen worden beoordeeld. Dat wil
+zeggen dat de ene afnamemodus bijvoorbeeld niet de terugvaloptie kan zijn van de andere
+afnamemodus. Dit zou namelijk betekenen dat als de ene afnamemodus niet wordt erkend
+of vastgesteld, dit ervoor zorgt dat door de afhankelijkheid de andere afnamemodus
+ook niet kan worden erkend of vastgesteld.
+1.5.2. Het aanleveren van items
+Om de items in een doorstroomtoets efficiënt en gestructureerd te kunnen beoordelen,
+zijn er eisen aan het leveren van items aan het CvTE:
+In het geval van een papieren toets:
+○ Toetsboeken (digitaal aanleveren volstaat) inclusief ankeropgaven en eventuele zaai-opgaven.
+In het geval van een lineaire digitale toets:
+○ Inlogmogelijkheid als leerling en als administrator (scrollen zonder antwoorden in
+te vullen, toets onderbreken en op later tijdstip te hervatten);
+○ Mogelijkheid alle items te kunnen inzien inclusief ankeropgaven en eventuele zaai-opgaven;
+○ Mogelijkheid om items per inhoudsgebied te bekijken.
+In het geval van een MST:
+○ Inlogmogelijkheid als leerling en als administrator (scrollen zonder antwoorden in
+te vullen, toets onderbreken en op later tijdstip te hervatten);
+○ Mogelijkheid alle items te kunnen inzien inclusief ankeropgaven en eventuele zaai-opgaven;
+○ Mogelijkheid om items per inhoudsgebied te bekijken;
+○ Mogelijkheid om items per module te bekijken;
+○ Mogelijkheid om items in (bij voorkeur verschillende) toetspaden te bekijken.
+In het geval van een CAT:
+○ Inlogmogelijkheid als leerling en als administrator (scrollen zonder antwoorden in
+te vullen, toets onderbreken en op later tijdstip te hervatten);
+○ Mogelijkheid alle items te kunnen inzien inclusief ankeropgaven en eventuele zaai-opgaven;
+○ Mogelijkheid om items per inhoudsgebied te bekijken;
+○ Mogelijkheid om items in (bij voorkeur verschillende) toetspaden te bekijken.
+Van toepassing op alle toetsvormen (papieren toets, lineaire digitale toets, MST en
+CAT):
+○ Weergave van separate ankeropgaven (inclusief leesteksten) gebundeld in een map per
+toetsonderdeel (bijvoorbeeld 20 losse PNG- of JPG-bestanden in een submap met de naam
+‘Anker Taalverzorging’.).
+In het geval van aparte varianten van de doorstroomtoets voor leerlingen met specifieke
+ondersteuningsbehoeften:
+○ Mogelijkheid om een aantal voorbeelditems te bekijken waarbij een duidelijk beeld
+wordt gegeven van de aanpassing, zoals items met gebarentaal of aanpassing van de
+kleuren en/of contrast.
+1.5.3. Optioneel: het aanleveren van data t.b.v. landelijke normering
+Het aanleveren van data t.b.v. de landelijke normering is alleen van toepassing voor
+al eerder afgenomen doorstroomtoetsen. De aanvrager moet minimaal de data verstrekken
+of heeft de data al verstrekt ten behoeve van de landelijke normering zoals uiteengezet
+in hoofdstuk 3.2 t/m 3.2.7 van de Regeling beoordelingsnormen doorstroomtoetsen po.
+1.5.4. Optioneel: het aanleveren van data t.b.v. toelatings- en doorstroomonderzoek
+Het aanleveren van data t.b.v. toelatings- en doorstroomonderzoek is alleen van toepassing
+voor al eerder afgenomen doorstroomtoetsen. De aanvrager moet minimaal de data verstrekken
+of heeft de data al verstrekt ten behoeve van toelatings- en doorstroomonderzoek zoals
+uiteengezet in hoofdstuk 5 van de bijlage bij de Regeling beoordelingsnormen doorstroomtoetsen
+po.
+2. Format beoordelingskader
+Het beoordelingskader bevat de volgende drie inhoudelijke onderdelen, die enkele onderliggende
+thema’s bevatten:
+– H.3. Onderwijskundige aspecten
+– H.4. Organisatorische aspecten
+– H.5. Psychometrische aspecten
+3. Onderwijskundige aspecten
+3.1. Inleiding
+In de volgende paragrafen worden de vakinhoudelijke kwaliteitseisen uitgewerkt voor
+de wettelijk verplichte domeinen lezen en begrippenlijst en ta
+
+[... 101358 tekens weggelaten; de volledige tekst staat op https://zoek.officielebekendmakingen.nl/stcrt-2026-45394.html ...]
+
+genomen ten behoeve van
+de scorerapportage.
+Indien wordt besloten om items met een sterke indicatie van DIF mee te nemen ten behoeve
+van de scorerapportage dient de aanbieder dit duidelijk en volledig te verantwoorden.
+Dit kan bijvoorbeeld door het uitvoeren van een analyse van de impact van DIF: voor
+ieder item met een sterke indicatie van DIF waarvan is besloten deze mee te nemen
+ten behoeve van de scorerapportage zonder het item los te koppelen of te verwijderen
+wordt de verdeling behaalde toetsadviezen/referentieniveaus zonder loskoppeling/verwijdering
+afgezet tegen de verdeling behaalde toetsadviezen/referentieniveaus na loskoppeling/verwijdering,
+om zo per item een inschatting te hebben van de impact van de DIF.
+Toelichting KF3: indien bij de beoordeling van de afgelopen indiening er bij kwaliteitseis V2 toetsopgaven
+zijn aangepast of zijn behouden op basis van inhoudelijke en/of psychometrische onderbouwing,
+analyseert de toetsaanbieder het functioneren van deze toetsopgaven tijdens de normeringsperiode.
+De aanbieder levert de resultaten van de inhoudelijke en psychometrische analyse aan.
+Op aanwijzing van de adviseur wordt bepaald van welke toetsopgaven de analyses worden
+gedeeld.
+Toelichting KF4: indien er tijdens de operationele afname gebruik is gemaakt van een inhaal- of terugvaloptie,
+deelt de aanbieder het aantal afnames per optie.
+Toelichting KF5: de toetsaanbieder moet informatie verstrekken over de relatie tussen de toetsadviezen
+en de eerder gegeven (voorlopige) schooladviezen voor zover deze bekend zijn (in tabelformaat).
+Als de relatie tussen toets- en schooladviezen sterk afwijkt van de landelijke gemiddelde
+verdeling, moet de toetsaanbieder mogelijke redenen van de afwijking in kaart brengen.
+Deze redenen moeten in ieder geval (maar niet uitsluitend) worden gezocht op basis
+van specifieke aspecten van de eigen populatie en de gebruikte toets (zoals afnamevorm,
+algoritme etc.), en moeten waar mogelijk voldoende worden verantwoord.
+6. Vierjaarlijkse erkenning en jaarlijkse vaststelling door het CvTE
+6.1. De vierjaarlijkse erkenning
+Een adviseur beoordeelt iedere vier jaar in opdracht van het CvTE de onderwijskundige,
+organisatorische en psychometrische aspecten van de doorstroomtoets. Na de beoordeling
+stelt een adviseur een advies op. Dit advies wordt uitgebracht aan het CvTE dat een
+besluit neemt over het al dan niet erkennen van de betreffende doorstroomtoets.
+6.2. De jaarlijkse vaststelling
+Na de erkenning van vier jaar, dienen de toetsaanbieders opnieuw jaarlijks een toelatingsaanvraag
+in bij het CvTE. Voor deze jaarlijkse vaststelling vindt opnieuw een beoordeling plaats.
+Voor deze beoordeling van de onderwijskundige inhoud, organisatorische aspecten en
+psychometrische aspecten doet het CvTE eveneens een beroep op een adviseur. Deze adviseur
+beoordeelt jaarlijks aan de hand van het beoordelingskader de kwaliteit van de doorstroomtoets,
+en stelt nu een advies op over of de toets nog voldoet aan de wet- en regelgeving.
+Dit advies wordt uitgebracht aan het CvTE, dat een besluit neemt en vaststelt of de
+toets voldoet.
+Voor de OCW doorstroomtoets wordt op een aantal punten van het beoordelingskader afgeweken.
+Model leeswijzer
+Verantwoording Doorstroomtoets
+Kwaliteitseis
+Niet van toepassing (n.v.t) ofwel mag met nee beantwoord worden (m.m.n.b.w.)
+Beschreven in document: (naam document)
+Hoofdstuk + paragraaf
+Evt. opmerkingen1
+Paragraaf kader
+Code
+3.2
+V1
+V2
+3.3.1.1
+RL1
+RL2
+RL3
+RL4
+RL5
+RL6
+RL7
+RL8
+3.3.1.2
+L1.1
+L1.2
+L1.3
+L2
+L3.1
+L3.2
+L3.3
+L3.4
+L3.5
+L3.6
+L3.7
+3.3.1.3
+L4
+L5
+L6.1
+L6.2
+L6.3
+L6.4
+3.3.2
+TV1
+TV2
+TV3
+TV4
+TV5
+TV6
+TV6.a
+TV6.b
+TV6.c
+TV6.d
+TV6.e
+TV7
+3.4.1
+D.G
+D.Vh
+D.M
+D.Vb
+D1
+3.4.2
+O.A
+O.B
+O.C
+O.D
+3.4.3
+C1
+C2
+C3
+3.4.4
+K1
+K2
+3.4.5
+R1
+3.5
+TN1
+X Noot
+1
+Denk bijvoorbeeld aan paginanummers. Indien het document geen paginanummers bevat,
+kan de aanbieder alsnog specificeren waar de informatie gevonden kan worden. Voorbeeld:
+bij een Excel document aangeven welke rijen en kolommen het betreft.
+Kwaliteitseis
+Niet van toepassing (n.v.t)
+Beschreven in document: (naam document)
+Hoofdstuk + paragraaf
+Evt. opmerkingen1
+Paragraaf kader
+Code
+4.1
+LR1
+LR2
+LR3
+LR4
+LR5
+LR6
+LR7
+LR8
+4.2
+LL1
+LL1.a
+LL1.b
+LL1.c
+LL1.d
+LL1.e
+LL1.f
+LL1.g
+LL2
+LL2.a
+LL2.b
+LL2.c
+LL2.d
+4.3
+A1
+A2.1
+A2.2
+A2.3
+A2.4
+A2.5
+A2.6
+A2.7
+A3
+4.4
+RB1
+RB1.1
+RB1.2
+RB1.3
+RB1.4
+RB1.5
+RB1.6
+RB1.7
+RB2
+RB3
+RB4
+RB4.1
+RB4.2
+RB5
+RB6
+RB7.1
+RB7.2
+RB7.3
+RB8
+X Noot
+1
+Denk bijvoorbeeld aan paginanummers. Indien het document geen paginanummers bevat,
+kan de aanbieder alsnog specificeren waar de informatie gevonden kan worden. Voorbeeld:
+bij een Excel document aangeven welke rijen en kolommen het betreft.
+Kwaliteitseis
+Niet van toepassing (n.v.t)
+Beschreven in document: (naam document)
+Hoofdstuk + paragraaf
+Evt. opmerkingen1
+Paragraaf kader
+Code
+5.2.1
+N1
+N2
+N3
+5.2.2
+KA1
+KA2
+KA3
+KA4
+KA5
+5.2.3
+T1
+T2
+T3
+T4
+T5
+T6
+5.3
+NR1
+NR2
+NR3
+5.4
+KF1
+KF2
+KF3
+KF4
+KF5
+X Noot
+1
+Denk bijvoorbeeld aan paginanummers. Indien het document geen paginanummers bevat,
+kan de aanbieder alsnog specificeren waar de informatie gevonden kan worden. Voorbeeld:
+bij een Excel document aangeven welke rijen en kolommen het betreft.
+Optionele domeinen
+Kwaliteitseis
+Beschreven in document: (naam document)
+Hoofdstuk + paragraaf
+Evt. opmerkingen1
+3.3.3
+S1.1
+S1.2
+S1.3
+S2.1
+S2.2
+S2.3
+S2.4
+S3.1
+S3.2
+S3.3
+S4.1
+S4.2
+S4.3
+S4.4
+3.3.4
+M1.1
+M1.2
+M2.1
+M2.2
+M2.3
+M2.4
+M3
+M4.1
+M4.2
+M4.3
+M4.4
+M5.1
+M5.2
+M6.1
+M6.2
+M6.3
+M6.4
+M7.1
+M7.2
+M7.3
+M8.1
+M8.2
+M8.3
+M9
+M10.1
+M10.2
+M10.3
+M10.4
+3.3.5
+B1
+X Noot
+1
+Denk bijvoorbeeld aan paginanummers. Indien het document geen paginanummers bevat,
+kan de aanbieder alsnog specificeren waar de informatie gevonden kan worden. Voorbeeld:
+bij een Excel document aangeven welke rijen en kolommen het betreft.
+TOELICHTING
+Op 1 januari 2023 trad de Regeling beoordelingskader doorstroomtoetsen po in werking.
+Deze Regeling is in 2023, 2024 en 2025 gewijzigd na ervaringen met de eerste drie
+beoordelingsperiodes. Nu wordt de regeling opnieuw gewijzigd omdat een aantal kwaliteitscriteria
+tekstueel nog verhelderd kon worden. Er is een kwaliteitscriterium bijgekomen om meer
+inzicht te krijgen in hoeveel inhaal- en terugvalopties er per toetsaanbieder zijn
+ingezet bij de operationele afname. Ook zijn er criteria toegevoegd voor de voorleesfunctie
+die beschikbaar is voor de toets.
+De wijzigingen van het beoordelingskader zijn van zodanige omvang, dat ervoor gekozen
+is om de bijlage te vervangen.
+Het College voor toetsen en examens, de voorzitter, J.H. van der Vegt
+X Noot
+1
+https://www.eerstekamer.nl/behandeling/20210907/gewijzigd_amendement_van_het_lid/document3/f=/vlmnj6ccx4n2.pdf
+X Noot
+2
+Indien een aanbieder ervoor kiest om de volgorde van de kwaliteitscriteria uit het
+beoordelingskader als uitgangspunt voor één verantwoordingsdocument te nemen, hoeft
+de aanbieder geen aanvullende leeswijzer in te dienen.
+X Noot
+3
+Checklist voor het beoordelen van de kwaliteit van observatiecategorieën en toetsopgaven
+| CvTE
+X Noot
+4
+Voor de berekening hiervan mag worden uitgegaan van een ongecorreleerde meetfout tussen
+de domeinen, zie ter illustratie de rapportage ‘Secundaire analyses eindtoetsen 2022’
+van de Expertgroep toetsen PO (2022).
+X Noot
+5
+In het beoordelingskader voor doorstroomtoetsen voor 2028 is het CvTE voornemens op
+te nemen dat de hoogte van de meetnauwkeurigheid rond de cesuurpunten van de toetsadviezen
+altijd groter moet zijn dan 0,90.
+Naar boven
+Permanente link
+Kopieer de link naar uw clipboard
+https://zoek.officielebekendmakingen.nl/stcrt-2026-45394.html
