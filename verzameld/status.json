@@ -502,10 +502,10 @@
   "PostNL newsroom": {
    "eindpunten": [
     {
-     "fout": "HTTP 504",
-     "http": 504,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "pagina",
      "url": "https://newsroom.postnl.nl/releases/"
     }
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-30T00:00:49+01:00"
+ "gewijzigd": "2026-12-30T01:00:53+01:00"
 }
