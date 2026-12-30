@@ -1,0 +1,144 @@
+Regeling van De Nederlandsche Bank N.V. van 18 december 2026 tot wijziging van de Regeling staten financiële ondernemingen Wft 2011
+https://zoek.officielebekendmakingen.nl/stcrt-2026-46038.html
+De Nederlandsche Bank
+
+Regeling van De Nederlandsche Bank N.V. van 18 december 2026 tot wijziging van de
+Regeling staten financiële ondernemingen Wft 2011
+De Nederlandsche Bank N.V.;
+Gelet op artikel 3:288h, eerste lid, van de Wet op het financieel toezicht en artikel
+133 van het Besluit prudentiële regels Wft;
+Besluit:
+ARTIKEL I
+De Regeling staten financiële ondernemingen Wft 2011 wordt gewijzigd als volgt:
+Bijlage 7.B komt te luiden:
+BIJLAGE 7.B VERZEKERAARS ALS BEDOELD IN ARTIKEL 3:72, DERDE LID EN ARTIKEL 3:82, TWEEDE
+LID, VAN DE WET.
+Overzicht van staten die de accountant betrekt bij zijn onderzoek
+Template-code
+Templatenaam
+Solo
+Groep
+S.02.01
+Balans
+Ja
+Ja
+S.04.04
+Activiteit per land – Locatie verzekering
+Ja
+Nee
+S.05.01
+Premies, schaden en kosten, per branche
+Ja
+Ja
+S.05.02
+Premies, schaden en kosten, per land
+Nee
+Ja
+S.12.01
+Technische voorzieningen voor levens- en SLT-ziekteverzekering
+Ja
+Nee
+S.17.01
+Technische voorzieningen schadeverzekeringsbedrijf
+Ja
+Nee
+S.23.01
+Eigen vermogen
+Ja
+Ja
+S.25.01
+Solvabiliteitskapitaalvereiste – voor ondernemingen die gebruikmaken van de standaardformule
+Ja
+Ja
+S.25.05
+Solvabiliteitskapitaalvereiste – voor ondernemingen die gebruikmaken van geheel of
+gedeeltelijk intern model
+Ja
+Ja
+S.26.01
+Solvabiliteitskapitaalvereiste – Marktrisico – voor ondernemingen die gebruikmaken
+van de standaardformule
+Ja
+Ja
+S.26.02
+Solvabiliteitskapitaalvereiste – Tegenpartijkredietrisico – voor ondernemingen die
+gebruikmaken van de standaardformule
+Ja
+Ja
+S.26.03
+Solvabiliteitskapitaalvereiste – Levensverzekeringstechnisch risico – voor ondernemingen
+die gebruikmaken van de standaardformule
+Ja
+Ja
+S.26.04
+Solvabiliteitskapitaalvereiste – Ziekteverzekeringstechnisch risico – voor ondernemingen
+die gebruikmaken van de standaardformule
+Ja
+Ja
+S.26.05
+Solvabiliteitskapitaalvereiste – Schadeverzekeringstechnisch risico – voor ondernemingen
+die gebruikmaken van de standaardformule
+Ja
+Ja
+S.26.06
+Solvabiliteitskapitaalvereiste – Operationeel risico – voor ondernemingen die gebruikmaken
+van de standaardformule
+Ja
+Ja
+S.26.07
+Solvabiliteitskapitaalvereiste – Vereenvoudigingen – voor ondernemingen die gebruikmaken
+van de standaardformule
+Ja
+Ja
+S.26.08
+Solvabiliteitskapitaalvereiste voor ondernemingen die een (gedeeltelijk of geheel)
+intern model gebruiken
+Ja
+Ja
+S.27.01
+Solvabiliteitskapitaalvereiste – Rampenrisico in het schade- en ziekteverzekeringsbedrijf
+Ja
+Ja
+S.28.01
+Minimumkapitaalvereiste – Uitsluitend levens- of uitsluitend schadeverzekerings- of
+herverzekeringsactiviteiten
+Ja
+Nee
+S.28.02
+Minimumkapitaalvereiste – Zowel levens- als schadeverzekeringsactiviteiten
+Ja
+Nee
+Nationale staat
+Winst en Verliesrekening (vennootschappelijk)
+Ja
+Nee
+ARTIKEL II
+Deze Regeling treedt in werking op het tijdstip dat de wijziging van artikel 3:288h
+van de Wet op het financieel toezicht door de Implementatiewet wijzigingsrichtlijn
+solvabiliteit II 2027 in werking treedt. Deze Regeling zal met de toelichting in de
+Staatscourant worden geplaatst.
+Amsterdam, 18 december 2026
+De Nederlandsche Bank N.V.
+G.J. Salden
+TOELICHTING
+Door richtlijn (EU) 2025/2 van het Europees Parlement en de Raad van 27 november 2024
+tot wijziging van Richtlijn 2009/138/EG wordt in artikel 35 ter, eerste lid, de indieningstermijn
+van jaarlijkse rapportagestaten verlengd van 14 naar 16 weken na het einde van het
+boekjaar van de onderneming. De verlenging van de indieningstermijnen voor jaarlijkse
+nationale staten wordt geïmplementeerd in bijlage 1 van de Regeling, aangezien in
+die bijlage de indieningstermijnen zijn opgenomen. Bijlage 1 is gepubliceerd op de
+DNB-website. Deze bijlage wordt overeenkomstig gewijzigd met ingang van de datum van
+inwerkingtreding van het Implementatiebesluit wijzigingsrichtlijn solvabiliteit II
+2027.
+Aan bijlage 7.B is de certificering van de verslagstaten voor groepen toegevoegd (zie
+vierde kolom in de tabel). Deze kolom is in een vorige wijziging verwijderd omdat
+een expliciete wettelijke grondslag daarvoor ontbrak. Deze expliciete wettelijke grondslag
+wordt door de Implementatiewet wijzigingsrichtlijn solvabiliteit II 2027 in artikel
+3:288h, eerste lid, Wft opgenomen. Daarnaast is het onderscheid verduidelijkt tussen
+verzekeraars die de standaardformule hanteren en verzekeraars die een geheel of gedeeltelijk
+intern model hanteren door dit onderscheid expliciet in de naam van de betreffende
+staat terug te laten komen.
+Naar boven
+Permanente link
+Kopieer de link naar uw clipboard
+https://zoek.officielebekendmakingen.nl/stcrt-2026-46038.html
