@@ -193,7 +193,7 @@
     {
      "fout": null,
      "http": 200,
-     "leeg": true,
+     "leeg": false,
      "ok": true,
      "soort": "feed",
      "url": "https://newsroom.odido.nl/tagfeed/nl/tags/nieuws"
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-30T08:00:53+01:00"
+ "gewijzigd": "2026-12-30T08:58:43+01:00"
 }
