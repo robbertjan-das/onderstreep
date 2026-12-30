@@ -1,0 +1,28 @@
+{
+  "datum": "2026-12-31",
+  "over": "2026-12-30",
+  "beoordeeld": 36,
+  "berichten": [
+    {
+      "id": "ontbossingsverordening-ingegaan-2026-12-30",
+      "score": {
+        "hardheid": 4,
+        "reikwijdte": 2,
+        "houdbaarheid": 3,
+        "nieuwheid": 2
+      },
+      "label": "Wet & recht",
+      "dossier": null,
+      "update": false,
+      "kop": "Voor cacao, koffie, soja, palmolie, rubber, rundvee en hout geldt sinds 30 december een ontbossingsverklaring",
+      "wat": "Sinds 30 december 2026 geldt de Europese ontbossingsverordening (Verordening (EU) 2023/1115, EUDR) voor de meeste bedrijven. De regels gaan over hout, rundvee, cacao, koffie, oliepalm, rubber en soja, en over producten die daarvan zijn gemaakt, zoals chocolade, oploskoffie, palmolie, papier en karton, houten meubels en nieuwe banden. Een bedrijf moet met een zorgvuldigheidsverklaring aantonen dat zijn producten legaal zijn en niet bijdragen aan ontbossing. Bij invoer en uitvoer moet volgens de Douane per aangifteregel het referentienummer van die verklaring worden opgegeven. Een verklaring is hoogstens een jaar geldig en bedrijven moeten hun gegevens vijf jaar bewaren.",
+      "voor_wie": "Bedrijven die deze grondstoffen en producten invoeren, uitvoeren of verhandelen. De Nederlandse Voedsel- en Warenautoriteit (NVWA) houdt toezicht, samen met de Douane, en gaat inspecties uitvoeren.",
+      "verloop": "Kleine en micro-ondernemingen die op 31 december 2024 in het Handelsregister stonden, moeten vanaf 30 juni 2027 aan de regels voldoen. De Douane rekent daartoe bedrijven met hoogstens 50 werknemers en hoogstens 10 miljoen euro omzet.",
+      "onbekend": "Hoeveel bedrijven in Nederland onder de regels vallen; de NVWA en de Douane noemen geen aantal. Hoeveel inspecties de NVWA gaat doen, staat niet vast.",
+      "bron": {
+        "naam": "NVWA, EUDR - Ontbossingsverordening (bevoegde autoriteit); Douane, EUDR: regels voor ontbossingsvrije producten, laatste update 15 december 2026",
+        "url": "https://www.nvwa.nl/onderwerpen/plant/eudr-ontbossingsverordening"
+      }
+    }
+  ]
+}
