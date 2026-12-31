@@ -1,0 +1,80 @@
+Regeling constanten voor regressieformules en waarden voor het gemiddelde energieverbruik van personenauto’s 2027, 2028 en 2029
+https://zoek.officielebekendmakingen.nl/stcrt-2026-42821.html
+RDW (Dienst Wegverkeer)
+
+Regeling constanten voor regressieformules en waarden voor het gemiddelde energieverbruik
+van personenauto’s 2027, 2028 en 2029
+27 november 2026
+JBZ.26.0094835
+De directie van de Dienst Wegverkeer,
+Gelet op artikel 8 van het Besluit etikettering energiegebruik personenauto’s van
+3 november 2000 en de Regeling relatieve zuinigheid personenauto’s 2027;
+Besluit:
+De constanten voor de regressieformules, opgenomen in de Regeling relatieve zuinigheid
+personenauto's, en de bijbehorende waarden van de gemiddelde CO2-uitstoot voor personenauto's met benzine of diesel als brandstof en voor het gemiddelde
+energieverbruik en de waarden voor het totale gemiddelde energieverbruik, uitgedrukt
+in respectievelijk stroomverbruik, CO2-uitstoot en waterstofverbruik voor de kalenderjaren 2027, 2028 en 2029 als volgt
+vast te stellen:
+Artikel I
+Constanten en waarden voor 2027 tot en met 2029
+WLTP definitief
+1. Constanten voertuiglengte:
+C1lengte
+– 4.1063
+C2lengte
+5.2495
+C3lengte
+– 0.3183
+2. Constanten benzine- en dieselauto’s:
+C1verbruik
+415.2460
+C2verbruik
+– 91.7263
+C3verbruik
+6.6102
+3. Waarden gemiddelde CO2-uitstoot:
+Verbruik totaal gem.
+106.6919
+Artikel II
+1. voor elektrische personenauto’s:
+C1, elektrisch
+88.0337
+C2, elektrisch
+– 19.4113
+C3, elektrisch
++1.3880
+Stroomverbruik totaal gem. [kWh/100km]
+21.8518
+2. voor waterstof personenauto’s
+C1, waterstof
+4.401685
+C2, waterstof
+– 0.970565
+C3, waterstof
+0.069400
+Waterstofverbruik totaal gem. [kg/100 km]
+1.092590
+Artikel III
+Deze regeling treedt in werking op 1 januari 2027.
+Deze regeling zal met toelichting in de Staatscourant worden geplaatst.
+De directie van de RDW, J. Woudstra Algemeen Directeur
+TOELICHTING
+Deze regeling stelt voor de kalenderjaren 2027 tot en met 2029 de constanten voor
+de regressieformules en de bijbehorende waarden voor het gemiddelde energieverbruik
+van benzine- en dieselauto’s, elektrische personenauto’s en personenauto’s op waterstof
+vast. Het gemiddelde energieverbruik wordt voor benzine- en dieselauto’s uitgedrukt
+in CO2-uitstoot, voor elektrische personenauto’s in stroomverbruik en voor personenauto’s
+op waterstof in waterstofverbruik. De regeling wordt met de toelichting in de Staatscourant
+bekendgemaakt.
+De RDW stelt op grond van artikel 8 van het Besluit etikettering energiegebruik personenauto’s
+de constanten en waarden vast en maakt deze bekend. Leveranciers van nieuwe personenauto’s
+gebruiken deze constanten en waarden bij de berekening van de relatieve energiezuinigheid
+overeenkomstig de Regeling relatieve zuinigheid personenauto’s.
+De relatieve energiezuinigheid wordt op etiketten en in de brandstofverbruiksgids
+weergegeven met een energie-efficiëntieklasse. Daardoor kunnen consumenten personenauto's
+binnen een bepaalde grootteklasse eenvoudig vergelijken en een bewuste keuze maken
+voor een zuinige personenauto.
+Naar boven
+Permanente link
+Kopieer de link naar uw clipboard
+https://zoek.officielebekendmakingen.nl/stcrt-2026-42821.html
