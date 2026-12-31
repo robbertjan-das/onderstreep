@@ -219,7 +219,7 @@
     {
      "fout": null,
      "http": 200,
-     "leeg": false,
+     "leeg": true,
      "ok": true,
      "soort": "feed",
      "url": "https://www.ecb.europa.eu/rss/press.html"
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-31T05:00:56+01:00"
+ "gewijzigd": "2026-12-31T08:00:47+01:00"
 }
