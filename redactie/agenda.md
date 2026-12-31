@@ -52,6 +52,23 @@ Gevuld op 1-11-2026 uit de agendabronnen: Ondernemersplein (geen wetswijziging m
 - **Nieuw uit de sweep van 5-11-2026, ingang 1-1-2027:** Besluit vergoedingen Kernenergiewet (Stb. 2026, 345; op 4-11 doorgestreept, 7; nieuwe vaste vergoedingen voor stralingstoepassingen en transport pas per 1-1-2028); cao Schoonmaak- en Glazenwassersbedrijf, algemeen verbindend verklaard (Stcrt. 2026, 38735, 9): loonstijging 3,1 procent per 1-1-2027 volgens de tekst, ingangsdatum nog niet gelezen.
 - **Nieuw uit het Staatsblad (1-11-2026), allemaal ingang 1-1-2027, nog niet gescoord:** inwerkingtreding van de Wet aanpassing Regeling dienstverlening aan huis met een Zvw-pgb (stb-2026-332); Wijzigingswet accountancysector en nieuwe regeling kwaliteitsindicatoren (stb-2026-341); Wet justitiële en strafvorderlijke gegevens, Europees strafregisterinformatiesysteem (stb-2026-343); Plantgezondheidswet, spoedige bekendmaking van maatregelen tegen plaagorganismen (stb-2026-357). Op de ingangsdatum scoren.
 
+- **Toegevoegd op 31-12-2026 uit de meldingen van de proefsweeps (22 tot en met 30-12): staan nog niet hierboven, primaire bron en ingangsdatum nog niet gelezen.** Elk punt apart scoren op 1 januari, en alleen plaatsen wat bij de primaire bron is gelezen:
+  - einde van de salderingsregeling voor zonnepanelen;
+  - minimumloon en minimumjeugdloon per 1 januari;
+  - energiebelasting 2027 en de belasting op leidingwater;
+  - drinkwatertarieven 2027;
+  - kinderbijslag en beslagvrije voet per 1-1-2027 (Stcrt. 2026, 45674; op 28-12 net niet, 10);
+  - de overgang van ABP naar de nieuwe pensioenregeling;
+  - het landelijke vuurwerkverbod (ook voor de sweep van 31-12);
+  - Wet collectieve warmte met haar regeling (Stcrt. 2026, 43550; op 30-12 net niet, 9);
+  - Besluit en Regeling versterking regie volkshuisvesting (Stb. 2026, 483; op 23-12 net niet, 9);
+  - Regeling Waadi, gelijkwaardige beloning in het normenkader (Stcrt. 2026, 45094; op 23-12 net niet, 10);
+  - Energielijst en Milieulijst 2027 (Stcrt. 2026, 44796 en 41703; op 29-12 doorgestreept, 8);
+  - consulaire tarieven per 1-1-2027 (Stcrt. 2026, 45816; op 30-12 net niet, 9);
+  - de ruimere regel voor een woning op het erf van familie;
+  - digitaal vergaderen (genoemd in de proefsweep van 28-12, zonder vindplaats);
+  - box 3 en het Belastingplan 2027 in het Staatsblad: herbeoordelen als inwerkingtreding (de proefbulletins van 16 en 21-12 waarin ze stonden zijn nooit verschenen).
+
 ## Al afgehandeld
 - 4 november 2026: sweep van 5-11, Vandaag niets (40 beoordeeld, hoogste 10); stemdatum 12-11 in de agenda gezet.
 - 3 november 2026: Mediawet-aanwijzing NLPO ging in, OM-richtlijn vuurwerk jeugdigen ging in (Stcrt. 2026, 38075, 10, net niet), box 3 en het Belastingplan zijn voorgesteld voor bulletin 2026-11-04.
