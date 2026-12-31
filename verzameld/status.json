@@ -567,10 +567,10 @@
   "Rechtspraak": {
    "eindpunten": [
     {
-     "fout": "TimeoutError: The read operation timed out",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "rechtspraak",
      "url": "rechtspraak:HR,CRVB,CBB"
     }
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2026-12-31T22:05:57+01:00"
+ "gewijzigd": "2026-12-31T23:00:54+01:00"
 }
