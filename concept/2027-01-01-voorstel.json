@@ -1,0 +1,49 @@
+{
+  "datum": "2027-01-01",
+  "over": "2026-12-31",
+  "beoordeeld": 32,
+  "berichten": [
+    {
+      "id": "vuurwerkverbod-eerste-jaarwisseling-2026-12-31",
+      "score": {
+        "hardheid": 4,
+        "reikwijdte": 4,
+        "houdbaarheid": 3,
+        "nieuwheid": 1
+      },
+      "label": "Veiligheid & gezondheid",
+      "dossier": null,
+      "update": false,
+      "kop": "Consumenten mochten deze jaarwisseling voor het eerst geen vuurwerk kopen, bezitten of afsteken",
+      "wat": "De jaarwisseling van 2026 op 2027 was de eerste met een landelijk verbod op consumentenvuurwerk. Het verbod geldt sinds 1 augustus 2026, op grond van de Wet veilige jaarwisseling (inwerkingtredingsbesluit: Stb. 2026, 169). Consumenten mogen geen vuurwerk meer kopen, bezitten of afsteken. Alleen vuurwerk van categorie F1, zoals sterretjes en knalerwten, blijft toegestaan. Ander vuurwerk meenemen uit het buitenland is strafbaar.",
+      "voor_wie": "Iedereen in Nederland. Stichtingen en verenigingen met een lokale binding konden bij hun gemeente een ontheffing krijgen om met de jaarwisseling vuurwerk af te steken; wat zij overhouden, moet op 1 januari terug naar de verkoper. Vuurwerkshows door professionals blijven het hele jaar toegestaan. Importeurs en verkopers kunnen via de Rijksdienst voor Ondernemend Nederland (RVO) compensatie aanvragen voor gemiste verkoop.",
+      "verloop": "De wet is een initiatiefwet waarmee beide Kamers in 2025 instemden. Op 1 juli 2026 verschenen het inwerkingtredingsbesluit en het besluit over de ontheffingen (Stb. 2026, 168). Bij de jaarwisseling van 2025 op 2026 vielen volgens de Rijksoverheid 1.239 vuurwerkslachtoffers, 7 procent meer dan een jaar eerder.",
+      "onbekend": "Hoe de jaarwisseling is verlopen: aantallen slachtoffers, incidenten en aanhoudingen staan nog niet vast. Hoeveel ontheffingen gemeenten hebben verleend, staat niet bij de Rijksoverheid.",
+      "bron": {
+        "naam": "Rijksoverheid, Maatregelen voor minder gewonden en schade door vuurwerk; nieuwsbericht ‘Landelijk vuurwerkverbod voor consumenten dit jaar van kracht’, 1 juli 2026",
+        "url": "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk"
+      }
+    },
+    {
+      "id": "rechtsvermoeden-uurtarief-ingegaan-2026-12-31",
+      "score": {
+        "hardheid": 4,
+        "reikwijdte": 2,
+        "houdbaarheid": 3,
+        "nieuwheid": 2
+      },
+      "label": "Wet & recht",
+      "dossier": null,
+      "update": false,
+      "kop": "Wie als zzp’er 39 euro per uur of minder verdient, kan makkelijker een arbeidsovereenkomst claimen",
+      "wat": "De wet die een rechtsvermoeden van een arbeidsovereenkomst invoert op basis van het uurtarief is ingegaan. Wie als zelfstandige 39 euro bruto per uur of minder verdient, kan zich erop beroepen dat hij in feite werknemer is. De opdrachtgever moet dan aantonen dat er geen arbeidsovereenkomst is, bijvoorbeeld omdat er geen gezagsverhouding is. Lukt dat niet, dan geldt er een arbeidsovereenkomst, met de bescherming die daarbij hoort, zoals loondoorbetaling bij ziekte en ontslagbescherming. De themapagina van de Rijksoverheid noemt als ingangsdatum 31 december 2026; het nieuwsbericht van de Rijksoverheid van 18 december noemt 1 januari 2027.",
+      "voor_wie": "Zzp’ers met een uurtarief van 39 euro of minder, en hun opdrachtgevers. Niet elke zzp’er onder dat tarief heeft automatisch een arbeidsovereenkomst: wie aantoonbaar zelfstandig werkt, blijft zelfstandige. Aan de regels over wie als zelfstandige mag werken verandert niets.",
+      "verloop": "De wet is van 18 juni 2026 (Stb. 2026, 158). In de stukken voor de Eerste Kamer ging de regering uit van een ingangsdatum van 31 december 2026 en van een uurtarief van 38 euro.",
+      "onbekend": "Hoeveel zzp’ers onder het tarief werken; de gelezen bronnen noemen geen aantal. Welke van de twee data in het Staatsblad staat, is niet nagelezen.",
+      "bron": {
+        "naam": "Rijksoverheid, Rechtsvermoeden arbeidsovereenkomst op basis van uurtarief; nieuwsbericht ‘Wet rechtsvermoeden gaat vanaf 1 januari in’, 18 december 2026",
+        "url": "https://www.rijksoverheid.nl/themas/werk/zelfstandigen-zonder-personeel-zzp/rechtsvermoeden-arbeidsovereenkomst-op-basis-van-uurtarief"
+      }
+    }
+  ]
+}
