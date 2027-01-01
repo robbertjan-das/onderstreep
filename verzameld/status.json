@@ -183,10 +183,10 @@
      "url": "https://www.vattenfall.nl/nieuws/"
     },
     {
-     "fout": null,
+     "fout": "ParseError: no element found: line 1, column 0",
      "http": 200,
      "leeg": false,
-     "ok": true,
+     "ok": false,
      "soort": "feed",
      "url": "https://www.kpn.com/overons/nieuws/feed/nl"
     },
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2027-01-01T09:00:52+01:00"
+ "gewijzigd": "2027-01-01T18:30:26+01:00"
 }
