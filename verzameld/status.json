@@ -183,10 +183,10 @@
      "url": "https://www.vattenfall.nl/nieuws/"
     },
     {
-     "fout": null,
+     "fout": "ParseError: no element found: line 1, column 0",
      "http": 200,
-     "leeg": true,
-     "ok": true,
+     "leeg": false,
+     "ok": false,
      "soort": "feed",
      "url": "https://www.kpn.com/overons/nieuws/feed/nl"
     },
@@ -361,10 +361,10 @@
   "NS, ProRail": {
    "eindpunten": [
     {
-     "fout": "RemoteDisconnected: Remote end closed connection without response",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "feed",
      "url": "https://nieuws.ns.nl/feed/nl"
     },
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2027-01-01T07:00:45+01:00"
+ "gewijzigd": "2027-01-01T08:00:51+01:00"
 }
