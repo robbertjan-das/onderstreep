@@ -128,10 +128,10 @@
   "De Nederlandsche Bank": {
    "eindpunten": [
     {
-     "fout": "URLError: <urlopen error _ssl.c:983: The handshake operation timed out>",
-     "http": 0,
+     "fout": null,
+     "http": 200,
      "leeg": false,
-     "ok": false,
+     "ok": true,
      "soort": "pagina",
      "url": "https://www.dnb.nl/actueel/algemeen-nieuws/"
     }
@@ -664,5 +664,5 @@
    "laag": "merkbaar"
   }
  },
- "gewijzigd": "2027-01-02T01:00:53+01:00"
+ "gewijzigd": "2027-01-02T02:00:45+01:00"
 }
